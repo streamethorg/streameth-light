@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-11-29",
+  "importedAt": "2026-11-30",
   "seriesCount": 250,
-  "eventCount": 1789,
+  "eventCount": 1791,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -34518,31 +34518,6 @@
       "seriesName": "Abu Dhabi Finance Week"
     },
     {
-      "id": "recDdW7K9VAiY4idG",
-      "kind": "main",
-      "name": "The Private Wealth & Funds Forum",
-      "description": "PRIVATE WEALTH, FAMILY OFFICES & FUNDS: STRATEGY, STRUCTURING AND THE NEXT INVESTMENT CYCLE",
-      "startTime": "2026-12-10",
-      "endTime": "2026-12-10",
-      "location": "Abu Dhabi, UAE 🇦🇪",
-      "city": "Abu Dhabi",
-      "country": "UAE 🇦🇪",
-      "organizer": "QUBE Events",
-      "tags": [
-        "Conference",
-        "Other"
-      ],
-      "topics": [
-        "TradFi",
-        "AI",
-        "VC"
-      ],
-      "website": "https://www.qubevents.com/privatewealthandfunds",
-      "imageUrl": null,
-      "seriesSlug": "AbuDhabiFinanceWeek2026",
-      "seriesName": "Abu Dhabi Finance Week"
-    },
-    {
       "id": "recDvu3zCIaWIM4Zt",
       "kind": "side",
       "name": "HSС Asset Management Abu Dhabi Day 2",
@@ -35490,6 +35465,29 @@
       "seriesName": "PKC 2027"
     },
     {
+      "id": "recTDnIZiTEkdWSQh",
+      "kind": "main",
+      "name": "IslandDAO Japan",
+      "description": "Build together.\nOwn the future.",
+      "startTime": "2027-03-01",
+      "endTime": "2027-03-19",
+      "location": "Tokyo, Japan 🇯🇵",
+      "city": "Tokyo",
+      "country": "Japan 🇯🇵",
+      "organizer": null,
+      "tags": [
+        "Coliving",
+        "Solana"
+      ],
+      "topics": [
+        "Community"
+      ],
+      "website": "https://islanddao.org/",
+      "imageUrl": "https://pbs.twimg.com/card_img/2126512659520475137/xKOzlPkH?format=jpg&name=medium",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rectzt7RK2cboTrxF",
       "kind": "main",
       "name": "RIA Edge Nashville",
@@ -35679,6 +35677,30 @@
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "rec2QyAlWC1k3BNvX",
+      "kind": "main",
+      "name": "Solana Builder Epoch//01",
+      "description": "Solana Builder Epoch//01 brings developers, founders, makers, and AI engineers to San Francisco for two days of building and learning at The Midway and Garage 888.Through curated talks, hands-on workshops, live coding, technical deep dives, and demos, you’ll work through real challenges alongside the people building the next generation of technology. Discover new tools, find collaborators, and see how AI, open networks, and programmable money can create new possibilities, whether you’re already building on Solana or just getting started.Meet the people building the tools, work through hard problems together, and explore what's possible when AI, open infrastructure, and programmable money meet.New to Solana? No crypto background required. Bring your builder instincts and something you want to build.Already building here? Go deeper with the engineers, tools, and teams behind the stack you use.Developers, founders, open-source contributors, and students shipping their own projects are ...",
+      "startTime": "2027-03-09",
+      "endTime": "2027-03-10",
+      "location": "San Francisco, USA 🇺🇸",
+      "city": "San Francisco",
+      "country": "USA 🇺🇸",
+      "organizer": "Solana Foundation",
+      "tags": [
+        "Other",
+        "Solana"
+      ],
+      "topics": [
+        "AI",
+        "Infrastructure"
+      ],
+      "website": "https://lu.ma/builder-epoch-01",
+      "imageUrl": "https://images.lumacdn.com/uploads/z1/e011b5c3-0fde-41d2-a7e9-481b54878c4f.png",
+      "seriesSlug": "NVIDIAGTCEvents2027",
+      "seriesName": "NVIDIA GTC Events "
     },
     {
       "id": "recKUr6pNvqm4kxhs",
@@ -37264,7 +37286,7 @@
     {
       "id": "rechxAAc1IfMLb5Wl",
       "kind": "main",
-      "name": "PDI New York Forum",
+      "name": "PEI New York Forum",
       "description": "Where North American private credit makes its next move",
       "startTime": "2027-05-18",
       "endTime": "2027-05-19",
@@ -38362,7 +38384,7 @@
     {
       "id": "recQLFb176G0d4kLx",
       "kind": "main",
-      "name": "Bitcoin",
+      "name": "bitcoin2027",
       "description": "The Bitcoin Conference returns to Nashville July 15–17, 2027. Bitcoin 2027 is the world's largest Bitcoin event — three days of keynotes, builders, founders, policy, music, and the people defining the protocol's next decade.",
       "startTime": "2027-07-15",
       "endTime": "2027-07-17",
@@ -39294,7 +39316,7 @@
     {
       "id": "recPnIZ3B9EMhQp34",
       "kind": "main",
-      "name": "Super Return",
+      "name": "SuperReturn",
       "description": "Global private markets. Middle East capital. One meeting place.",
       "startTime": "2027-10-12",
       "endTime": "2027-10-14",
@@ -39653,6 +39675,31 @@
       "imageUrl": null,
       "seriesSlug": "BTCAmsterdamEvents2026",
       "seriesName": "BTC Amsterdam Events"
+    },
+    {
+      "id": "recDdW7K9VAiY4idG",
+      "kind": "main",
+      "name": "The Private Wealth & Funds Forum",
+      "description": "PRIVATE WEALTH, FAMILY OFFICES & FUNDS: STRATEGY, STRUCTURING AND THE NEXT INVESTMENT CYCLE",
+      "startTime": "2027-12-09",
+      "endTime": "2027-12-09",
+      "location": "Abu Dhabi, UAE 🇦🇪",
+      "city": "Abu Dhabi",
+      "country": "UAE 🇦🇪",
+      "organizer": "QUBE Events",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "AI",
+        "VC"
+      ],
+      "website": "https://www.qubevents.com/privatewealthandfunds",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recAVjnWg7UFCodqX",
