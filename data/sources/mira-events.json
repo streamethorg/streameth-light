@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-11-30",
+  "importedAt": "2026-12-02",
   "seriesCount": 250,
-  "eventCount": 1791,
+  "eventCount": 1794,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -926,7 +926,7 @@
       "slug": "NVIDIAGTCEvents2027"
     },
     {
-      "id": "recguOv9V0YFJZr9q",
+      "id": "recbyti1WmCR2rr9w",
       "title": "Switzerland Jan Events",
       "slug": "SwitzerlandJanEvents2027"
     },
@@ -34200,7 +34200,7 @@
     {
       "id": "rec3hMj1tAXngi2Lf",
       "kind": "main",
-      "name": "NeurIPS 2026: Sydney",
+      "name": "NeurIPS: Sydney",
       "description": "The Fortieth Annual Conference on Neural Information Processing Systems, a multi-track interdisciplinary meeting focused on artificial intelligence and machine learning research.",
       "startTime": "2026-12-06",
       "endTime": "2026-12-12",
@@ -34450,6 +34450,26 @@
       "seriesName": "Blockchain Life Week"
     },
     {
+      "id": "reczGRy4FU9OvpKJA",
+      "kind": "main",
+      "name": "GRI GLOBAL SUMMIT",
+      "description": "Where global capital and the leaders who set direction in real assets sit at the same table.",
+      "startTime": "2026-12-09",
+      "endTime": "2026-12-09",
+      "location": "Abu Dhabi, UAE 🇦🇪",
+      "city": "Abu Dhabi",
+      "country": "UAE 🇦🇪",
+      "organizer": "griinstitute",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.griinstitute.org/realestate/event/gri-global-summit-2026_5320",
+      "imageUrl": null,
+      "seriesSlug": "AbuDhabiFinanceWeek2026",
+      "seriesName": "Abu Dhabi Finance Week"
+    },
+    {
       "id": "recm6Uuh8OVV5xvGX",
       "kind": "side",
       "name": "HSС Asset Management Abu Dhabi Day 1",
@@ -34633,8 +34653,8 @@
       ],
       "website": "https://www.peersummit.co/",
       "imageUrl": null,
-      "seriesSlug": "PEERSummit2027",
-      "seriesName": "PEER Summit 2027"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec7UmTouFCMFugWQ",
@@ -34679,8 +34699,8 @@
       ],
       "website": "https://cfc-stmoritz.com/",
       "imageUrl": null,
-      "seriesSlug": "DavosEvents2027",
-      "seriesName": "Davos Events"
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
     },
     {
       "id": "recCxx9dcPwVXbORT",
@@ -34751,8 +34771,8 @@
       ],
       "website": "https://www.futureinvestments.xyz/copy-of-fic-davos-2026",
       "imageUrl": null,
-      "seriesSlug": "DavosEvents2027",
-      "seriesName": "Davos Events"
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
     },
     {
       "id": "recWkA6iFtH2lnOh6",
@@ -34795,8 +34815,8 @@
       ],
       "website": "https://www.davosinnovationweek.com/",
       "imageUrl": null,
-      "seriesSlug": "DavosEvents2027",
-      "seriesName": "Davos Events"
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
     },
     {
       "id": "recgT0tPpnbL7UEvs",
@@ -34819,8 +34839,8 @@
       ],
       "website": "https://web3hubdavos.com/",
       "imageUrl": null,
-      "seriesSlug": "DavosEvents2027",
-      "seriesName": "Davos Events"
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
     },
     {
       "id": "rec4vEGMRjZvDxDpQ",
@@ -34843,8 +34863,8 @@
       ],
       "website": "https://events.weforum.org/en/events/world-economic-forum-annual-meeting-2027/home",
       "imageUrl": null,
-      "seriesSlug": "DavosEvents2027",
-      "seriesName": "Davos Events"
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
     },
     {
       "id": "recxpN06s52OZDqjV",
@@ -34868,8 +34888,8 @@
       ],
       "website": "https://lu.ma/pyth-a5m7",
       "imageUrl": "https://images.lumacdn.com/uploads/ay/bd03192f-84fe-4545-a0f5-110220f90cb2.png",
-      "seriesSlug": "DavosEvents2027",
-      "seriesName": "Davos Events"
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
     },
     {
       "id": "recuRkf4ZzyjOjZRf",
@@ -34895,6 +34915,30 @@
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "recutDEaZAav6ZSU9",
+      "kind": "main",
+      "name": "The Davos AI\nLeadership Circle",
+      "description": "A carefully curated circle of global CEOs, AI pioneers, investors and decision-makers convening in Davos to turn intelligence into meaningful relationships, partnerships and opportunities.",
+      "startTime": "2027-01-22",
+      "endTime": "2027-01-23",
+      "location": "Davos, Switzerland 🇨🇭",
+      "city": "Davos",
+      "country": "Switzerland 🇨🇭",
+      "organizer": "DavosCatalyst",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "VC",
+        "Institutional"
+      ],
+      "website": "https://davoscatalyst.com/davos-january-2027",
+      "imageUrl": null,
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
     },
     {
       "id": "recTCfLbHjaTTj2x7",
@@ -35275,8 +35319,8 @@
       ],
       "website": "https://www.generativeaiexpo.com/east/",
       "imageUrl": null,
-      "seriesSlug": "GenerativeAIExpo2027",
-      "seriesName": "Generative AI Expo 2027"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recsPuGGEJKpsNtlQ",
@@ -35322,8 +35366,8 @@
       ],
       "website": "https://www.africatechsummit.com/nairobi/",
       "imageUrl": "https://www.africatechsummit.com/wp-content/uploads/2026/10/9th-Editon-LinkedIn.png",
-      "seriesSlug": "AfricaTechSummitNairobi2027",
-      "seriesName": "Africa Tech Summit Nairobi 2027"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "reclH5Tek7Kul5p58",
@@ -35369,8 +35413,8 @@
       ],
       "website": "https://za27.adoptingbitcoin.org/",
       "imageUrl": "https://cdn.prod.website-files.com/6a048dadc189bf2603d2ee72/6a0d00186853e55e2edd77c3_web-opengraph.webp",
-      "seriesSlug": "AdoptingBitcoinCapeTown2027",
-      "seriesName": "Adopting Bitcoin Cape Town 2027"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "reco34shmvyypU5E0",
@@ -35958,8 +36002,8 @@
       ],
       "website": "https://miningdisrupt.com/",
       "imageUrl": "https://miningdisrupt.com/og-md.jpg",
-      "seriesSlug": "MiningDisrupt2027",
-      "seriesName": "Mining Disrupt 2027"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec6jotRLNFn5W5HR",
@@ -35981,16 +36025,16 @@
       ],
       "website": "https://www.globalaishow.com/abu-dhabi/",
       "imageUrl": "https://www.globalaishow.com/wp-content/uploads/2026/07/global-ai-show-abu-dhabi-og.webp",
-      "seriesSlug": "GlobalAIShow2027",
-      "seriesName": "Global AI Show"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recgPY7qSs86qmE6r",
       "kind": "main",
       "name": "PE4KS",
       "description": "The whole of onchain finance in one room.\nFour summits run in parallel. One pass admits all of them.",
-      "startTime": "2027-03-23",
-      "endTime": "2027-03-24",
+      "startTime": "2027-03-24",
+      "endTime": "2027-03-25",
       "location": "New York City, USA 🇺🇸",
       "city": "New York City",
       "country": "USA 🇺🇸",
@@ -36185,8 +36229,8 @@
       ],
       "website": "https://www.bitblockboom.com/ticket",
       "imageUrl": "https://static.wixstatic.com/media/f1b84b_39a26f344655495a8846a0607d0bb4dc~mv2.jpg/v1/fill/w_2123,h_1140,al_c/f1b84b_39a26f344655495a8846a0607d0bb4dc~mv2.jpg",
-      "seriesSlug": "BitBlockBoom2027",
-      "seriesName": "BitBlockBoom 2027"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec94B8Xt0av5qrqv",
@@ -36419,8 +36463,8 @@
       ],
       "website": "https://eurocrypt.iacr.org/2027/",
       "imageUrl": null,
-      "seriesSlug": "Eurocrypt2027",
-      "seriesName": "Eurocrypt 2027"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recdDM5KiU0OfKKwA",
@@ -36852,6 +36896,30 @@
       "seriesName": "Tech Week Boston"
     },
     {
+      "id": "recthJ79mzhicIsEv",
+      "kind": "main",
+      "name": "GITEX Africa",
+      "description": "THE LARGEST TECH & STARTUPS EVENT IN AFRICA\nAccelerating Africa’s Digital Economy in the Age of AI",
+      "startTime": "2027-04-26",
+      "endTime": "2027-04-28",
+      "location": "Marrakesh",
+      "city": "Marrakesh",
+      "country": null,
+      "organizer": "GITEX AFRICA",
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "AI",
+        "Infrastructure"
+      ],
+      "website": "https://gitexafrica.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recu5oXepIh9ZSl94",
       "kind": "main",
       "name": "Money20/20 Asia",
@@ -36922,8 +36990,8 @@
       ],
       "website": "https://www.reactmiami.com/",
       "imageUrl": null,
-      "seriesSlug": "ReactMiamiEvents2027",
-      "seriesName": "React Miami Events"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recN0KW9WQKZVXSkz",
