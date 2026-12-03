@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-12-02",
-  "seriesCount": 250,
-  "eventCount": 1794,
+  "importedAt": "2026-12-03",
+  "seriesCount": 256,
+  "eventCount": 1818,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -1329,6 +1329,36 @@
       "id": "recsMKJSU97FRzYz7",
       "title": "London Dec Events",
       "slug": "LondonDecEvents2026"
+    },
+    {
+      "id": "rec5h7NpVbQ3ksWee",
+      "title": "Korea Dec Events",
+      "slug": "KoreaDecEvents2026"
+    },
+    {
+      "id": "rec37o3PCXZQw0S2P",
+      "title": "NeurIPS Events",
+      "slug": "NeurIPSEvents2026"
+    },
+    {
+      "id": "recSB2eK8SZHLtJ4i",
+      "title": "Satoshi Roundtable XIII",
+      "slug": "SatoshiRoundtableXIII2027"
+    },
+    {
+      "id": "recFuRXBR4j6kNTro",
+      "title": "Miami Feb Events",
+      "slug": "MiamiFebEvents2027"
+    },
+    {
+      "id": "recuksrOz8G42Jmzs",
+      "title": "Fintech Week London",
+      "slug": "FintechWeekLondon2027"
+    },
+    {
+      "id": "recI0Z0VUhT0jTruY",
+      "title": "EthCC [11]",
+      "slug": "EthCC[11]2028"
     }
   ],
   "events": [
@@ -34034,6 +34064,29 @@
       "seriesName": "London Dec Events"
     },
     {
+      "id": "recM2xUgL9d0s3Kdk",
+      "kind": "main",
+      "name": "WEBCONGRESS MIAMI",
+      "description": "We are back in Miami with our 2027 event, meet inspiring speakers & brands, discuss trends, tech, marketing, blockchain & have fun!",
+      "startTime": "2026-12-01",
+      "endTime": "2026-12-02",
+      "location": "Miami, USA 🇺🇸",
+      "city": "Miami",
+      "country": "USA 🇺🇸",
+      "organizer": "webcongress",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Other"
+      ],
+      "website": "https://www.eventbrite.com/e/webcongress-miami-2027-tickets-761912379437",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recAebWcEdzIJubVg",
       "kind": "main",
       "name": "Florida Family Office & High Net Worth Conference",
@@ -34056,6 +34109,30 @@
       "imageUrl": null,
       "seriesSlug": "ArtBaselMiamiEvents2026",
       "seriesName": "Art Basel Miami Events"
+    },
+    {
+      "id": "recsj7GPHiUzxyidc",
+      "kind": "main",
+      "name": "Innovate Payments Forum",
+      "description": "Where regulators, government and FinTech leaders shape the future of UK payments.",
+      "startTime": "2026-12-02",
+      "endTime": "2026-12-02",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "Innovate Finance",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "Stablecoins",
+        "TradFi",
+        "Other"
+      ],
+      "website": "https://www.innovatefinance.com/paymentsforum/",
+      "imageUrl": null,
+      "seriesSlug": "LondonDecEvents2026",
+      "seriesName": "London Dec Events"
     },
     {
       "id": "receWWMx2cpHGSFoJ",
@@ -34198,6 +34275,31 @@
       "seriesName": "AI Events"
     },
     {
+      "id": "rec6pQqb2RTUgYnfA",
+      "kind": "main",
+      "name": "Yellow Korea Meetup #4",
+      "description": "📅 일시: 2026년 12월 5일 (토) 오후 1:00 – 3:00 KST📍 장소: 앙트레블 강남 (Cafe en Travel · 서울 강남구 강남대로102길 45)🎟️ 참가비: 무료 신청 (신청 즉시 확정 · 처음 오시는 분도 환영합니다!)지난 Meetup #1~#3에서 약 290여 명의 빌더, 크리에이터, 커뮤니티 멤버분들과 서울에서 만났습니다.네 번째로 열리는 이번 토요일 오후 커피챗에서는 최근 @Yellow가 집중하고 있는 세 가지 핵심 흐름을 한국어로 쉽고 편하게 나눕니다.딱딱한 강의나 코딩 실습 없이 누구나 편하게 와서 대화하는 자리입니다. 노트북, 지갑 연결, 토큰 구매는 전혀 필요하지 않습니다.Sat, Dec 5, 2026 · 1:00 – 3:00 PM KST · Cafe en Travel, GangnamFree registration — instant confirmation! First-timers are warmly welcome!Join our 4th Yellow Korea Meetup in Seoul for a relaxed Saturday afternoon pizza & coffee chat exploring @Yellow's latest narrative:No coding, laptop, wallet connection, or token purchase required. Pizza, soft drinks, and hot/cold water are provided.🐦 [선택] 공식 X 공지 인용 · 현장 후기 퀘스트 (+20 XP)공식 X 공지( https://x.com/Yellow__Korea/status/2127555874340344200 )에 한 줄 기대평을 인용하거나 현장 @YellowKorea_bot 메뉴로 사진을 남기시면 +20 XP가 적립됩니다.",
+      "startTime": "2026-12-05",
+      "endTime": "2026-12-05",
+      "location": "Seoul, Korea 🇰🇷",
+      "city": "Seoul",
+      "country": "Korea 🇰🇷",
+      "organizer": "Seung Hyun Lee",
+      "tags": [
+        "Other",
+        "Ethereum/EVM"
+      ],
+      "topics": [
+        "AI",
+        "Community",
+        "Markets"
+      ],
+      "website": "https://lu.ma/yellowkr4",
+      "imageUrl": "https://images.lumacdn.com/uploads/xp/28b07322-14df-4f70-898f-8077a211b92c.png",
+      "seriesSlug": "KoreaDecEvents2026",
+      "seriesName": "Korea Dec Events"
+    },
+    {
       "id": "rec3hMj1tAXngi2Lf",
       "kind": "main",
       "name": "NeurIPS: Sydney",
@@ -34217,8 +34319,8 @@
       ],
       "website": "https://nips.cc/",
       "imageUrl": null,
-      "seriesSlug": "AIEvents",
-      "seriesName": "AI Events"
+      "seriesSlug": "NeurIPSEvents2026",
+      "seriesName": "NeurIPS Events"
     },
     {
       "id": "recwmn7Af3cgAqk6Z",
@@ -34387,6 +34489,31 @@
       "seriesName": "Abu Dhabi Finance Week"
     },
     {
+      "id": "rec1P86FkmackJi3d",
+      "kind": "main",
+      "name": "Agentic Payments Korea",
+      "description": "XRP 생태계와 AI 에이전트 결제의 다음 가능성을 서울에서 만나보세요.t54가 주최하고 XRP Asia, XRPL Korea를 비롯한 리플 생태계의 플레이어 Arco, City Protocol, Elephants, Tria, Evernorth, Wellbian, Soil, SIVAX, Wavebridge, Time Leverage, Axelar, Altair가 함께하는 이번 밋업은 2026년 10월 XRP Asia의 출범을 기념하며 아시아 내 가장 핵심 지역 중 하나인 서울에서 XRP/XRPL 커뮤니티, 빌더, 기술 기업, 금융 업계 관계자들이 모여 AI 에이전트가 결제를 실행하는 미래와 XRP/XRPL의 역할을 살펴보는 자리입니다.XRP 생태계의 다양한 팀들과 새로운 결제 기술의 가능성을 탐색하고, XRP를 기반으로 빌딩하고 있는 빌더들과 만나보세요.프로그램18:00 - 18:30 리셉션 & 데모18:30 - 18:35 행사 소개 및 파트너사 소개18:35 - 18:45 Introducing XRP Asia (Sabrina Tachdjian, XRP Asia 대표)18:45 - 18:55 에이전트 경제에는 신뢰가 필요합니다 (정지연, t54 Labs APAC 리드)18:55 - 19:05 AI 에이전트와 자산운용의 미래 (Joseph Choi, Arco 코파운더)19:05 - 19:15 Agentic Commerce에서 Agentic Investment로: 구조화상품으로 확장하는 AI 투자 (Johnny Youn, SIVAX 제품 리드)19:15 - 19:25 Agent payments meet enterprise consumption (Joey Ni, Altair CEO)19:25 - 19:35 AI 결제, 어디까지 맡길 수 있을까? (Jake Ku, XRPL 그로스 리드)19:35 - 19:45 날씨를 사는 기계들 - 에이전트 결제와 날씨 경제가 만나는 자리 (김성환, Wellbian Labs 대표)19:45 - 19:55 쉬는시간19:55 - 2...",
+      "startTime": "2026-12-07",
+      "endTime": "2026-12-07",
+      "location": "Seoul, Korea 🇰🇷",
+      "city": "Seoul",
+      "country": "Korea 🇰🇷",
+      "organizer": "t54 Labs",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI",
+        "DeFi",
+        "Infrastructure"
+      ],
+      "website": "https://lu.ma/o7uxaja6",
+      "imageUrl": "https://images.lumacdn.com/uploads/vb/d1d91bee-ce23-4cb0-b446-77babaf73592.png",
+      "seriesSlug": "KoreaDecEvents2026",
+      "seriesName": "Korea Dec Events"
+    },
+    {
       "id": "recxKbGLr2B5Ep2bj",
       "kind": "main",
       "name": "FTT Fintech Festival",
@@ -34446,6 +34573,27 @@
       "topics": [],
       "website": "https://expandnorthstar.com",
       "imageUrl": null,
+      "seriesSlug": "BlockchainLifeWeek2026",
+      "seriesName": "Blockchain Life Week"
+    },
+    {
+      "id": "recakitI7H1sSIkDs",
+      "kind": "main",
+      "name": "Capital Market Summit",
+      "description": "Where the region’s issuers, investors and market builders meet to shape the year ahead. 8–9 Dec 2026, Madinat Jumeirah, Dubai. Hosted by Dubai Financial Market.",
+      "startTime": "2026-12-08",
+      "endTime": "2026-12-09",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.capitalmarketsummit.ae/",
+      "imageUrl": "https://res.cloudinary.com/dubaifinancialmarket/image/upload/c_fill,w_1200,h_630,g_auto,f_jpg,q_auto/summit2026/CMS-2025-IMCMS-2025-4733",
       "seriesSlug": "BlockchainLifeWeek2026",
       "seriesName": "Blockchain Life Week"
     },
@@ -34536,6 +34684,30 @@
       "imageUrl": null,
       "seriesSlug": "AbuDhabiFinanceWeek2026",
       "seriesName": "Abu Dhabi Finance Week"
+    },
+    {
+      "id": "rec4MMt9mShTv9ieh",
+      "kind": "main",
+      "name": "INVESTING IN THE NEXT WAVE",
+      "description": "Turning an early-stage business into an investment-ready, scalable company involves more than securing funding. Founders need to understand what investors look for and how factors such as market fit, regulatory readiness, talent and strategic partnerships influence business growth.",
+      "startTime": "2026-12-10",
+      "endTime": "2026-12-10",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": "DMCC",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "VC",
+        "Gaming",
+        "DeFi"
+      ],
+      "website": "https://landing.dmcc.ae/investing-in-the-next-wave-digital-finance-and-gaming",
+      "imageUrl": null,
+      "seriesSlug": "BlockchainLifeWeek2026",
+      "seriesName": "Blockchain Life Week"
     },
     {
       "id": "recDvu3zCIaWIM4Zt",
@@ -34821,7 +34993,7 @@
     {
       "id": "recgT0tPpnbL7UEvs",
       "kind": "main",
-      "name": "Web3 Hub Davos",
+      "name": "The Hub Davos",
       "description": "WHERE THE FUTURE OF TECHNOLOGY\nMEETS THE LEADERS SHAPING IT",
       "startTime": "2027-01-18",
       "endTime": "2027-01-21",
@@ -34964,6 +35136,30 @@
       "seriesName": ""
     },
     {
+      "id": "recWq55LIuwG2RGNG",
+      "kind": "main",
+      "name": "Satoshi Roundtable XIII",
+      "description": "No information at this moment",
+      "startTime": "2027-01-25",
+      "endTime": "2027-01-28",
+      "location": "San Juan, Puerto Rico 🇵🇷",
+      "city": "San Juan",
+      "country": "Puerto Rico 🇵🇷",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "VC",
+        "Community",
+        "Institutional"
+      ],
+      "website": "https://satoshiroundtable.org/registration-2/",
+      "imageUrl": null,
+      "seriesSlug": "SatoshiRoundtableXIII2027",
+      "seriesName": "Satoshi Roundtable XIII"
+    },
+    {
       "id": "recFF6a7AhPklLMnI",
       "kind": "main",
       "name": "BlockDown Festival Dubai",
@@ -35010,6 +35206,29 @@
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "recgPVNFYNJxBsLhG",
+      "kind": "main",
+      "name": "Global Family Office Investment Summit",
+      "description": "The Global Family Office Investment Summit (GFOIS), founded by Anthony Ritossa, unites family offices, investors, and leaders to shape global impact.",
+      "startTime": "2027-01-27",
+      "endTime": "2027-01-28",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional"
+      ],
+      "website": "https://www.gfois.com/",
+      "imageUrl": "https://static.wixstatic.com/media/ec1f5b_fce30c8336084908addd72cdd18871e6%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/ec1f5b_fce30c8336084908addd72cdd18871e6%7Emv2.jpg",
+      "seriesSlug": "BlockDownEvents2027",
+      "seriesName": "BlockDown Events"
     },
     {
       "id": "recDDtJanqwE11NaW",
@@ -35203,6 +35422,31 @@
       "seriesName": "Consensus HK Events"
     },
     {
+      "id": "reciveJk9E9dFm4nA",
+      "kind": "main",
+      "name": "SPARK",
+      "description": "The creative show of unity for content and technology",
+      "startTime": "2027-02-03",
+      "endTime": "2027-02-04",
+      "location": "Barcelona, Spain 🇪🇸",
+      "city": "Barcelona",
+      "country": "Spain 🇪🇸",
+      "organizer": "SparkExpoShow",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI",
+        "Media",
+        "Gaming"
+      ],
+      "website": "https://spark-expo.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec9HNdjBiF0UZ3dd",
       "kind": "main",
       "name": "Summit Lake Tahoe",
@@ -35274,9 +35518,32 @@
       "seriesName": "BlockDown Events"
     },
     {
+      "id": "recWLmfLiWo3b9xSH",
+      "kind": "main",
+      "name": "The Financial Club Retreat",
+      "description": "FKA Fintech Retreat & DeFi Retreat. \nThe Financial Club Retreat is an annual, curated gathering for senior leaders across fintech, banking, digital assets, AI, financial infrastructure, capital, policy, risk, and compliance.",
+      "startTime": "2027-02-05",
+      "endTime": "2027-02-05",
+      "location": "San Francisco, USA 🇺🇸",
+      "city": "San Francisco",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://financialclub.com/retreats",
+      "imageUrl": "https://financialclub.com/images/logo_text.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recWh9QAVEqZu9YGB",
       "kind": "main",
-      "name": "Developer Week 2027",
+      "name": "Developer Week",
       "description": "DeveloperWeek 2027 is the largest developer & AI engineer conference + expo including the DeveloperWeek 2027 Conference & Expo, 1,000+ attendee hackathon, a series of workshops, technical talks, and keynotes.",
       "startTime": "2027-02-09",
       "endTime": "2027-02-11",
@@ -35296,8 +35563,8 @@
       ],
       "website": "https://www.developerweek.com/",
       "imageUrl": null,
-      "seriesSlug": "DeveloperWeek2027",
-      "seriesName": "Developer Week 2027"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recVRA0V1P6B2Gn4N",
@@ -35325,7 +35592,7 @@
     {
       "id": "recsPuGGEJKpsNtlQ",
       "kind": "main",
-      "name": "Peaks ",
+      "name": "PEAKS VII",
       "description": "An alpine summit for 120 founders & investors building crypto, fintech & AI. Three days on the mountain, off the record.\n\n",
       "startTime": "2027-02-10",
       "endTime": "2027-02-12",
@@ -35338,7 +35605,8 @@
       ],
       "topics": [
         "VC",
-        "Community"
+        "Community",
+        "DeFi"
       ],
       "website": "https://gopeaks.xyz",
       "imageUrl": null,
@@ -35370,6 +35638,29 @@
       "seriesName": ""
     },
     {
+      "id": "recEfRqjdor44UUuU",
+      "kind": "main",
+      "name": "SiGMA Africa",
+      "description": "No information at this moment",
+      "startTime": "2027-02-15",
+      "endTime": "2027-02-17",
+      "location": "Cape Town, South Africa 🇿🇦",
+      "city": "Cape Town",
+      "country": "South Africa 🇿🇦",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Other"
+      ],
+      "website": "https://sigma.world/summits/africa/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "reclH5Tek7Kul5p58",
       "kind": "main",
       "name": "Fintech Meetup",
@@ -35388,6 +35679,54 @@
         "TradFi"
       ],
       "website": "https://fintechmeetup.com/home",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec5thdoyolHyBxWN",
+      "kind": "main",
+      "name": "Global Alts Miami",
+      "description": "Four days of exclusive LP-GP meetings, world-class speakers, and unparalleled networking at the intersection of capital and opportunity.",
+      "startTime": "2027-02-22",
+      "endTime": "2027-02-25",
+      "location": "Miami, USA 🇺🇸",
+      "city": "Miami",
+      "country": "USA 🇺🇸",
+      "organizer": "iConnections",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "VC",
+        "Institutional",
+        "Markets"
+      ],
+      "website": "https://iconnections.io/global-alts-miami/",
+      "imageUrl": null,
+      "seriesSlug": "MiamiFebEvents2027",
+      "seriesName": "Miami Feb Events"
+    },
+    {
+      "id": "recv0tDb5g7wVJY4Z",
+      "kind": "main",
+      "name": "Digital Asset Risk Management and Operations",
+      "description": "This marcus evans conference focuses on strengthening risk controls and operational infrastructure to support institutional adoption of digital assets across North America. Dates and venue were not rendered on the page.",
+      "startTime": "2027-02-24",
+      "endTime": "2027-02-25",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Institutional",
+        "DeFi"
+      ],
+      "website": "https://www.marcusevans.com/conferences/digitalassetrisk",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -35528,6 +35867,29 @@
       ],
       "website": "https://islanddao.org/",
       "imageUrl": "https://pbs.twimg.com/card_img/2126512659520475137/xKOzlPkH?format=jpg&name=medium",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recNxMXNW2k6fgzdY",
+      "kind": "main",
+      "name": "ETHGeneva",
+      "description": "Ethereum conference in Geneva.",
+      "startTime": "2027-03-01",
+      "endTime": "2027-03-10",
+      "location": "Geneva, Switzerland 🇨🇭",
+      "city": "Geneva",
+      "country": "Switzerland 🇨🇭",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Ethereum/EVM"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://ethgeneva.com/",
+      "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -36029,6 +36391,27 @@
       "seriesName": ""
     },
     {
+      "id": "recEwOuKbr8otCw3k",
+      "kind": "main",
+      "name": "Vault Summit",
+      "description": "Vault Summit is a global conference series focused on onchain vault infrastructure for institutional asset management",
+      "startTime": "2027-03-23",
+      "endTime": "2027-03-23",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "Morpho Labs",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://vaultsummit.xyz/",
+      "imageUrl": "https://sbcbnzaajijsbkrjsmec.supabase.co/storage/v1/object/public/event_submission_banners/VaultSummit_2026-12-02T12-26.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recgPY7qSs86qmE6r",
       "kind": "main",
       "name": "PE4KS",
@@ -36139,6 +36522,29 @@
       "imageUrl": null,
       "seriesSlug": "AIBCEurasiaEvents2027",
       "seriesName": "AIBC Eurasia Events"
+    },
+    {
+      "id": "rec4F3pH2DLmDK3cO",
+      "kind": "main",
+      "name": "Strategy World",
+      "description": "Bitcoin for Corporations is Strategy’s programme on corporate Bitcoin adoption for executives, investors and treasury teams. The 2027 edition runs on 31 March and 1 April in Orlando as part of Strategy World 2027, which runs from 29 March to 1 April. Michael Saylor is listed as a keynote speak",
+      "startTime": "2027-03-29",
+      "endTime": "2027-04-01",
+      "location": "Orlando, USA 🇺🇸",
+      "city": "Orlando",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://www.strategy.com/world27",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recuBEcF7SWvX6brV",
@@ -36902,9 +37308,9 @@
       "description": "THE LARGEST TECH & STARTUPS EVENT IN AFRICA\nAccelerating Africa’s Digital Economy in the Age of AI",
       "startTime": "2027-04-26",
       "endTime": "2027-04-28",
-      "location": "Marrakesh",
+      "location": "Marrakesh, Morocco 🇲🇦",
       "city": "Marrakesh",
-      "country": null,
+      "country": "Morocco 🇲🇦",
       "organizer": "GITEX AFRICA",
       "tags": [
         "Conference",
@@ -37806,6 +38212,56 @@
       "seriesName": "Toronto Tech Week"
     },
     {
+      "id": "rec45YKSLSnPVB0Sm",
+      "kind": "main",
+      "name": "Fintech on the Seas",
+      "description": "Fintech on the Seas brings together the world’s leading regulators, investors, and innovators for an exclusive experience across the British Virgin IslandsEngage in high-impact discussions, build meaningful connections, and gain insights that shape the future of digital finance—while immersed in one of the world’s most extraordinary settings.\n\nVisit www.fintechontheseas.com to learn more about the region's most influential virtual assets event and RSVP.",
+      "startTime": "2027-05-31",
+      "endTime": "2027-06-02",
+      "location": "Road Town, UK 🇬🇧",
+      "city": "Road Town",
+      "country": "UK 🇬🇧",
+      "organizer": "BVI Finance",
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "Markets"
+      ],
+      "website": "https://lu.ma/2gla0afw",
+      "imageUrl": "https://images.lumacdn.com/uploads/i7/fed19ffe-0f37-4182-ade9-4b7c17b24ca1.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec97jPwPqtQP0V7O",
+      "kind": "main",
+      "name": "PE4KS",
+      "description": "The whole of modern finance in one room. Four summits run in parallel. One pass admits all of them.",
+      "startTime": "2027-05-31",
+      "endTime": "2027-06-01",
+      "location": "Paris, France 🇫🇷",
+      "city": "Paris",
+      "country": "France 🇫🇷",
+      "organizer": "Party Action People",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Stablecoins",
+        "RWA",
+        "AI"
+      ],
+      "website": "https://www.pe4ks.com/par",
+      "imageUrl": "https://sbcbnzaajijsbkrjsmec.supabase.co/storage/v1/object/public/event_submission_banners/PE4KS_2026-12-02T12-02.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recf2gciEOc8VDLi6",
       "kind": "main",
       "name": "Proof of Talk",
@@ -38042,6 +38498,30 @@
         "Institutional"
       ],
       "website": "https://chicago-wealth.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recf2L3EBRnw6vFZ4",
+      "kind": "main",
+      "name": "Neo-cypherpunk Summit",
+      "description": "Neo-Cypherpunk Summit unites movements, thinkers & activists powered by the joy of a new techno-socio-political act.",
+      "startTime": "2027-06-13",
+      "endTime": "2027-06-13",
+      "location": "Berlin, Germany 🇩🇪",
+      "city": "Berlin",
+      "country": "Germany 🇩🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [
+        "Privacy",
+        "Infrastructure"
+      ],
+      "website": "https://luma.com/u99lzvan",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -38634,7 +39114,7 @@
         "DeFi",
         "Institutional"
       ],
-      "website": "https://www.salt.org/events/wyoming-blockchain-symposium-2027",
+      "website": "https://www.salt.org/events/wyoming-frontier-forum-2027",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -39119,6 +39599,27 @@
       "seriesName": "Sibos SG Events"
     },
     {
+      "id": "recErwvqwyoHNIrck",
+      "kind": "main",
+      "name": "Fintech Week London",
+      "description": "Five days of fintech events across London.",
+      "startTime": "2027-09-20",
+      "endTime": "2027-09-24",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://fintechweek.london/",
+      "imageUrl": null,
+      "seriesSlug": "FintechWeekLondon2027",
+      "seriesName": "Fintech Week London"
+    },
+    {
       "id": "recBoEnscWZ1SZ2f9",
       "kind": "main",
       "name": "ALL IN",
@@ -39455,6 +39956,30 @@
       "seriesName": "Devcon Side Events"
     },
     {
+      "id": "recjWiuCJ4MWmqaF5",
+      "kind": "main",
+      "name": "ICAEW Annual Conference",
+      "description": "How can business overcome its biggest challenges – live at ICAEW Conference",
+      "startTime": "2027-10-14",
+      "endTime": "2027-10-14",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "TradFi"
+      ],
+      "website": "https://latest.icaew.com/p/47WY-17BF/icaew-annual-conference-2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recrOFkc0BsIUsxmq",
       "kind": "main",
       "name": "Money 20/20 USA",
@@ -39526,6 +40051,30 @@
       "imageUrl": null,
       "seriesSlug": "Money2020USEvents2027",
       "seriesName": "Money 20/20 US Events"
+    },
+    {
+      "id": "recQs4B8ZyVShJLhn",
+      "kind": "main",
+      "name": "FII10",
+      "description": "FII10 MOVING TO 2027\nAs we approach a major milestone for our global community, the Future Investment Initiative (FII) Institute announces that the tenth edition of our flagship conference, FII10 “The Power of Legacy,” originally scheduled for October 26–29, 2026, in Riyadh, will now take place in 2027.\n\nThis decision comes from a deep commitment to our partners, members, speakers, and delegates. Because this is our landmark tenth edition, we want to ensure it delivers the full scale, extraordinary quality, and unforgettable impact that our community has come to expect and truly deserves. A decade of partnership and shared vision deserves nothing less than our absolute best.",
+      "startTime": "2027-10-25",
+      "endTime": "2027-10-28",
+      "location": "Riyadh, Saudi Arabia 🇸🇦",
+      "city": "Riyadh",
+      "country": "Saudi Arabia 🇸🇦",
+      "organizer": "FII_Institute1",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI",
+        "Institutional"
+      ],
+      "website": "https://fii-institute.org/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec1aV0AOiWjL1sar",
@@ -39721,6 +40270,31 @@
       "seriesName": "FTT Fintech Events"
     },
     {
+      "id": "recSEEDta479n7IF4",
+      "kind": "main",
+      "name": "6th Private Wealth Middle East Forum",
+      "description": "No information at this moment",
+      "startTime": "2027-11-10",
+      "endTime": "2027-11-12",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "RWA"
+      ],
+      "website": "https://www.marketsgroup.org/forums/private-wealth-middle-east-forum",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recndJleBceDXDJCz",
       "kind": "main",
       "name": "SuperReturn Europe",
@@ -39793,6 +40367,30 @@
       "imageUrl": null,
       "seriesSlug": "Money2020AU2028",
       "seriesName": "Money20/20 AU"
+    },
+    {
+      "id": "recMA1iqSYDelmgPI",
+      "kind": "main",
+      "name": "EthCC [11]",
+      "description": "The Ethereum Community Conference (EthCC) is the largest and longest-running annual European Ethereum event focused on technology and community. Four intense days of conferences, networking and learning.",
+      "startTime": "2028-04-03",
+      "endTime": "2028-04-06",
+      "location": "Cannes, France 🇫🇷",
+      "city": "Cannes",
+      "country": "France 🇫🇷",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Ethereum/EVM"
+      ],
+      "topics": [
+        "Infrastructure",
+        "Community"
+      ],
+      "website": "https://ethcc.io/",
+      "imageUrl": null,
+      "seriesSlug": "EthCC[11]2028",
+      "seriesName": "EthCC [11]"
     }
   ]
 }
