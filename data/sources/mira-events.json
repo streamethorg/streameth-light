@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-12-03",
-  "seriesCount": 256,
-  "eventCount": 1818,
+  "importedAt": "2026-12-04",
+  "seriesCount": 258,
+  "eventCount": 1873,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -1359,6 +1359,16 @@
       "id": "recI0Z0VUhT0jTruY",
       "title": "EthCC [11]",
       "slug": "EthCC[11]2028"
+    },
+    {
+      "id": "recG3bPmXMd4D1tCb",
+      "title": "Techarena Side Events",
+      "slug": "TecharenaSideEvents2027"
+    },
+    {
+      "id": "recDdI75IFDNJE9Ll",
+      "title": "NY Fintech Week",
+      "slug": "NYFintechWeek2027"
     }
   ],
   "events": [
@@ -34230,6 +34240,28 @@
       "seriesName": "AI Events"
     },
     {
+      "id": "rec6wgH4uGye9aiuZ",
+      "kind": "main",
+      "name": "Adopt AI",
+      "description": "The leading international business summit for AI adoption.",
+      "startTime": "2026-12-03",
+      "endTime": "2026-12-04",
+      "location": "Paris, France 🇫🇷",
+      "city": "Paris",
+      "country": "France 🇫🇷",
+      "organizer": "Artefact",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://adoptai.artefact.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recpnV1l2ZdYBvrOO",
       "kind": "main",
       "name": "Art Basel Miami",
@@ -34514,6 +34546,26 @@
       "seriesName": "Korea Dec Events"
     },
     {
+      "id": "recqEa3S7ykAM635o",
+      "kind": "main",
+      "name": "ALTSMIA",
+      "description": "ALTSMIA is an education-focused alternative investment event designed to bring the investor community together for a full day of dialogue and discussion on the most relevant topics facing investors and managers today.",
+      "startTime": "2026-12-07",
+      "endTime": "2026-12-08",
+      "location": "Miami, USA 🇺🇸",
+      "city": "Miami",
+      "country": "USA 🇺🇸",
+      "organizer": "CAIA Association",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://marketsgroup.org/forums/altsmia",
+      "imageUrl": null,
+      "seriesSlug": "ArtBaselMiamiEvents2026",
+      "seriesName": "Art Basel Miami Events"
+    },
+    {
       "id": "recxKbGLr2B5Ep2bj",
       "kind": "main",
       "name": "FTT Fintech Festival",
@@ -34780,6 +34832,31 @@
       "seriesName": ""
     },
     {
+      "id": "rec9Qyd8eWdgjS5BQ",
+      "kind": "main",
+      "name": "ETHChiangmai & Longevity Hackathon 2026",
+      "description": "ETHChiangmai & Longevity Hackathon 2026 brings builders from Web3, AI and Longevity to Chiang Mai on December 26-27 at 4Seas Nimman. Over two days, teams of 1-4 build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better.\n\n10,000 USDT across four tracks:\n- PayFi & RWA (3,000 USDT): payments, crypto cards, merchant acceptance, remittances, real-world assets, agentic payments\n- Longevity (3,000 USDT): movement, sleep, biohacking, peptides, AI health companions. No Web3 requirement\n- Privacy & Data Sovereignty (3,000 USDT): ZK, FHE, private identity, health data sovereignty, private AI\n- Cosmo-Localism (1,000 USDT bonus): build for real users in Southeast Asia, can be combined with any track\n\nAI is welcome in every track, and any tech stack is welcome. Free to join. Apply by Dec 20: https://chiangmai.devfolio.co/ - Info: https://ethchiangmai.com",
+      "startTime": "2026-12-26",
+      "endTime": "2026-12-27",
+      "location": "Chiang Mai, Thailand 🇹🇭",
+      "city": "Chiang Mai",
+      "country": "Thailand 🇹🇭",
+      "organizer": "0x09A0…Cbb8",
+      "tags": [
+        "Hack",
+        "Ethereum/EVM"
+      ],
+      "topics": [
+        "Stablecoins",
+        "Privacy",
+        "AI"
+      ],
+      "website": "https://chiangmai.devfolio.co/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recBHG0C9kQxnrUOt",
       "kind": "main",
       "name": "CES",
@@ -35017,7 +35094,7 @@
     {
       "id": "rec4vEGMRjZvDxDpQ",
       "kind": "main",
-      "name": "World Economic Forum Annual Meeting",
+      "name": "World Economic Forum",
       "description": "Under the theme Deliberate Conversations on the Future, leaders from over 100 governments, 1,000 leading global companies, major international organizations, civil society, academia and media will come together to support ambitious thinking and decisive action on the priorities that will shape our future.",
       "startTime": "2027-01-18",
       "endTime": "2027-01-22",
@@ -35037,6 +35114,29 @@
       "imageUrl": null,
       "seriesSlug": "SwitzerlandJanEvents2027",
       "seriesName": "Switzerland Jan Events"
+    },
+    {
+      "id": "recpezi9IgxoNMUTe",
+      "kind": "main",
+      "name": "uncorrelated Miami",
+      "description": "A better way to attend Miami alts week!",
+      "startTime": "2027-01-19",
+      "endTime": "2027-01-21",
+      "location": "Miami, USA 🇺🇸",
+      "city": "Miami",
+      "country": "USA 🇺🇸",
+      "organizer": "uncorrelatedalts",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "VC",
+        "Markets"
+      ],
+      "website": "https://www.uncorrelatedalts.com/miami27-home",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recxpN06s52OZDqjV",
@@ -35094,7 +35194,7 @@
       "name": "The Davos AI\nLeadership Circle",
       "description": "A carefully curated circle of global CEOs, AI pioneers, investors and decision-makers convening in Davos to turn intelligence into meaningful relationships, partnerships and opportunities.",
       "startTime": "2027-01-22",
-      "endTime": "2027-01-23",
+      "endTime": "2027-01-22",
       "location": "Davos, Switzerland 🇨🇭",
       "city": "Davos",
       "country": "Switzerland 🇨🇭",
@@ -35158,6 +35258,28 @@
       "imageUrl": null,
       "seriesSlug": "SatoshiRoundtableXIII2027",
       "seriesName": "Satoshi Roundtable XIII"
+    },
+    {
+      "id": "recnNfnKCv7dlK1sI",
+      "kind": "main",
+      "name": "Business Transformation World Summit",
+      "description": "WINNING THROUGH UNCERTAINTY",
+      "startTime": "2027-01-25",
+      "endTime": "2027-01-27",
+      "location": "Florida, USA 🇺🇸",
+      "city": "Florida",
+      "country": "USA 🇺🇸",
+      "organizer": "IQPC",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://www.processexcellencenetwork.com/events-business-transformation-world-summit",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recFF6a7AhPklLMnI",
@@ -35375,6 +35497,29 @@
       "seriesName": "Cayman Crypto Week"
     },
     {
+      "id": "recnXPBMA2XRecsJ1",
+      "kind": "main",
+      "name": "16th Annual Global Fund Finance Symposium",
+      "description": "The Fund Finance Association’s annual symposiums bring together investors, fund managers, bankers, service providers and lawyers for education and networking within the fund finance market. FFA hosts annual events in Miami, London, and Asia.",
+      "startTime": "2027-02-01",
+      "endTime": "2027-02-03",
+      "location": "Miami, USA 🇺🇸",
+      "city": "Miami",
+      "country": "USA 🇺🇸",
+      "organizer": "FundFinanceAssociation",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "VC"
+      ],
+      "website": "https://fundfinanceassociation.com/events/americas/02-01-27-global-symposium/#about",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recmNsycVlidSv3e8",
       "kind": "main",
       "name": "IPEM Wealth Cannes",
@@ -35442,6 +35587,52 @@
         "Gaming"
       ],
       "website": "https://spark-expo.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec8bvrfo8naNWdkU",
+      "kind": "main",
+      "name": "Techarena",
+      "description": "Scandinavia's Biggest Tech & Business Event",
+      "startTime": "2027-02-03",
+      "endTime": "2027-02-04",
+      "location": "Stockholm, Sweden 🇸🇪",
+      "city": "Stockholm",
+      "country": "Sweden 🇸🇪",
+      "organizer": "Techarenan",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "VC",
+        "AI",
+        "Community"
+      ],
+      "website": "https://techarena.se/",
+      "imageUrl": null,
+      "seriesSlug": "TecharenaSideEvents2027",
+      "seriesName": "Techarena Side Events"
+    },
+    {
+      "id": "reckEOSN9yuC9QdEy",
+      "kind": "main",
+      "name": "AI & Big Data Expo Global",
+      "description": "AI & Big Data Expo Global – Leading UK AI Conference\nThe Leading UK Event for Enterprise AI and Big Data",
+      "startTime": "2027-02-03",
+      "endTime": "2027-02-04",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "AI & Big Data Expo",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://www.ai-expo.net/global/",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -35541,6 +35732,29 @@
       "seriesName": ""
     },
     {
+      "id": "rece58EHkVpH7C5St",
+      "kind": "main",
+      "name": "AI and Automation in Audit for Financial Institutions",
+      "description": "Enhance internal audit capabilities by leveraging AI, while preserving accuracy and efficiency",
+      "startTime": "2027-02-08",
+      "endTime": "2027-02-10",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "Marcus Evans",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "TradFi"
+      ],
+      "website": "https://www.marcusevans.com/conferences/ai-audit",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recWh9QAVEqZu9YGB",
       "kind": "main",
       "name": "Developer Week",
@@ -35590,6 +35804,50 @@
       "seriesName": ""
     },
     {
+      "id": "rect59fazn6OpiYWb",
+      "kind": "main",
+      "name": "AI in Risk Management for Financial Institutions",
+      "description": "Drive the next generation of AI-powered risk management for financial institutions.",
+      "startTime": "2027-02-09",
+      "endTime": "2027-02-10",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "Marcus Evans",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "TradFi",
+        "Security"
+      ],
+      "website": "https://www.marcusevans.com/conferences/airiskmanagement",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "reci8HOOT5vNgPWPI",
+      "kind": "main",
+      "name": "AI Dev World",
+      "description": "World’s Largest AI & Machine Learning Developer Conference",
+      "startTime": "2027-02-09",
+      "endTime": "2027-02-11",
+      "location": "Santa Clara, USA 🇺🇸",
+      "city": "Santa Clara",
+      "country": "USA 🇺🇸",
+      "organizer": "DeveloperWeek",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://aidevworld.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recsPuGGEJKpsNtlQ",
       "kind": "main",
       "name": "PEAKS VII",
@@ -35616,7 +35874,7 @@
     {
       "id": "reczDKwkcFlkEYHxR",
       "kind": "main",
-      "name": "Africa Tech Summit Nairobi",
+      "name": "Africa Tech Summit",
       "description": "Africa Tech Summit Nairobi connects African tech corporates, investors, startups, fintech, and climate leaders at the leading Africa tech event.",
       "startTime": "2027-02-10",
       "endTime": "2027-02-11",
@@ -35634,6 +35892,31 @@
       ],
       "website": "https://www.africatechsummit.com/nairobi/",
       "imageUrl": "https://www.africatechsummit.com/wp-content/uploads/2026/10/9th-Editon-LinkedIn.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recYEh1yNw8F6AtYf",
+      "kind": "main",
+      "name": "Frankfurt Digital Finance",
+      "description": "FRANKFURT DIGITAL FINANCE is an international conference committed to accelerating innovation and advancing the digital transformation of Europe’s financial industry. As Germany’s only English-speaking conference of its kind, it connects Frankfurt with leading European ecosystems and serves as a gateway for global tech hubs into Europe’s financial and fintech centers.",
+      "startTime": "2027-02-10",
+      "endTime": "2027-02-11",
+      "location": "Frankfurt, Germany 🇩🇪",
+      "city": "Frankfurt",
+      "country": "Germany 🇩🇪",
+      "organizer": "Frankfurt Digital Finance",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "DeFi",
+        "RWA"
+      ],
+      "website": "https://frankfurt-digital-finance.de/",
+      "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -35656,6 +35939,30 @@
         "Other"
       ],
       "website": "https://sigma.world/summits/africa/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recD6ckFEUDEDpYKk",
+      "kind": "main",
+      "name": "\nAI in Risk Management for Financial Institutions",
+      "description": "Implement AI in a safe and responsible way to turn risk management into a strategic advantage.",
+      "startTime": "2027-02-17",
+      "endTime": "2027-02-18",
+      "location": "Amsterdam, Netherlands 🇳🇱",
+      "city": "Amsterdam",
+      "country": "Netherlands 🇳🇱",
+      "organizer": "Marcus Evans",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "TradFi",
+        "Security"
+      ],
+      "website": "https://www.marcusevans.com/conferences/airisk",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -35708,6 +36015,52 @@
       "seriesName": "Miami Feb Events"
     },
     {
+      "id": "recy79nEVtz21d5dp",
+      "kind": "main",
+      "name": "\nAI in Audit for Financial Institutions",
+      "description": "Enhance AI adoption and understanding for internal audit functions whilst ensuring accuracy and unlocking efficiency",
+      "startTime": "2027-02-22",
+      "endTime": "2027-02-24",
+      "location": "Amsterdam, Netherlands 🇳🇱",
+      "city": "Amsterdam",
+      "country": "Netherlands 🇳🇱",
+      "organizer": "Marcus Evans",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "TradFi",
+        "Security"
+      ],
+      "website": "https://www.marcusevans.com/conferences/ai-internal-audit",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec9RTLUOsLX3l43b",
+      "kind": "main",
+      "name": "AI & Automation Conference",
+      "description": "Value-Adding, Human-Controlled, Compliant & Trustworthy AI & Automation Strategies Which Deliver Real, Business-Critical Results & Operational Efficiencies At Scale",
+      "startTime": "2027-02-23",
+      "endTime": "2027-02-23",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "GlobalInsightConferences",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://aiautomationconference.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recv0tDb5g7wVJY4Z",
       "kind": "main",
       "name": "Digital Asset Risk Management and Operations",
@@ -35728,6 +36081,78 @@
       ],
       "website": "https://www.marcusevans.com/conferences/digitalassetrisk",
       "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recwmv1q3R2zlEeTn",
+      "kind": "main",
+      "name": "\nAI and Automation in Financial Crime",
+      "description": "Advance financial crime monitoring through integration of AI and automation to keep pace with the growing threats posed to financial institutions",
+      "startTime": "2027-02-24",
+      "endTime": "2027-02-25",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "Marcus Evans",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "Security",
+        "TradFi"
+      ],
+      "website": "https://www.marcusevans.com/conferences/ai-fraud-detection",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recdfZkyDSlqJC2cl",
+      "kind": "main",
+      "name": "Après-Cyber Slopes Summit",
+      "description": "Après-Cyber Slopes Summit is a three-day AI and cybersecurity conference in Park City, Utah: one day of hands-on trainings, two days of briefings, an AI Focused CTF, and one community. February 24–26, 2027.",
+      "startTime": "2027-02-24",
+      "endTime": "2027-02-26",
+      "location": "Park City, UT, USA 🇺🇸",
+      "city": "Park City, UT",
+      "country": "USA 🇺🇸",
+      "organizer": "aprescyber",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "Security"
+      ],
+      "website": "https://aprescyber.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "reclX6pb8fVU2jfUQ",
+      "kind": "main",
+      "name": "Digital Assets Night",
+      "description": "We are thrilled to provide an exclusive invitation to an enlightening crypto meetup for finance and blockchain professionals in Frankfurt, especially those working full-time in these industries. The event promises to delve deep into the next frontier of finance.Get insights into current trends in the digital assets industry such as crypto investments and tokenization - right in the heart of Frankfurt. We're thrilled to bring you an insightful evening with the opportunity to connect with like-minded individuals.📌 Important Note: To ensure an intimate and engaging experience, all participants must register in advance and must be accepted. Seating is limited; therefore, walk-ins will not be accommodated.This is your chance to relax, enjoy some refreshments, and engage in meaningful conversations with pioneers, experts, and enthusiasts who share your passion for blockchain and its vast possibilities.Agenda:Registration and entry requirements:Join us for an evening that promises not jus...",
+      "startTime": "2027-02-25",
+      "endTime": "2027-02-25",
+      "location": "Frankfurt, Germany 🇩🇪",
+      "city": "Frankfurt",
+      "country": "Germany 🇩🇪",
+      "organizer": "Finance Loop",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Markets",
+        "RWA",
+        "Community"
+      ],
+      "website": "https://lu.ma/9zo8hpqo",
+      "imageUrl": "https://images.lumacdn.com/event-covers/w5/25df0cfa-ad47-4983-a541-115e1ce5fa43",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -35889,6 +36314,30 @@
         "AI"
       ],
       "website": "https://ethgeneva.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recJRAWAxnYsec8GU",
+      "kind": "main",
+      "name": "CDAO & CAIO Financial Services",
+      "description": "Connecting you to what's next in data and AI",
+      "startTime": "2027-03-01",
+      "endTime": "2027-03-03",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "CoriniumGlobal",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "Security",
+        "TradFi"
+      ],
+      "website": "https://fs-dais.coriniumintelligence.com/cdao-fs-track",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -36133,6 +36582,51 @@
       "seriesName": ""
     },
     {
+      "id": "recLvYZfRlEWl2NO3",
+      "kind": "main",
+      "name": "London Blockchain: Institutional Investment Summit",
+      "description": "New market models and investment infrastructure are creating opportunities for institutional investors, but where do they deliver genuine commercial value?The London Blockchain Institutional Investment Summit brings together senior leaders from asset management, asset allocation, banking, market infrastructure and technology to examine the commercial case for adopting digital asset rails & technologies. This summit explores the potential of tokenised assets, programmable settlement and emerging market models to improve capital efficiency, market access, collateral mobility and liquidity management.Our full day agenda examines where existing market structures create costly inefficiencies, which innovations offer meaningful benefits, and what institutions must consider before adopting them. Discussions will address the practical implications for investment strategy, operating models, custody, settlement and governance, while scrutinising the costs, complexity and risks associated with...",
+      "startTime": "2027-03-11",
+      "endTime": "2027-03-11",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "London Blockchain Conference",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "RWA",
+        "TradFi"
+      ],
+      "website": "https://lu.ma/u9qf45ou",
+      "imageUrl": "https://images.lumacdn.com/event-covers/bs/de1fb668-996f-405b-8888-58c249543318.png",
+      "seriesSlug": "MoneyLIVEEvents2027",
+      "seriesName": "MoneyLIVE Events"
+    },
+    {
+      "id": "recXEgxsrEqA0MhDj",
+      "kind": "main",
+      "name": "Agentic Automation in Finance",
+      "description": "The summit brings together senior leaders across banking, insurance, credit unions, fintech and financial services to explore how Agentic AI is reshaping operations, decision-making, workforce models, governance and customer experiences.",
+      "startTime": "2027-03-11",
+      "endTime": "2027-03-11",
+      "location": "Atlanta, USA 🇺🇸",
+      "city": "Atlanta",
+      "country": "USA 🇺🇸",
+      "organizer": "Kinfos Events",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://kinfos.events/aiusa/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recfTE18ad4tLakCF",
       "kind": "main",
       "name": "GenAI Genesis Hackathon",
@@ -36207,7 +36701,7 @@
       "name": "AIBC Eurasia",
       "description": "No information at this moment",
       "startTime": "2027-03-15",
-      "endTime": "2027-03-17",
+      "endTime": "2027-03-18",
       "location": "Dubai, UAE 🇦🇪",
       "city": "Dubai",
       "country": "UAE 🇦🇪",
@@ -36271,6 +36765,92 @@
       "imageUrl": null,
       "seriesSlug": "FintechAmericasMiami2027",
       "seriesName": "Fintech Americas Miami"
+    },
+    {
+      "id": "recxIqWjnNHL5TY2K",
+      "kind": "main",
+      "name": "Liquidity Management for Financial Institutions",
+      "description": "This event will explore regulatory preparedness, liquidity optimization, funding resilience, treasury transformation, intraday liquidity, balance sheet optimization, digital money and next-generation liquidity risk management to enable faster, more intelligent treasury decision-making. ",
+      "startTime": "2027-03-16",
+      "endTime": "2027-03-18",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "meEventsFinance",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://www.marcusevans.com/conferences/liquidity-management",
+      "imageUrl": null,
+      "seriesSlug": "DAS&PE4KSEvents2027",
+      "seriesName": "DAS & PE4KS Events"
+    },
+    {
+      "id": "recPPeZc9xhCi63O9",
+      "kind": "main",
+      "name": "Gitex AI Latam",
+      "description": "Connecting the World to LATAM’s digital rise",
+      "startTime": "2027-03-16",
+      "endTime": "2027-03-17",
+      "location": "Sao Paulo, Brazil 🇧🇷",
+      "city": "Sao Paulo",
+      "country": "Brazil 🇧🇷",
+      "organizer": "gitexlatam",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.gitexlatam.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recqm9WVPezclA36E",
+      "kind": "main",
+      "name": "GISEC LATAM",
+      "description": "THE MOST INFLUENTIAL CYBERSECURITY EVENT IN THE WORLD NOW IN LATAM",
+      "startTime": "2027-03-16",
+      "endTime": "2027-03-17",
+      "location": "Sao Paulo, Brazil 🇧🇷",
+      "city": "Sao Paulo",
+      "country": "Brazil 🇧🇷",
+      "organizer": "GITEX AI LATAM",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.gitexlatam.com/gisec-latam",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recEFDytcBQajEkRF",
+      "kind": "main",
+      "name": "Future Alpha",
+      "description": "Decode the Market. \nBuild the Future.\nCapture the Alpha.",
+      "startTime": "2027-03-16",
+      "endTime": "2027-03-17",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "FutureAlpha",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "Markets",
+        "TradFi",
+        "Other"
+      ],
+      "website": "https://www.alphaevents.com/events-futurealphaglobal",
+      "imageUrl": null,
+      "seriesSlug": "DAS&PE4KSEvents2027",
+      "seriesName": "DAS & PE4KS Events"
     },
     {
       "id": "recyr3vUs3zLGwcU3",
@@ -36408,6 +36988,53 @@
       "topics": [],
       "website": "https://vaultsummit.xyz/",
       "imageUrl": "https://sbcbnzaajijsbkrjsmec.supabase.co/storage/v1/object/public/event_submission_banners/VaultSummit_2026-12-02T12-26.png",
+      "seriesSlug": "DAS&PE4KSEvents2027",
+      "seriesName": "DAS & PE4KS Events"
+    },
+    {
+      "id": "recMOSln14LgfSfem",
+      "kind": "main",
+      "name": "ON-CHAIN Executive Summit",
+      "description": "Banking, payments, asset management and capital markets are converging into an intelligent, programmable financial ecosystem where money, assets and financial decisions will move across shared, global digital infrastructure.",
+      "startTime": "2027-03-23",
+      "endTime": "2027-03-24",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "AmerBanker",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "RWA",
+        "Infrastructure"
+      ],
+      "website": "https://on-chain.americanbanker.com/executive-summit/",
+      "imageUrl": null,
+      "seriesSlug": "DAS&PE4KSEvents2027",
+      "seriesName": "DAS & PE4KS Events"
+    },
+    {
+      "id": "recSYgUtd3HUoMXAh",
+      "kind": "main",
+      "name": "CDAO & CAIO Canada",
+      "description": "From Canada's data sovereignty and AI-ready foundations to agentic AI, governance and measurable business value, explore the issues shaping the country's data and AI future.",
+      "startTime": "2027-03-23",
+      "endTime": "2027-03-25",
+      "location": "Toronto, Canada 🇨🇦",
+      "city": "Toronto",
+      "country": "Canada 🇨🇦",
+      "organizer": "CoriniumGlobal",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://canada-dais.coriniumintelligence.com/cdao-track",
+      "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -36616,6 +37243,27 @@
       "seriesName": "DAS & PE4KS Events"
     },
     {
+      "id": "reckXzQXVk6DpsYff",
+      "kind": "main",
+      "name": "LINKS",
+      "description": "Links is Chainalysis' flagship conference, gathering banks, regulators, law enforcement, and compliance teams in New York for two days on blockchain intelligence, investigations, and risk.",
+      "startTime": "2027-03-30",
+      "endTime": "2027-03-31",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "Chainalysis",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://events.chainalysis.com/Links-2027",
+      "imageUrl": null,
+      "seriesSlug": "DAS&PE4KSEvents2027",
+      "seriesName": "DAS & PE4KS Events"
+    },
+    {
       "id": "reckQxyTcHIm5Fx99",
       "kind": "main",
       "name": "BitBlockBoom",
@@ -36708,6 +37356,31 @@
       "imageUrl": null,
       "seriesSlug": "RWCEvents2027",
       "seriesName": "RWC Events"
+    },
+    {
+      "id": "rec0dftMhLYjStSnl",
+      "kind": "main",
+      "name": "Private Money Summit",
+      "description": "The premier summit for financial and digital asset leaders defining onchain capital markets, agentic finance, and the future of money.",
+      "startTime": "2027-04-05",
+      "endTime": "2027-04-05",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "NEAR Foundation",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Privacy",
+        "Markets",
+        "AI"
+      ],
+      "website": "https://theprivatemoneysummit.com/",
+      "imageUrl": null,
+      "seriesSlug": "NYFintechWeek2027",
+      "seriesName": "NY Fintech Week"
     },
     {
       "id": "rec5vOh6OOl6DgfXC",
@@ -36847,6 +37520,28 @@
       "imageUrl": "https://digital-euro-conference.de/hubfs/DEC27%20Banner%20-%20gray%20background%20-%20without%20logos.png",
       "seriesSlug": "FrankfurtBlockchainWeek2027",
       "seriesName": "Frankfurt Blockchain Week"
+    },
+    {
+      "id": "recuI7wkMdMwHwOrY",
+      "kind": "main",
+      "name": "ICADS",
+      "description": "On behalf of the Organizing Committee, we are ecstatic to invite you to the \"3rd International Conference on Artificial Intelligence & Data Science\". Join a elite global network of experts and let the world know about your research and innovation.",
+      "startTime": "2027-04-08",
+      "endTime": "2027-04-10",
+      "location": "Singapore, Singapore 🇸🇬",
+      "city": "Singapore",
+      "country": "Singapore 🇸🇬",
+      "organizer": "AverConferences",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://datascience.averconferences.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recx8OQcV3fQmUHBZ",
@@ -36989,8 +37684,8 @@
       ],
       "website": "https://ny-ai-finance.re-work.co/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "NYFintechWeek2027",
+      "seriesName": "NY Fintech Week"
     },
     {
       "id": "recgWLNJ9ZBvA8sZC",
@@ -37016,6 +37711,52 @@
       "imageUrl": null,
       "seriesSlug": "EthCC10Events2027",
       "seriesName": "EthCC 10 Events"
+    },
+    {
+      "id": "recIEJUI2H8Z93TPS",
+      "kind": "main",
+      "name": "FTW: NYC",
+      "description": "A Three-Day Executive Summit Series Convening Fintech Leaders Across Innovation, Leadership, and Security in the Global Capital of Finance.",
+      "startTime": "2027-04-13",
+      "endTime": "2027-04-15",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "Nicole Casperson",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "Security",
+        "Community"
+      ],
+      "website": "https://fintech-week.co/new-york/",
+      "imageUrl": null,
+      "seriesSlug": "NYFintechWeek2027",
+      "seriesName": "NY Fintech Week"
+    },
+    {
+      "id": "recGDbHXKVPIS0HWW",
+      "kind": "main",
+      "name": "Google Cloud Next",
+      "description": "Take your place among fellow builders. Whether you want to learn how to scale data pipelines, get the hang of how to build agents in Gemini, or share real-world learning with global peers, Next is built to help you grow. Register now before spots fill up.\n\n",
+      "startTime": "2027-04-13",
+      "endTime": "2027-04-15",
+      "location": "Las Vegas, USA 🇺🇸",
+      "city": "Las Vegas",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recHg38HueN9FxGg0",
@@ -37092,6 +37833,28 @@
       "seriesName": "EthCC 10 Events"
     },
     {
+      "id": "rec9eRv40ZNQeAdoE",
+      "kind": "main",
+      "name": "Chief AI Officer NY",
+      "description": "Join us for a transformative experience where industry experts explore the latest strategies for AI adoption, AI-driven decision-making, governance, and ethical frameworks to drive business growth and innovation. ",
+      "startTime": "2027-04-14",
+      "endTime": "2027-04-14",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "CoriniumGlobal",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://caio-ny.coriniumintelligence.com/",
+      "imageUrl": null,
+      "seriesSlug": "NYFintechWeek2027",
+      "seriesName": "NY Fintech Week"
+    },
+    {
       "id": "reclW32FWQml4y9tm",
       "kind": "main",
       "name": "Digital Assets Forum Abu Dhabi",
@@ -37115,6 +37878,26 @@
       "imageUrl": null,
       "seriesSlug": "DAFAbuDhabiEvents2027",
       "seriesName": "DAF Abu Dhabi Events"
+    },
+    {
+      "id": "recXQV4mKo9RxflMN",
+      "kind": "main",
+      "name": "Agentic Automation in Finance",
+      "description": "The summit brings together senior leaders across banking, insurance, credit unions, fintech and financial services to explore how Agentic AI is reshaping operations, decision-making, workforce models, governance and customer experiences.",
+      "startTime": "2027-04-15",
+      "endTime": "2027-04-15",
+      "location": "Frankfurt, Germany 🇩🇪",
+      "city": "Frankfurt",
+      "country": "Germany 🇩🇪",
+      "organizer": "Kinfos Events",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://kinfos.events/aiusa/",
+      "imageUrl": null,
+      "seriesSlug": "FrankfurtBlockchainWeek2027",
+      "seriesName": "Frankfurt Blockchain Week"
     },
     {
       "id": "rec6SfxnY2u21gaMp",
@@ -37274,6 +38057,30 @@
       "topics": [],
       "website": "https://pay360event.com/",
       "imageUrl": "https://cdn.asp.events/CLIENT_Nineteen_F7A1E73F_5056_B725_6BE81DEAAC036B43/sites/pay360-2027/media/PAY360-Global-Open-Graph-Image.png/fit-in/1200x630/filters:no_upscale()",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recCOCOXLrB1QEseq",
+      "kind": "main",
+      "name": "Machine Learning in Quantitative Finance",
+      "description": "Advance production AI, agentic systems & explainable machine learning for the next generation of quantitative finance",
+      "startTime": "2027-04-21",
+      "endTime": "2027-04-22",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "Marcus Evans",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "TradFi",
+        "Markets"
+      ],
+      "website": "https://www.marcusevans.com/conferences/mlquantitativefinance",
+      "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -37568,6 +38375,30 @@
       "seriesName": ""
     },
     {
+      "id": "recFfBhnzIFp3d7M0",
+      "kind": "main",
+      "name": "InnovateMiami",
+      "description": "On Wednesday, May 5, 2027, The Tie will host InnovateMiami at The Bass in Miami Beach during the week of Consensus 2027, bringing together investors, builders, and institutional leaders for high-value conversations shaping the future of digital assets.",
+      "startTime": "2027-05-05",
+      "endTime": "2027-05-05",
+      "location": "Miami, USA 🇺🇸",
+      "city": "Miami",
+      "country": "USA 🇺🇸",
+      "organizer": "The Tie",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets"
+      ],
+      "website": "https://www.innovate.thetie.io/",
+      "imageUrl": null,
+      "seriesSlug": "ConsensusMiamiEvents2027",
+      "seriesName": "Consensus Miami Events"
+    },
+    {
       "id": "recAHIr10a4gKwiJ5",
       "kind": "main",
       "name": "BTC Prague",
@@ -37590,6 +38421,26 @@
       "imageUrl": "https://2027.btcprague.com/wp-content/uploads/2026/06/27btcprg_og_image.png",
       "seriesSlug": "BTCPragueEvents2027",
       "seriesName": "BTC Prague Events"
+    },
+    {
+      "id": "recISBydvyWnSLuXi",
+      "kind": "main",
+      "name": "Gartner Finance Symposium",
+      "description": "Explore the latest finance insights, innovation and solutions from our experts at the Gartner Finance Symposium/Xpo 2027 conference in London. Join the top finance and CFO conference.",
+      "startTime": "2027-05-10",
+      "endTime": "2027-05-11",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "Gartner_inc",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.gartner.com/en/conferences/emea/cfo-finance-uk",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rechp2OOwG1jH29R1",
@@ -37662,6 +38513,31 @@
       "imageUrl": null,
       "seriesSlug": "ETHClujEvents2027",
       "seriesName": "ETHCluj Events"
+    },
+    {
+      "id": "recbw9soEDQKLyKgE",
+      "kind": "main",
+      "name": "VI3NNA Congress",
+      "description": "An invite-only executive congress bringing together policymakers, financial institutions, and innovators to turn digital asset policy and infrastructure into real market adoption. ",
+      "startTime": "2027-05-13",
+      "endTime": "2027-05-14",
+      "location": "Vienna, Austria 🇦🇹",
+      "city": "Vienna",
+      "country": "Austria 🇦🇹",
+      "organizer": "VI3NNA Congress",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Infrastructure",
+        "Institutional",
+        "Other"
+      ],
+      "website": "https://vi3nna.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec4CVmUNhIQWBhRS",
@@ -38049,6 +38925,28 @@
       "seriesName": "Web Summit Vancouver 2027"
     },
     {
+      "id": "recENpELWAhDo7ed4",
+      "kind": "main",
+      "name": "AI WEEK",
+      "description": "Welcome to Europe’s largest AI event",
+      "startTime": "2027-05-25",
+      "endTime": "2027-05-26",
+      "location": "Milan, Italy 🇮🇹",
+      "city": "Milan",
+      "country": "Italy 🇮🇹",
+      "organizer": "AI WEEK",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://www.aiweek.it/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recSnr76TBcV1iA7I",
       "kind": "main",
       "name": "Nordic Blockchain Conference",
@@ -38118,6 +39016,29 @@
       "imageUrl": "https://cdn.prod.website-files.com/667d843c349d4113343c986f/698d9619c07409c724e7e797_Screenshot%202026-02-12%20at%2009.56.46.png",
       "seriesSlug": "NFCSideEvents2027",
       "seriesName": "NFC Side Events"
+    },
+    {
+      "id": "recbPLDTWijhEjjHH",
+      "kind": "main",
+      "name": "Sohn Montreal",
+      "description": "Sohn Montreal assembles some of the world’s leading investors and allocators in one of the most distinctive cities in North America. Established investors and the next generation alike will present their ideas to an international audience. All of the proceeds from Sohn Montreal will support the two pediatric hospitals in the city.  ",
+      "startTime": "2027-05-27",
+      "endTime": "2027-05-27",
+      "location": "Montreal, Canada 🇨🇦",
+      "city": "Montreal",
+      "country": "Canada 🇨🇦",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://www.sohnconference.org/montreal",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recPNmTM3MGZycbn2",
@@ -38309,6 +39230,31 @@
       "imageUrl": null,
       "seriesSlug": "ViennaBlockchainWeek2027",
       "seriesName": "Vienna Blockchain Week"
+    },
+    {
+      "id": "recb98hBIvxVZATOG",
+      "kind": "main",
+      "name": "XRP LONDON",
+      "description": "Finally. The XRP Ledger community gets its London moment: Magazine London, a 1,500-capacity riverside venue across the Thames from the financial district, for two massive days. VIP opening night kicks it off on the 2nd.Builders, educators, creators, investors, and the people who've been here since the start. \nThe banks, payment firms, and funds now putting the ledger to work, in the heart of one of the world's largest financial centres, minutes from Canary Wharf.Presented by Wave of Innovation with Ripple as title sponsor.For the first time in Europe, the whole ecosystem in one place. The community that built the culture and Ripple as title sponsor, on the same floor for two days.Developers and founders. Investors and funds. Banks, PSPs and fintechs. Exchanges, custodians and market makers. Legal, compliance and policy. Educators, creators and community organisers. If you're part of the XRP Community, you're part of this event.Leaders and builders from across the XRPL and the wider ...",
+      "startTime": "2027-06-03",
+      "endTime": "2027-06-04",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "Wave of Innovation",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Community",
+        "Infrastructure",
+        "TradFi"
+      ],
+      "website": "https://lu.ma/xrp-london-2027",
+      "imageUrl": "https://images.lumacdn.com/uploads/fx/dd4e7f40-3fa8-4fe5-bb16-44d5422441f3.png",
+      "seriesSlug": "LondonTechWeek2027",
+      "seriesName": "London Tech Week"
     },
     {
       "id": "rec2Z2TE3zhHjzgMf",
@@ -38622,6 +39568,28 @@
       "seriesName": "SBC Canada Events"
     },
     {
+      "id": "rec0QbCpF2qlXqyTk",
+      "kind": "main",
+      "name": "Accelerate Tomorrow AI Summit",
+      "description": "#1 AI Transformation Summit for Business Leaders\n\n\n\nLearn how companies turn AI into business value.\n\nShare experiences with peers facing similar challenges. Connect with AI experts and practitioners that can help you move faster.",
+      "startTime": "2027-06-15",
+      "endTime": "2027-06-16",
+      "location": "Berlin, Germany 🇩🇪",
+      "city": "Berlin",
+      "country": "Germany 🇩🇪",
+      "organizer": "AccelerateTomorrow",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://www.acceleratetomorrow.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recc9PSs52YKDMByy",
       "kind": "main",
       "name": "VivaTech",
@@ -38691,6 +39659,53 @@
       "seriesName": "Swiss Fintech Week"
     },
     {
+      "id": "recIsTHqEjbGKZVZv",
+      "kind": "main",
+      "name": "AI for Good Global Summit",
+      "description": "AI for Good Global Summit is the United Nations' leading event on artificial intelligence, bringing together governments, industry leaders, researchers, startups, and policymakers to advance AI solutions for global challenges. The summit features keynotes, live technology demonstrations, workshops, exhibitions, and discussions on AI governance, standards, and innovation.",
+      "startTime": "2027-06-21",
+      "endTime": "2027-06-24",
+      "location": "Geneva, Switzerland 🇨🇭",
+      "city": "Geneva",
+      "country": "Switzerland 🇨🇭",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://aiforgood.itu.int/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recBhe4u0HgFfTItg",
+      "kind": "main",
+      "name": "Data + AI Summit",
+      "description": "Databricks Data + AI Summit is one of the world's largest conferences for data, analytics, and artificial intelligence, bringing together data engineers, AI practitioners, developers, business leaders, and researchers. The event features keynotes, technical sessions, hands-on training, certifications, an expo, and networking with the global data and AI community.",
+      "startTime": "2027-06-21",
+      "endTime": "2027-06-24",
+      "location": "San Francisco, USA 🇺🇸",
+      "city": "San Francisco",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI",
+        "Markets"
+      ],
+      "website": "https://www.databricks.com/dataaisummit",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recgspE9TfKCxagRG",
       "kind": "main",
       "name": "FundForum Monaco",
@@ -38736,6 +39751,31 @@
       "imageUrl": null,
       "seriesSlug": "LondonTechWeek2027",
       "seriesName": "London Tech Week"
+    },
+    {
+      "id": "recusrvvi05YXsv7G",
+      "kind": "main",
+      "name": "Impact Madrid",
+      "description": "A Merge Madrid side event: Join us for meaningful connections with like-minded innovators and decision makers in finance and fintech.You are invited to Impact Madrid, an exclusive evening event in Madrid for 100+ professionals actively shaping the future of digital money, crypto, and onchain finance. The event follows a compact, high-quality conference-style format and is designed for participants working full time in digital assets, blockchain infrastructure, and financial innovation. Food and a curated selection of beverages will be provided.📅 Date: June 24, 2027\n⏰ Time: 6:00 PM to 9:00 PM\n📍 Location: Central Madrid, in walking distance of the Merge Madrid siteThe program focuses on the next phase of finance, with structured insights into crypto markets, institutional adoption, tokenization, and emerging digital asset use cases. Hosted in the center of Madrid, the evening brings together a focused audience of decision makers, builders, and operators from across the ecosystem. It...",
+      "startTime": "2027-06-24",
+      "endTime": "2027-06-24",
+      "location": "Madrid, Spain 🇪🇸",
+      "city": "Madrid",
+      "country": "Spain 🇪🇸",
+      "organizer": "Finance Loop, Venturebloxx",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Markets",
+        "Institutional",
+        "RWA"
+      ],
+      "website": "https://lu.ma/j836n8s6",
+      "imageUrl": "https://images.lumacdn.com/event-covers/70/cb5cdac9-d77f-471a-aba1-762084117e1e.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recQ6BC3ebB8AHUTF",
@@ -38953,6 +39993,30 @@
       "seriesName": "Bitcoin 2027 Events"
     },
     {
+      "id": "recgjQLt0XFThMVwk",
+      "kind": "main",
+      "name": "Out East Summit",
+      "description": "On July 19–21, 2027, The Tie will host Out East Summit, a private, invitation-only gathering of 300 of the most influential executives in institutional digital assets.\n\nHeld at a secluded vineyard on the North Fork of Long Island, the three-day experience is designed to cultivate meaningful relationships and deepen collaboration among the industry's most influential leaders. The Summit will bring together founders and partners from leading traditional and crypto-native funds, heads of digital assets at major banks and asset managers, C-suite executives from leading exchanges and trading venues, regulators, and protocol founders shaping the future of finance.",
+      "startTime": "2027-07-19",
+      "endTime": "2027-07-21",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "The Tie",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets"
+      ],
+      "website": "https://www.outeastsummit.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recpeE1xZ5nWuEUyh",
       "kind": "main",
       "name": "D.C. Private Markets Meeting",
@@ -39023,6 +40087,28 @@
       "imageUrl": null,
       "seriesSlug": "LasVegasEvents2027",
       "seriesName": "Las Vegas Events"
+    },
+    {
+      "id": "recv98QFxHF2DmYNb",
+      "kind": "main",
+      "name": "Ai4",
+      "description": "America’s Largest AI Conference",
+      "startTime": "2027-08-02",
+      "endTime": "2027-08-05",
+      "location": "Las Vegas, USA 🇺🇸",
+      "city": "Las Vegas",
+      "country": "USA 🇺🇸",
+      "organizer": "Ai4",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://ai4.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recNK7NgUIfWs8Pru",
@@ -39190,6 +40276,29 @@
       "imageUrl": null,
       "seriesSlug": "BitcoinAsiaEvents2027",
       "seriesName": "Bitcoin Asia Events"
+    },
+    {
+      "id": "recQg2H8dpl9Hf7oF",
+      "kind": "main",
+      "name": "AI Infra Summit",
+      "description": "AI Infrastructure’s Ultimate Stage",
+      "startTime": "2027-08-30",
+      "endTime": "2027-09-02",
+      "location": "San Jose, Costa Rica 🇨🇷",
+      "city": "San Jose",
+      "country": "Costa Rica 🇨🇷",
+      "organizer": "AI and Systems",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "Infrastructure"
+      ],
+      "website": "https://www.ai-infra-summit.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec3HfrphJNtLrzjT",
@@ -39456,7 +40565,7 @@
     {
       "id": "rectzWoJ4Jt5zb3CU",
       "kind": "main",
-      "name": "Money 20/20 Middle East",
+      "name": "Money 20/20 USA",
       "description": "ABOUT MONEY20/20 MIDDLE EAST\nThe future of fintech runs through Riyadh – the gateway to one of the world’s fastest-moving financial markets, where global players and regional decision-makers come together to build what’s next.\n\nWhy attend Money20/20 Middle East?\nThis is where the region’s money ecosystem gets business done. Banks, Big Tech, fintechs, regulators, startups and investors – everyone that matters, all in one place. Strategies are shaped, connections are made and deals happen fast.",
       "startTime": "2027-09-14",
       "endTime": "2027-09-16",
@@ -39620,6 +40729,29 @@
       "seriesName": "Fintech Week London"
     },
     {
+      "id": "recVQwmHsL2IBWoNR",
+      "kind": "main",
+      "name": "HumanX",
+      "description": "The most talked about AI gathering. The world's most impactful stage.",
+      "startTime": "2027-09-20",
+      "endTime": "2027-09-22",
+      "location": "Amsterdam, Netherlands 🇳🇱",
+      "city": "Amsterdam",
+      "country": "Netherlands 🇳🇱",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://www.humanx.co/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recBoEnscWZ1SZ2f9",
       "kind": "main",
       "name": "ALL IN",
@@ -39765,6 +40897,31 @@
       "seriesName": "SF Tech Week"
     },
     {
+      "id": "rechPYZC6ZWU6TkF2",
+      "kind": "main",
+      "name": "MAICON",
+      "description": "MAICON is a leading conference for marketing and business professionals focused on practical applications of artificial intelligence. It features expert keynotes, hands-on sessions, and networking around AI strategy, automation, analytics, and customer experience.",
+      "startTime": "2027-10-04",
+      "endTime": "2027-10-07",
+      "location": "Cleveland, USA 🇺🇸",
+      "city": "Cleveland",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI",
+        "Markets",
+        "Privacy"
+      ],
+      "website": "https://www.marketingaiinstitute.com/events/marketing-artificial-intelligence-conference",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rectwD36CPisfMnhS",
       "kind": "main",
       "name": "Digital Asset Yield Summit Singapore",
@@ -39812,6 +40969,28 @@
       "imageUrl": "https://cdn.prod.website-files.com/6756df8f05088bc3e51c64c0/6a9e828d9aa96c64f392c993_T2049%20Singapore%20-%20OpenGraph%20(2026)%202%20OCT%202025.jpeg",
       "seriesSlug": "TOKEN2049SGEvents2027",
       "seriesName": "TOKEN2049 SG Events"
+    },
+    {
+      "id": "rec2SCC0JjtE5FmHj",
+      "kind": "main",
+      "name": "World Summit AI",
+      "description": "World Summit AI is the world’s leading AI summit, bringing together the people shaping how AI is researched, governed and deployed globally. Since launching in Amsterdam in 2017, the summit has become a critical meeting point for enterprise leaders, big tech, start-ups, researchers, policymakers, investors and ethical experts from across the global AI ecosystem.",
+      "startTime": "2027-10-06",
+      "endTime": "2027-10-07",
+      "location": "Amsterdam, Netherlands 🇳🇱",
+      "city": "Amsterdam",
+      "country": "Netherlands 🇳🇱",
+      "organizer": "World Summit AI: We do AI different.",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://worldsummit.ai/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recLE008gupGbXbzO",
@@ -39975,6 +41154,30 @@
         "TradFi"
       ],
       "website": "https://latest.icaew.com/p/47WY-17BF/icaew-annual-conference-2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recLZoV44isQ1E5ee",
+      "kind": "main",
+      "name": "Oracle AI World",
+      "description": "Where AI meets business outcomes\nOracle AI World brings the Oracle community together to explore how AI and other technology innovations are driving real business outcomes across industries.\n\nDiscover what’s new through:\n\nMainstage keynotes to hear the latest directly from Oracle leadership\nProduct demonstrations\nCustomer case studies\nTechnical learning and training sessions\nAnd much more\nJoin us in Las Vegas for the world’s leading AI event to connect with Oracle product, technology, and implementation experts—and with peers who are putting AI to work in their businesses.",
+      "startTime": "2027-10-18",
+      "endTime": "2027-10-21",
+      "location": "Las Vegas, USA 🇺🇸",
+      "city": "Las Vegas",
+      "country": "USA 🇺🇸",
+      "organizer": "OracleAIWorld",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI",
+        "Institutional"
+      ],
+      "website": "https://www.oracle.com/ai-world/",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -40150,6 +41353,31 @@
       "seriesName": "NEXTPredict - New York 2027"
     },
     {
+      "id": "recWwfZofdQqe6j6j",
+      "kind": "main",
+      "name": "The Bridge",
+      "description": "The Definitive Conference for Institutional Crypto",
+      "startTime": "2027-11-02",
+      "endTime": "2027-11-02",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": "The Tie",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "RWA"
+      ],
+      "website": "https://bridge.thetie.io/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recn58KUZt5EJebFC",
       "kind": "main",
       "name": "SALT London",
@@ -40295,6 +41523,30 @@
       "seriesName": ""
     },
     {
+      "id": "rec3MhKNqr4je38P6",
+      "kind": "main",
+      "name": "Singapore FinTech Festival",
+      "description": "Lock in your place at the Singapore Fintech Festival 2027 at our lowest rates. ",
+      "startTime": "2027-11-10",
+      "endTime": "2027-11-12",
+      "location": "Singapore, Singapore 🇸🇬",
+      "city": "Singapore",
+      "country": "Singapore 🇸🇬",
+      "organizer": "Singapore FinTech Festival",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "VC"
+      ],
+      "website": "https://www.fintechfestival.sg/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recndJleBceDXDJCz",
       "kind": "main",
       "name": "SuperReturn Europe",
@@ -40317,6 +41569,29 @@
       "imageUrl": null,
       "seriesSlug": "BTCAmsterdamEvents2026",
       "seriesName": "BTC Amsterdam Events"
+    },
+    {
+      "id": "recacqcoZ6sQfzG0X",
+      "kind": "main",
+      "name": "Slush",
+      "description": "The most founder focused event on the planet",
+      "startTime": "2027-12-02",
+      "endTime": "2027-12-02",
+      "location": "Helsinki, Finland 🇫🇮 ",
+      "city": "Helsinki",
+      "country": "Finland 🇫🇮 ",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "VC"
+      ],
+      "website": "https://slush.org/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recDdW7K9VAiY4idG",
