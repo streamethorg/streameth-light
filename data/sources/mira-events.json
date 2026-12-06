@@ -1,6 +1,6 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-12-05",
+  "importedAt": "2026-12-06",
   "seriesCount": 258,
   "eventCount": 1873,
   "series": [
@@ -37257,7 +37257,10 @@
         "Conference",
         "Other"
       ],
-      "topics": [],
+      "topics": [
+        "DeFi",
+        "Institutional"
+      ],
       "website": "https://events.chainalysis.com/Links-2027",
       "imageUrl": null,
       "seriesSlug": "DAS&PE4KSEvents2027",
