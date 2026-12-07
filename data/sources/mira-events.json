@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-07",
-  "seriesCount": 258,
-  "eventCount": 1873,
+  "seriesCount": 259,
+  "eventCount": 1876,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -1369,6 +1369,11 @@
       "id": "recDdI75IFDNJE9Ll",
       "title": "NY Fintech Week",
       "slug": "NYFintechWeek2027"
+    },
+    {
+      "id": "recpCAUzj7WoCgrLJ",
+      "title": "CryptoCon Events",
+      "slug": "CryptoConEvents2027"
     }
   ],
   "events": [
@@ -34803,7 +34808,7 @@
         "Institutional",
         "Markets"
       ],
-      "website": "https://www.lunapr.com/our-events",
+      "website": "https://www.cryptopolocup.com/",
       "imageUrl": null,
       "seriesSlug": "BlockchainLifeWeek2026",
       "seriesName": "Blockchain Life Week"
@@ -34834,7 +34839,7 @@
     {
       "id": "rec9Qyd8eWdgjS5BQ",
       "kind": "main",
-      "name": "ETHChiangmai & Longevity Hackathon 2026",
+      "name": "ETHChiangmai & Longevity Hackathon",
       "description": "ETHChiangmai & Longevity Hackathon 2026 brings builders from Web3, AI and Longevity to Chiang Mai on December 26-27 at 4Seas Nimman. Over two days, teams of 1-4 build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better.\n\n10,000 USDT across four tracks:\n- PayFi & RWA (3,000 USDT): payments, crypto cards, merchant acceptance, remittances, real-world assets, agentic payments\n- Longevity (3,000 USDT): movement, sleep, biohacking, peptides, AI health companions. No Web3 requirement\n- Privacy & Data Sovereignty (3,000 USDT): ZK, FHE, private identity, health data sovereignty, private AI\n- Cosmo-Localism (1,000 USDT bonus): build for real users in Southeast Asia, can be combined with any track\n\nAI is welcome in every track, and any tech stack is welcome. Free to join. Apply by Dec 20: https://chiangmai.devfolio.co/ - Info: https://ethchiangmai.com",
       "startTime": "2026-12-26",
       "endTime": "2026-12-27",
@@ -34917,8 +34922,8 @@
       "country": "Portugal 🇵🇹",
       "organizer": null,
       "tags": [
-        "Other",
-        "Multichain"
+        "Multichain",
+        "Coliving"
       ],
       "topics": [],
       "website": "https://ic3research.org/ic3-winter-retreat-2027/",
@@ -36269,8 +36274,8 @@
       ],
       "website": "https://pkc.iacr.org/2027/",
       "imageUrl": null,
-      "seriesSlug": "PKC2027",
-      "seriesName": "PKC 2027"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recTDnIZiTEkdWSQh",
@@ -36627,6 +36632,26 @@
       "seriesName": ""
     },
     {
+      "id": "recXQV4mKo9RxflMN",
+      "kind": "main",
+      "name": "Agentic Automation in Finance",
+      "description": "The summit brings together senior leaders across banking, insurance, credit unions, fintech and financial services to explore how Agentic AI is reshaping operations, decision-making, workforce models, governance and customer experiences.",
+      "startTime": "2027-03-11",
+      "endTime": "2027-03-11",
+      "location": "Frankfurt, Germany 🇩🇪",
+      "city": "Frankfurt",
+      "country": "Germany 🇩🇪",
+      "organizer": "Kinfos Events",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://kinfos.events/aiusa/",
+      "imageUrl": null,
+      "seriesSlug": "FrankfurtBlockchainWeek2027",
+      "seriesName": "Frankfurt Blockchain Week"
+    },
+    {
       "id": "recfTE18ad4tLakCF",
       "kind": "main",
       "name": "GenAI Genesis Hackathon",
@@ -36922,6 +36947,29 @@
       "imageUrl": "https://sbcbnzaajijsbkrjsmec.supabase.co/storage/v1/object/public/event_submission_banners/GlobalBlockchainCongressDubai_2026-11-03T11-02.png",
       "seriesSlug": "AIBCEurasiaEvents2027",
       "seriesName": "AIBC Eurasia Events"
+    },
+    {
+      "id": "reci44l83V14wmyhL",
+      "kind": "main",
+      "name": "GenAI Genesis Hackathon",
+      "description": "GenAI Genesis hosts Canada's largest AI hackathon, inviting over 1000 innovators to explore Generative AI. From beginners to experts, attendees can enhance their skills, network with industry leaders, and create impactful AI solutions. The event runs from March 19-21, 2027, at the University of Toronto. Registration opens in mid-January at genaigenesis.ca. Be part of technological innovation!",
+      "startTime": "2027-03-19",
+      "endTime": "2027-03-21",
+      "location": "Toronto, Canada 🇨🇦",
+      "city": "Toronto",
+      "country": "Canada 🇨🇦",
+      "organizer": "Google AI",
+      "tags": [
+        "Hack",
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-scarborough-campus-toronto-canada-presents-genai-genesis-hackathon-1/",
+      "imageUrl": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Nz8bv9R",
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recXBPqAdzZG1mr9p",
@@ -37883,26 +37931,6 @@
       "seriesName": "DAF Abu Dhabi Events"
     },
     {
-      "id": "recXQV4mKo9RxflMN",
-      "kind": "main",
-      "name": "Agentic Automation in Finance",
-      "description": "The summit brings together senior leaders across banking, insurance, credit unions, fintech and financial services to explore how Agentic AI is reshaping operations, decision-making, workforce models, governance and customer experiences.",
-      "startTime": "2027-04-15",
-      "endTime": "2027-04-15",
-      "location": "Frankfurt, Germany 🇩🇪",
-      "city": "Frankfurt",
-      "country": "Germany 🇩🇪",
-      "organizer": "Kinfos Events",
-      "tags": [
-        "Conference"
-      ],
-      "topics": [],
-      "website": "https://kinfos.events/aiusa/",
-      "imageUrl": null,
-      "seriesSlug": "FrankfurtBlockchainWeek2027",
-      "seriesName": "Frankfurt Blockchain Week"
-    },
-    {
       "id": "rec6SfxnY2u21gaMp",
       "kind": "main",
       "name": "GAIM Ops",
@@ -38086,6 +38114,30 @@
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "recWe7VeFKkfkYaUw",
+      "kind": "main",
+      "name": "RWA SUMMIT DUBAI",
+      "description": "RWA SUMMIT returns back with its 5th Global edition, and 2nd Dubai edition. Join us for a full day of conversations, meet global industry pioneers and local RWA tokenization leaders.RWA SUMMIT is a core event of DUBAI RWA WEEK, a global gathering of RWA leaders, investors, asset owners and asset managers, infrastructure providers, financial institutions, and regulators.RWA WEEK is organized by UVC GROUP and UVECON.VCMore information:https://rwaweek.com/dubaiSpeaking and partnership inquiries: contact@rwaweek.com",
+      "startTime": "2027-04-23",
+      "endTime": "2027-04-23",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": "UVECON.VC",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "RWA",
+        "TradFi",
+        "Infrastructure"
+      ],
+      "website": "https://lu.ma/rwasummit-dubai",
+      "imageUrl": "https://images.lumacdn.com/uploads/2a/867d9229-150a-4763-a939-c7506d100da7.png",
+      "seriesSlug": "TOKEN2049DubaiEvents2027",
+      "seriesName": "TOKEN2049 Dubai Events"
     },
     {
       "id": "recLqgGBAUDzQujMz",
@@ -39182,8 +39234,8 @@
       ],
       "website": "https://www.pe4ks.com/par",
       "imageUrl": "https://sbcbnzaajijsbkrjsmec.supabase.co/storage/v1/object/public/event_submission_banners/PE4KS_2026-12-02T12-02.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "ProofofTalkEvents2027",
+      "seriesName": "Proof of Talk Events"
     },
     {
       "id": "recf2gciEOc8VDLi6",
@@ -40187,7 +40239,7 @@
     {
       "id": "recXO0w8w1QgRFS2X",
       "kind": "main",
-      "name": "Wyoming Blockchain Symposium",
+      "name": "Wyoming Frontier Forum",
       "description": "SALT is partnering with Kraken, a leading cryptocurrency exchange on our flagship digital finance conference.",
       "startTime": "2027-08-23",
       "endTime": "2027-08-26",
@@ -41182,8 +41234,8 @@
       ],
       "website": "https://www.oracle.com/ai-world/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "Money2020USEvents2027",
+      "seriesName": "Money 20/20 US Events"
     },
     {
       "id": "recrOFkc0BsIUsxmq",
@@ -41548,6 +41600,30 @@
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "reckWpWqNAM1wJ1O1",
+      "kind": "main",
+      "name": "CryptoCon",
+      "description": "Australia's flagship crypto, blockchain and Web3 event",
+      "startTime": "2027-11-13",
+      "endTime": "2027-11-14",
+      "location": "Sydney, Australia 🇦🇺",
+      "city": "Sydney",
+      "country": "Australia 🇦🇺",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Multichain"
+      ],
+      "topics": [
+        "DeFi",
+        "Markets"
+      ],
+      "website": "https://auscryptocon.com/",
+      "imageUrl": null,
+      "seriesSlug": "CryptoConEvents2027",
+      "seriesName": "CryptoCon Events"
     },
     {
       "id": "recndJleBceDXDJCz",
