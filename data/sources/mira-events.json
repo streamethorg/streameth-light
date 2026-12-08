@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-08",
-  "seriesCount": 259,
-  "eventCount": 1876,
+  "seriesCount": 260,
+  "eventCount": 1897,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -1374,6 +1374,11 @@
       "id": "recpCAUzj7WoCgrLJ",
       "title": "CryptoCon Events",
       "slug": "CryptoConEvents2027"
+    },
+    {
+      "id": "recXNg4R5XhYsFZbT",
+      "title": "Stockholm Fintech Week",
+      "slug": "StockholmFintechWeek2027"
     }
   ],
   "events": [
@@ -34655,6 +34660,27 @@
       "seriesName": "Blockchain Life Week"
     },
     {
+      "id": "rec67SV9RRa4EpXvt",
+      "kind": "main",
+      "name": "International Conference on RegTech and Compliance in Financial Technology",
+      "description": "International Conference on RegTech and Compliance in Financial Technology (ICRCFT- 26), organized by the Asian Society for Publication, Higher Education & Research (ASPHER), will be held on 8th - 9th December 2026 in Las vegas, USA. This premier international forum is dedicated to advancing research, fostering innovation, and promoting academic and professional collaboration. The conference brings together scholars, educators, researchers, and industry professionals from around the world to share original research, explore emerging technologies, and exchange ideas that shape the future of global development. Participants will gain valuable insights, engage in meaningful discussions, and build professional networks that inspire innovation, support academic excellence, and drive progress across disciplines.",
+      "startTime": "2026-12-08",
+      "endTime": "2026-12-09",
+      "location": "Las Vegas, USA 🇺🇸",
+      "city": "Las Vegas",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.aspher.net/conf/index.php?id=100909168",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "reczGRy4FU9OvpKJA",
       "kind": "main",
       "name": "GRI GLOBAL SUMMIT",
@@ -34765,6 +34791,31 @@
       "imageUrl": null,
       "seriesSlug": "BlockchainLifeWeek2026",
       "seriesName": "Blockchain Life Week"
+    },
+    {
+      "id": "rec2mjC1Y1tHw9ru2",
+      "kind": "main",
+      "name": "Digital Money & Markets Forum",
+      "description": "I The European financial landscape is changing rapidly. Stablecoins, tokenized deposits and tokenized securities are introducing new opportunities, challenging traditional business models and transforming how financial institutions operate.But what does this mean for banks, fintechs, technology providers and the wider digital asset industry?On December 10, EY and BCNL Foundation are joining forces in Amsterdam for the Digital Money & Markets Forum, bringing together financial institutions, regulators, fintechs and digital asset leaders to explore the future of Europe's financial ecosystem.Expect an afternoon filled with expert insights, high-level discussions, interactive debates and valuable networking opportunities.The digital asset industry is moving beyond experimentation. As adoption increases and European regulation continues to develop, organizations face important strategic decisions.Where are the real business opportunities? How can Europe remain competitive? What does it t...",
+      "startTime": "2026-12-10",
+      "endTime": "2026-12-10",
+      "location": "Amsterdam, Netherlands 🇳🇱",
+      "city": "Amsterdam",
+      "country": "Netherlands 🇳🇱",
+      "organizer": "BCNL Foundation",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Stablecoins",
+        "TradFi",
+        "RWA"
+      ],
+      "website": "https://lu.ma/4vjyy6fy",
+      "imageUrl": "https://images.lumacdn.com/uploads/pg/05cdee90-0f1a-4713-b9fb-381f8f2fbd4b.png",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recDvu3zCIaWIM4Zt",
@@ -34955,30 +35006,6 @@
       "imageUrl": null,
       "seriesSlug": "SwitzerlandJanEvents2027",
       "seriesName": "Switzerland Jan Events"
-    },
-    {
-      "id": "recCxx9dcPwVXbORT",
-      "kind": "main",
-      "name": "W3N",
-      "description": "THE ONLY GLOBAL EMERGING TECH GATHERING FOR IMPACT-DRIVEN BUILDERS, CREATORS & DOERS AT THE EDGE OF EUROPE",
-      "startTime": "2027-01-15",
-      "endTime": "2027-01-16",
-      "location": "Narva, Estonia 🇪🇪",
-      "city": "Narva",
-      "country": "Estonia 🇪🇪",
-      "organizer": null,
-      "tags": [
-        "Conference",
-        "Ethereum/EVM"
-      ],
-      "topics": [
-        "AI",
-        "DeFi"
-      ],
-      "website": "https://w3n.ee",
-      "imageUrl": null,
-      "seriesSlug": "W3N2027",
-      "seriesName": "W3N 2027"
     },
     {
       "id": "rec6YwmxxVmQdWuLE",
@@ -35335,6 +35362,31 @@
       "seriesName": ""
     },
     {
+      "id": "rec8wRJnaaa8k835S",
+      "kind": "main",
+      "name": "TOK27",
+      "description": "The premier gathering for leaders and professionals driving innovation in tokenisation.\nEngage with world-class speakers, gain actionable insights, and connect with influential peers.",
+      "startTime": "2027-01-26",
+      "endTime": "2027-01-26",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "City & Financial Global (inactive)",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "RWA",
+        "Stablecoins",
+        "Institutional"
+      ],
+      "website": "https://www.cityandfinancialglobal.com/tok27",
+      "imageUrl": null,
+      "seriesSlug": "DAFLondonEvents2027",
+      "seriesName": "DAF London Events"
+    },
+    {
       "id": "recgPVNFYNJxBsLhG",
       "kind": "main",
       "name": "Global Family Office Investment Summit",
@@ -35381,6 +35433,31 @@
       "imageUrl": null,
       "seriesSlug": "BlockDownEvents2027",
       "seriesName": "BlockDown Events"
+    },
+    {
+      "id": "recAVQZvTuci7I1XF",
+      "kind": "main",
+      "name": "Blockstories Horizon 2027: Paris Summit 🇫🇷",
+      "description": "Blockstories Horizon: Paris Summit – 28 January 2027Invitation-only.Horizon Summits are unlike most other conferences:You can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.Paris SummitThe Paris Summit brings together around 100 senior leaders responsible for digital asset strategies and products at banks, asset managers and market infrastructures. In a series of seven-minute keynotes, the companies closest to the market share the trends financial institutions need to prepare for over the next 12 to 18 months. Keynote partners, co-host and venue will be announced in the coming weeks.Themes we'll coverProgramWho should attendSenior leaders responsible for digital asset strategy, products or infrastructure at a financial institution. If you received a personal invitation, please register as an invited guest. Everyone else is welcome to apply; we rev...",
+      "startTime": "2027-01-28",
+      "endTime": "2027-01-28",
+      "location": "Paris, France 🇫🇷",
+      "city": "Paris",
+      "country": "France 🇫🇷",
+      "organizer": "Blockstories, Maximilian Vargas",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets",
+        "RWA"
+      ],
+      "website": "https://lu.ma/blocks-jjan",
+      "imageUrl": "https://images.lumacdn.com/api-uploads/8n/ecbeea3e-959a-4b11-bf66-a0c9bd8bd4ec.png",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "reccMRbXftSM680l7",
@@ -35639,8 +35716,8 @@
       ],
       "website": "https://www.ai-expo.net/global/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "DAFLondonEvents2027",
+      "seriesName": "DAF London Events"
     },
     {
       "id": "rec9HNdjBiF0UZ3dd",
@@ -35973,6 +36050,31 @@
       "seriesName": ""
     },
     {
+      "id": "recKXRHu0QyqwpSCq",
+      "kind": "main",
+      "name": "Blockstories Horizon 2027: Madrid Summit 🇪🇸",
+      "description": "Blockstories Horizon: Madrid Summit – 18 February 2027Invitation-only. Venue to be announced.Horizon Summits are unlike most other conferences:You can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.Madrid SummitThe Madrid Summit brings together around 120 senior leaders responsible for digital asset strategies and products at banks, asset managers and market infrastructures. In a series of seven-minute keynotes, the companies closest to the market share the trends financial institutions need to prepare for over the next 12 to 18 months. Keynote partners, co-host and venue will be announced in the coming weeks.Themes we'll coverProgramWho should attendSenior leaders responsible for digital asset strategy, products or infrastructure at a financial institution. If you received a personal invitation, please register as an invited guest. Everyone else ...",
+      "startTime": "2027-02-18",
+      "endTime": "2027-02-18",
+      "location": "Madrid, Spain 🇪🇸",
+      "city": "Madrid",
+      "country": "Spain 🇪🇸",
+      "organizer": "Maximilian Vargas, Blockstories",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets",
+        "RWA"
+      ],
+      "website": "https://lu.ma/blocks-9a6h",
+      "imageUrl": "https://images.lumacdn.com/api-uploads/96/8ee61486-282d-4397-bfac-8f32cb52d277.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "reclH5Tek7Kul5p58",
       "kind": "main",
       "name": "Fintech Meetup",
@@ -36061,6 +36163,26 @@
         "AI"
       ],
       "website": "https://aiautomationconference.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recj69wGaO8zxlVug",
+      "kind": "main",
+      "name": "The Programmable Economy",
+      "description": "Where tokenised markets, digital money and AI agents meet. One day with the institutions building it, in London.",
+      "startTime": "2027-02-23",
+      "endTime": "2027-02-23",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://stg-3.com/",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -36348,6 +36470,48 @@
       "seriesName": ""
     },
     {
+      "id": "rec7XUFaM4R1Y6Jjo",
+      "kind": "main",
+      "name": "Forma Residency 003",
+      "description": "An 8-week live-in founder residency in Bath, UK, where early-stage founders build together with stipend and housing provided, culminating in a final Ship & Show in London.",
+      "startTime": "2027-03-01",
+      "endTime": "2027-05-31",
+      "location": "Bristol, UK 🇬🇧",
+      "city": "Bristol",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Coliving",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.forma.city/residency",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recnrwJVfK3c7tPEc",
+      "kind": "main",
+      "name": "Ethereum Institutional Forum",
+      "description": "Ethereum’s technical roadmap and its role in institutional finance, including post-quantum Ethereum, the Strawmap, native issuance, tokenisation, settlement, custody and collateral.",
+      "startTime": "2027-03-01",
+      "endTime": "2027-03-03",
+      "location": "Abu Dhabi, UAE 🇦🇪",
+      "city": "Abu Dhabi",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Ethereum/EVM"
+      ],
+      "topics": [],
+      "website": "https://ethereuminstitutional.org/forum/request/abu-dhabi-2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rectzt7RK2cboTrxF",
       "kind": "main",
       "name": "RIA Edge Nashville",
@@ -36441,6 +36605,31 @@
       "seriesName": ""
     },
     {
+      "id": "recPZ2TzVc2lTSjJb",
+      "kind": "main",
+      "name": "Blockstories Horizon 2027: Zurich Summit 🇨🇭",
+      "description": "Blockstories Horizon: Zurich Summit – 3 March 2027Invitation-only. Venue to be announced.Horizon Summits are unlike most other conferences:You can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.Zurich SummitThe Zurich Summit brings together around 120 senior leaders responsible for digital asset strategies and products at banks, asset managers and market infrastructures. In a series of seven-minute keynotes, the companies closest to the market share the trends financial institutions need to prepare for over the next 12 to 18 months. Keynote partners, co-host and venue will be announced in the coming weeks.Themes we'll coverProgramWho should attendSenior leaders responsible for digital asset strategy, products or infrastructure at a financial institution. If you received a personal invitation, please register as an invited guest. Everyone else is w...",
+      "startTime": "2027-03-03",
+      "endTime": "2027-03-03",
+      "location": "Zurich, Switzerland 🇨🇭",
+      "city": "Zurich",
+      "country": "Switzerland 🇨🇭",
+      "organizer": "Blockstories, Maximilian Vargas",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets",
+        "RWA"
+      ],
+      "website": "https://lu.ma/blocks-amnl",
+      "imageUrl": "https://images.lumacdn.com/api-uploads/e3/030d49e5-4723-4dfb-9123-2757016fd01b.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec2S776O0W17dWLw",
       "kind": "main",
       "name": "CBC Summit Europe",
@@ -36464,6 +36653,53 @@
       "imageUrl": null,
       "seriesSlug": "MoneyLIVEEvents2027",
       "seriesName": "MoneyLIVE Events"
+    },
+    {
+      "id": "recB07VWVieIoKoN8",
+      "kind": "main",
+      "name": "28th NextGen Payments & RegTech Forum",
+      "description": "The financial services industry is entering a defining era of transformation. Artificial intelligence, digital assets, instant payments, Open Finance, and increasingly complex regulatory expectations are fundamentally reshaping how financial institutions operate, innovate, and compete.\n​\n\nAgainst this backdrop, the 28th NextGen Payments & RegTech Forum returns to Zurich on 4 March 2027, bringing together senior decision-makers from banking, payments, fintech, compliance, risk, cybersecurity, regulatory technology, and digital innovation.",
+      "startTime": "2027-03-04",
+      "endTime": "2027-03-04",
+      "location": "Zurich, Switzerland 🇨🇭",
+      "city": "Zurich",
+      "country": "Switzerland 🇨🇭",
+      "organizer": "QUBE Events",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "Other"
+      ],
+      "website": "https://www.qubevents.com/nextgen-payments-regtech-zurich",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recCxx9dcPwVXbORT",
+      "kind": "main",
+      "name": "W3N",
+      "description": "THE ONLY GLOBAL EMERGING TECH GATHERING FOR IMPACT-DRIVEN BUILDERS, CREATORS & DOERS AT THE EDGE OF EUROPE",
+      "startTime": "2027-03-05",
+      "endTime": "2027-03-06",
+      "location": "Narva, Estonia 🇪🇪",
+      "city": "Narva",
+      "country": "Estonia 🇪🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Ethereum/EVM"
+      ],
+      "topics": [
+        "AI",
+        "DeFi"
+      ],
+      "website": "https://w3n.ee",
+      "imageUrl": null,
+      "seriesSlug": "W3N2027",
+      "seriesName": "W3N 2027"
     },
     {
       "id": "recNdnl0rQDnzdrbx",
@@ -36899,6 +37135,27 @@
       "seriesName": "Crypto Expo Events"
     },
     {
+      "id": "recuSMmMyobhvadDS",
+      "kind": "main",
+      "name": "Stockholm Fintech Week",
+      "description": "Stockholm Fintech Week isn’t about sitting back and consuming content. It’s about contributing, questioning, connecting, and shaping the conversation. From curated sessions to peer-led discussions and hands-on formats, everything is built for engagement, not just attendance.",
+      "startTime": "2027-03-17",
+      "endTime": "2027-03-18",
+      "location": "Stockholm, Sweden 🇸🇪",
+      "city": "Stockholm",
+      "country": "Sweden 🇸🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://stockholmfintechweek.com/",
+      "imageUrl": null,
+      "seriesSlug": "StockholmFintechWeek2027",
+      "seriesName": "Stockholm Fintech Week"
+    },
+    {
       "id": "rec83Lv7Qm6wleY3b",
       "kind": "main",
       "name": "Global Family Wealth and Investment Forum",
@@ -36972,6 +37229,27 @@
       "seriesName": "AI Events"
     },
     {
+      "id": "recvNM9q7ROg6m3wF",
+      "kind": "main",
+      "name": "ISC2027",
+      "description": "The 9th Blockchain International Scientific Conference, London, March 2027 — bringing together original research, policy, regulation, industry and global scholarship.",
+      "startTime": "2027-03-19",
+      "endTime": "2027-03-19",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.britishblockchainassociation.org/isc2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recXBPqAdzZG1mr9p",
       "kind": "main",
       "name": "Mining Disrupt",
@@ -36994,6 +37272,31 @@
       "imageUrl": "https://miningdisrupt.com/og-md.jpg",
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "recjVBn1yOXcBbSWJ",
+      "kind": "main",
+      "name": "Rendezvous",
+      "description": "The big tent builder festival for frontier technology",
+      "startTime": "2027-03-22",
+      "endTime": "2027-03-26",
+      "location": "Denver, USA 🇺🇸",
+      "city": "Denver",
+      "country": "USA 🇺🇸",
+      "organizer": "ETHDenver",
+      "tags": [
+        "Ethereum/EVM",
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "Infrastructure",
+        "Community"
+      ],
+      "website": "https://rendezvousweek.com/",
+      "imageUrl": null,
+      "seriesSlug": "ETHDenverEvents2027",
+      "seriesName": "ETHDenver Events"
     },
     {
       "id": "rec6jotRLNFn5W5HR",
@@ -37315,6 +37618,27 @@
       "seriesName": "DAS & PE4KS Events"
     },
     {
+      "id": "rec12FCTtBSkeMC9v",
+      "kind": "main",
+      "name": "FinTech R:Evolution",
+      "description": "Join us for an inspiring experience\nFinTech R:Evolution has become the reference event for the fintech industry in France. Join us in Paris on Wednesday, March 31st 2027 for its 12th edition with a selection of inspiring speakers and structuring topics.\n\n",
+      "startTime": "2027-03-31",
+      "endTime": "2027-03-31",
+      "location": "Paris, France 🇫🇷",
+      "city": "Paris",
+      "country": "France 🇫🇷",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://francefintech.org/fft27/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "reckQxyTcHIm5Fx99",
       "kind": "main",
       "name": "BitBlockBoom",
@@ -37360,6 +37684,27 @@
       "imageUrl": "/ipe-city/og.png",
       "seriesSlug": "IpêVillage2027",
       "seriesName": "Ipê Village 2027"
+    },
+    {
+      "id": "recXZnhD9xQ3ZiHLe",
+      "kind": "main",
+      "name": "Sovereignty Summit",
+      "description": "A Bitcoin-only conference in Queenstown, New Zealand, bringing together speakers across money, health, food, family, and freedom.",
+      "startTime": "2027-04-02",
+      "endTime": "2027-04-03",
+      "location": "Queenstown, New Zealand 🇳🇿",
+      "city": "Queenstown",
+      "country": "New Zealand 🇳🇿",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [],
+      "website": "https://sovereigntysummit.nz",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recc87VCogb0OMMWJ",
@@ -37595,6 +37940,27 @@
       "seriesName": ""
     },
     {
+      "id": "recDyeWpSiSoLLAbN",
+      "kind": "main",
+      "name": "Mainstreaming Digital Assets",
+      "description": "BITCOIN EVENTS\nLeading the Way in Cryptocurrency and Blockchain Conferences\nWelcome to Bitcoin Events, the pioneers and organisers of premier cryptocurrency and blockchain events.",
+      "startTime": "2027-04-08",
+      "endTime": "2027-04-08",
+      "location": "Johannesburg, South Africa 🇿🇦",
+      "city": "Johannesburg",
+      "country": "South Africa 🇿🇦",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [],
+      "website": "https://bitcoinevents.co.za/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recx8OQcV3fQmUHBZ",
       "kind": "main",
       "name": "Eurocrypt",
@@ -37737,6 +38103,27 @@
       "imageUrl": null,
       "seriesSlug": "NYFintechWeek2027",
       "seriesName": "NY Fintech Week"
+    },
+    {
+      "id": "recnIDvV2RvVOgDIf",
+      "kind": "main",
+      "name": "Conv3rgence Summit & Awards",
+      "description": "Where innovation, policy, and purpose meet.",
+      "startTime": "2027-04-12",
+      "endTime": "2027-04-12",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.conv3rgence.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recgWLNJ9ZBvA8sZC",
@@ -38734,8 +39121,8 @@
       ],
       "website": "https://datainnovationsummit.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "NordicBlockchainEvents2027",
+      "seriesName": "Nordic Blockchain Events"
     },
     {
       "id": "rec1Zr695NzoJZZlI",
@@ -38786,6 +39173,31 @@
       "imageUrl": null,
       "seriesSlug": "SXSWLondonEvents2027",
       "seriesName": "SXSW London Events"
+    },
+    {
+      "id": "reczAngVxdnxBGcYZ",
+      "kind": "main",
+      "name": "Blockstories Horizon 2027: Milan Summit 🇮🇹",
+      "description": "Blockstories Horizon: Milan Summit – 19 May 2027Invitation-only. Venue to be announced.Horizon Summits are unlike most other conferences:You can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.Milan SummitThe Milan Summit brings together around 120 senior leaders responsible for digital asset strategies and products at banks, asset managers and market infrastructures. In a series of seven-minute keynotes, the companies closest to the market share the trends financial institutions need to prepare for over the next 12 to 18 months. Keynote partners, co-host and venue will be announced in the coming weeks.Themes we'll coverProgramWho should attendSenior leaders responsible for digital asset strategy, products or infrastructure at a financial institution. If you received a personal invitation, please register as an invited guest. Everyone else is welco...",
+      "startTime": "2027-05-19",
+      "endTime": "2027-05-19",
+      "location": "Milan, Italy 🇮🇹",
+      "city": "Milan",
+      "country": "Italy 🇮🇹",
+      "organizer": "Blockstories, Maximilian Vargas",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets",
+        "RWA"
+      ],
+      "website": "https://lu.ma/blocks-iqkp",
+      "imageUrl": "https://images.lumacdn.com/api-uploads/8q/b4a7fc06-0e01-4551-a78b-5d055e098093.png",
+      "seriesSlug": "MilanoBlockchainWeek2027",
+      "seriesName": "Milano Blockchain Week"
     },
     {
       "id": "recQjy9yJcBjrODf0",
@@ -38998,8 +39410,33 @@
       ],
       "website": "https://www.aiweek.it/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "MilanoBlockchainWeek2027",
+      "seriesName": "Milano Blockchain Week"
+    },
+    {
+      "id": "recIDSJUqenqvgFvD",
+      "kind": "main",
+      "name": "Blockstories Horizon 2027: Stockholm Summit 🇸🇪",
+      "description": "Blockstories Horizon: Stockholm Summit – 25 May 2027Invitation-only. Venue to be announced.Horizon Summits are unlike most other conferences:You can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.Stockholm SummitThe Stockholm Summit brings together around 120 senior leaders responsible for digital asset strategies and products at banks, asset managers and market infrastructures. In a series of seven-minute keynotes, the companies closest to the market share the trends financial institutions need to prepare for over the next 12 to 18 months. Keynote partners, co-host and venue will be announced in the coming weeks.Themes we'll coverProgramWho should attendSenior leaders responsible for digital asset strategy, products or infrastructure at a financial institution. If you received a personal invitation, please register as an invited guest. Everyone e...",
+      "startTime": "2027-05-25",
+      "endTime": "2027-05-25",
+      "location": "Stockholm, Sweden 🇸🇪",
+      "city": "Stockholm",
+      "country": "Sweden 🇸🇪",
+      "organizer": "Blockstories, Maximilian Vargas",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets",
+        "TradFi"
+      ],
+      "website": "https://lu.ma/blocks-ek22",
+      "imageUrl": "https://images.lumacdn.com/api-uploads/i0/564c69f2-5d2d-45f5-b7d1-6f7f67719c74.png",
+      "seriesSlug": "NordicBlockchainEvents2027",
+      "seriesName": "Nordic Blockchain Events"
     },
     {
       "id": "recSnr76TBcV1iA7I",
@@ -39409,6 +39846,31 @@
       "imageUrl": null,
       "seriesSlug": "SwissFintechWeek2027",
       "seriesName": "Swiss Fintech Week"
+    },
+    {
+      "id": "recGEDFI9XsawI7Ds",
+      "kind": "main",
+      "name": "Blockstories Horizon 2027: Amsterdam Summit 🇳🇱",
+      "description": "Blockstories Horizon: Amsterdam Summit – 7 June 2027Invitation-only. Venue to be announced.Horizon Summits are unlike most other conferences:You can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.Amsterdam SummitThe Amsterdam Summit brings together around 120 senior leaders responsible for digital asset strategies and products at banks, asset managers and market infrastructures. In a series of seven-minute keynotes, the companies closest to the market share the trends financial institutions need to prepare for over the next 12 to 18 months. Keynote partners, co-host and venue will be announced in the coming weeks.Themes we'll coverProgramWho should attendSenior leaders responsible for digital asset strategy, products or infrastructure at a financial institution. If you received a personal invitation, please register as an invited guest. Everyone e...",
+      "startTime": "2027-06-07",
+      "endTime": "2027-06-07",
+      "location": "Amsterdam, Netherlands 🇳🇱",
+      "city": "Amsterdam",
+      "country": "Netherlands 🇳🇱",
+      "organizer": "Blockstories, Maximilian Vargas",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets",
+        "RWA"
+      ],
+      "website": "https://lu.ma/blocks-ga7o",
+      "imageUrl": "https://images.lumacdn.com/api-uploads/1g/c73e0d75-0628-43d5-bf0d-6dabdd08614a.png",
+      "seriesSlug": "Money2020Europe2027",
+      "seriesName": "Money20/20 Europe"
     },
     {
       "id": "reclS2eR4Hxu4vY3Y",
@@ -40186,6 +40648,27 @@
       "imageUrl": null,
       "seriesSlug": "LasVegasEvents2027",
       "seriesName": "Las Vegas Events"
+    },
+    {
+      "id": "recfQh0AeLoHYGuW1",
+      "kind": "main",
+      "name": "Rare Evo",
+      "description": "America’s premier AI and Blockchain conference. Rare Evo brings the global Web3 community together for a high-energy, multi-chain celebration of the entire space.",
+      "startTime": "2027-08-05",
+      "endTime": "2027-08-06",
+      "location": "San Francisco, USA 🇺🇸",
+      "city": "San Francisco",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://rareevo.io/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec0TyHHaZTw8XQUV",
