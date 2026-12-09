@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-09",
-  "seriesCount": 260,
-  "eventCount": 1897,
+  "seriesCount": 263,
+  "eventCount": 1901,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -1379,6 +1379,21 @@
       "id": "recXNg4R5XhYsFZbT",
       "title": "Stockholm Fintech Week",
       "slug": "StockholmFintechWeek2027"
+    },
+    {
+      "id": "recBSQawGk3o3Wv6E",
+      "title": "NYC Feb Events",
+      "slug": "NYCFebEvents2027"
+    },
+    {
+      "id": "recbQT3X6i8LGvcXT",
+      "title": "London April Events",
+      "slug": "LondonAprilEvents2027"
+    },
+    {
+      "id": "recXWxgX6qSfBWyGt",
+      "title": "The Florida Family Office & High Net Worth Conference",
+      "slug": "TheFloridaFamilyOffice&HighNetWorthConference2027"
     }
   ],
   "events": [
@@ -35833,8 +35848,8 @@
       ],
       "website": "https://www.marcusevans.com/conferences/ai-audit",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "NYCFebEvents2027",
+      "seriesName": "NYC Feb Events"
     },
     {
       "id": "recWh9QAVEqZu9YGB",
@@ -35906,8 +35921,8 @@
       ],
       "website": "https://www.marcusevans.com/conferences/airiskmanagement",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "NYCFebEvents2027",
+      "seriesName": "NYC Feb Events"
     },
     {
       "id": "reci8HOOT5vNgPWPI",
@@ -36208,8 +36223,8 @@
       ],
       "website": "https://www.marcusevans.com/conferences/digitalassetrisk",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "NYCFebEvents2027",
+      "seriesName": "NYC Feb Events"
     },
     {
       "id": "recwmv1q3R2zlEeTn",
@@ -36232,8 +36247,8 @@
       ],
       "website": "https://www.marcusevans.com/conferences/ai-fraud-detection",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "NYCFebEvents2027",
+      "seriesName": "NYC Feb Events"
     },
     {
       "id": "recdfZkyDSlqJC2cl",
@@ -37299,6 +37314,29 @@
       "seriesName": "ETHDenver Events"
     },
     {
+      "id": "recdktJntmJ44P4Ev",
+      "kind": "main",
+      "name": "Web3 Banking Symposium",
+      "description": "The new standard of finance — Banking meets blockchain at scale\nThe Web3 Banking Symposium returns for its 4th edition in Zurich, marking a new chapter in the…",
+      "startTime": "2027-03-22",
+      "endTime": "2027-03-22",
+      "location": "Zurich, Switzerland 🇨🇭",
+      "city": "Zurich",
+      "country": "Switzerland 🇨🇭",
+      "organizer": "Crypto Valley Association",
+      "tags": [
+        "Other",
+        "Multichain"
+      ],
+      "topics": [
+        "DeFi"
+      ],
+      "website": "https://lu.ma/Web3BankingSymposium27",
+      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wc/e4788afb-798a-4e4f-8f5a-650b27022149.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec6jotRLNFn5W5HR",
       "kind": "main",
       "name": "Global AI Show",
@@ -38122,8 +38160,8 @@
       "topics": [],
       "website": "https://www.conv3rgence.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "LondonAprilEvents2027",
+      "seriesName": "London April Events"
     },
     {
       "id": "recgWLNJ9ZBvA8sZC",
@@ -38475,8 +38513,8 @@
       "topics": [],
       "website": "https://pay360event.com/",
       "imageUrl": "https://cdn.asp.events/CLIENT_Nineteen_F7A1E73F_5056_B725_6BE81DEAAC036B43/sites/pay360-2027/media/PAY360-Global-Open-Graph-Image.png/fit-in/1200x630/filters:no_upscale()",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "LondonAprilEvents2027",
+      "seriesName": "London April Events"
     },
     {
       "id": "recCOCOXLrB1QEseq",
@@ -38499,8 +38537,8 @@
       ],
       "website": "https://www.marcusevans.com/conferences/mlquantitativefinance",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "LondonAprilEvents2027",
+      "seriesName": "London April Events"
     },
     {
       "id": "recWe7VeFKkfkYaUw",
@@ -38928,8 +38966,8 @@
       ],
       "website": "https://live.ft.com/digital-assets/",
       "imageUrl": null,
-      "seriesSlug": "SXSWLondonEvents2027",
-      "seriesName": "SXSW London Events"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recbvQXtbhUWT89Xx",
@@ -39749,6 +39787,29 @@
       "seriesName": "London Tech Week"
     },
     {
+      "id": "recZuYM5q9RDdUeiW",
+      "kind": "main",
+      "name": "Crypto Valley Conference",
+      "description": "​The Crypto Valley Conference, Switzerland’s leading crypto and blockchain conference, is returning with its 9th edition on June 3rd, 2027 in Rotkreuz, Switzerland",
+      "startTime": "2027-06-03",
+      "endTime": "2027-06-04",
+      "location": "Rotkreuz, Switzerland 🇨🇭",
+      "city": "Rotkreuz",
+      "country": "Switzerland 🇨🇭",
+      "organizer": null,
+      "tags": [
+        "Multichain",
+        "Conference"
+      ],
+      "topics": [
+        "Infrastructure"
+      ],
+      "website": "https://luma.com/CVC27",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec2Z2TE3zhHjzgMf",
       "kind": "main",
       "name": "London Tech Week",
@@ -39844,8 +39905,8 @@
       ],
       "website": "https://europe.worldfamilyofficeforum.com/",
       "imageUrl": null,
-      "seriesSlug": "SwissFintechWeek2027",
-      "seriesName": "Swiss Fintech Week"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recGEDFI9XsawI7Ds",
@@ -39995,7 +40056,7 @@
       "name": "ETHConf",
       "description": "Three days of focused conversations with the founders, builders, institutions, and policymakers moving the EVM ecosystem forward. Expect candid mainstage discussions, technical sessions, product showcases, and the time to build relationships with people working across the onchain economy from new startups to established financial institutions.",
       "startTime": "2027-06-14",
-      "endTime": "2027-06-16",
+      "endTime": "2027-06-15",
       "location": "New York City, USA 🇺🇸",
       "city": "New York City",
       "country": "USA 🇺🇸",
@@ -40009,7 +40070,7 @@
         "Infrastructure",
         "Community"
       ],
-      "website": "https://ethconf.com/",
+      "website": " https://ethconf.com/r/MIRAGATHER",
       "imageUrl": null,
       "seriesSlug": "TOKEN2049NYCEvents2027",
       "seriesName": "TOKEN2049 NYC Events"
@@ -40195,8 +40256,8 @@
       ],
       "website": "https://aiforgood.itu.int/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "SwissFintechWeek2027",
+      "seriesName": "Swiss Fintech Week"
     },
     {
       "id": "recBhe4u0HgFfTItg",
@@ -40266,8 +40327,8 @@
       ],
       "website": "https://www.stablecoinsunblocked.com",
       "imageUrl": null,
-      "seriesSlug": "LondonTechWeek2027",
-      "seriesName": "London Tech Week"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recusrvvi05YXsv7G",
@@ -42131,6 +42192,53 @@
       "imageUrl": null,
       "seriesSlug": "BTCAmsterdamEvents2026",
       "seriesName": "BTC Amsterdam Events"
+    },
+    {
+      "id": "recHuzRMQOvvuM8G2",
+      "kind": "main",
+      "name": "The Florida Family Office & High Net Worth Conference",
+      "description": "Join over 150 of the top high net worth individuals and family office executives in a unique setting brought to you by the producers of the East Coast Family Office conference. Enjoy our first tier conference alongside a series of luxury Art and Lifestyle events throughout the Art Basel week.",
+      "startTime": "2027-11-30",
+      "endTime": "2027-11-30",
+      "location": "Florida, USA 🇺🇸",
+      "city": "Florida",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://florida-wealth.com/",
+      "imageUrl": null,
+      "seriesSlug": "TheFloridaFamilyOffice&HighNetWorthConference2027",
+      "seriesName": "The Florida Family Office & High Net Worth Conference"
+    },
+    {
+      "id": "recZ6QBfi7nCEuUhE",
+      "kind": "main",
+      "name": "FinTech Connect",
+      "description": "Where global financial institutions, technology leaders, fintech innovators, regulators and investors come together to shape the future of financial services.",
+      "startTime": "2027-12-01",
+      "endTime": "2027-12-02",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://www.fintechconnect.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recacqcoZ6sQfzG0X",
