@@ -11,12 +11,15 @@ import EmbedItem, { type EmbedItemData } from "./EmbedItem";
 import { BackIcon, RssIcon } from "./NavIcons";
 import {
   eventCoverage,
+  eventFormatCounts,
   eventSpeakers,
   formatEventDates,
   getSchedule,
+  importedSpeakerList,
   liveStreamFor,
   nowOnStage,
   previousEdition,
+  relatedEvents,
   scheduleByDay,
   sideEventsFor,
   statusLine,
@@ -55,10 +58,40 @@ export function parseVideoLength(raw: string | string[] | undefined): VideoLengt
   return raw === "long" || raw === "short" ? raw : "all";
 }
 
-/** A tab's label. The feed tab reads "Live" only while the event is on;
- * before and after, it's the event's coverage. (Its URL stays ?tab=live.) */
-function tabLabel(tab: EventTab, event: SeasonEvent, now: number): string {
-  if (tab === "live" && statusOf(event, now) !== "live") return "Coverage";
+/** What the page has to show for the event right now, worked out once. */
+interface EventState {
+  status: ReturnType<typeof statusOf>;
+  /** The channel's stream on air at the last pull. */
+  stream: UnifiedVideo | undefined;
+  /** Any talks, clips, Shorts or stream recordings on StreamETH. */
+  recorded: boolean;
+  /** A stream to show: on air now, or recorded. */
+  hasStreams: boolean;
+  /** Something to follow live: a stream, recordings coming in, or a
+   * schedule of talks on stage. Without it, "LIVE" over an empty page
+   * promises what isn't there (Abu Dhabi Finance Week 2026). */
+  showsLive: boolean;
+}
+
+function eventState(event: SeasonEvent, now: number): EventState {
+  const status = statusOf(event, now);
+  const stream = liveStreamFor(event, now);
+  const counts = eventFormatCounts(event);
+  const recorded = counts.talk + counts.clip + counts.short + counts.stream > 0;
+  return {
+    status,
+    stream,
+    recorded,
+    hasStreams: Boolean(stream) || counts.stream > 0,
+    showsLive: status === "live" && (Boolean(stream) || recorded || event.hasSchedule),
+  };
+}
+
+/** A tab's label. The feed tab reads "Live" only while there's something
+ * live to follow; otherwise it's the event's coverage. (Its URL stays
+ * ?tab=live.) */
+function tabLabel(tab: EventTab, state: EventState): string {
+  if (tab === "live" && !state.showsLive) return "Coverage";
   return TABS.find((t) => t.tab === tab)?.label ?? "Coverage";
 }
 
@@ -132,12 +165,13 @@ export default async function EventCoverage({
   /** ?v=<video id>: play this video at the top of the tab. */
   playing: string | undefined;
 }) {
-  const label = tabLabel(tab, event, now);
+  const state = eventState(event, now);
+  const label = tabLabel(tab, state);
   const nowPlaying = playing ? getVideoById(playing) : undefined;
   const canAdd = await viewerCanAddMedia();
   return (
     <div className="grid w-full grid-cols-1 px-0 sm:px-4 lg:grid-cols-[230px_minmax(0,1fr)] lg:px-8 xl:grid-cols-[250px_minmax(0,1fr)_340px]">
-      <Sidebar event={event} now={now} tab={tab} playing={nowPlaying?.id} canAdd={canAdd} />
+      <Sidebar event={event} now={now} state={state} tab={tab} playing={nowPlaying?.id} canAdd={canAdd} />
 
       <main className="min-w-0 border-line lg:border-x">
         {/* The column's heading; on phones the tab strip right above says it. */}
@@ -152,7 +186,7 @@ export default async function EventCoverage({
             closeHref={tabHref(event, tab, tab === "videos" && length !== "all" ? `&length=${length}` : "")}
           />
         )}
-        {tab === "live" && <LiveTab event={event} now={now} />}
+        {tab === "live" && <LiveTab event={event} now={now} state={state} />}
         {tab === "info" && <InfoTab event={event} day={day} playing={nowPlaying?.id} />}
         {tab === "speakers" && <SpeakersTab event={event} />}
         {tab === "videos" && <VideosTab event={event} length={length} playing={nowPlaying?.id} />}
@@ -166,10 +200,14 @@ export default async function EventCoverage({
 
 // ------------------------------------------------------------------ Sidebar
 
-/** Live: a red dot and LIVE, then the day. Otherwise the plain status line
- * ("Starts in 10 days", "Ended 16 days ago"). */
-function EventStatus({ event, now }: { event: SeasonEvent; now: number }) {
-  if (statusOf(event, now) === "live") {
+/** Live with something to follow: a red dot and LIVE, then the day. On
+ * but with nothing to watch yet: "On now · Day 4 of 4". Otherwise the plain
+ * status line ("Starts in 10 days", "Ended 16 days ago"). */
+function EventStatus({ event, now, state }: { event: SeasonEvent; now: number; state: EventState }) {
+  if (state.status === "live" && !state.showsLive) {
+    return <p className="tabular text-sm text-ink-dim">On now · {statusLine(event, now)}</p>;
+  }
+  if (state.showsLive) {
     return (
       <p className="tabular flex items-center gap-2 text-sm text-ink-dim">
         <span className="flex items-center gap-1.5 text-[13px] font-semibold uppercase tracking-wider text-live">
@@ -186,18 +224,22 @@ function EventStatus({ event, now }: { event: SeasonEvent; now: number }) {
 function Sidebar({
   event,
   now,
+  state,
   tab,
   playing,
   canAdd,
 }: {
   event: SeasonEvent;
   now: number;
+  state: EventState;
   tab: EventTab;
   playing?: string;
   /** The visitor runs a reporter: show "Add to feed". */
   canAdd: boolean;
 }) {
-  const live = statusOf(event, now) === "live";
+  // No stream on air and none recorded: no Livestream section to offer
+  // (still reachable by its URL).
+  const tabs = TABS.filter(({ tab: t }) => t !== "livestream" || state.hasStreams || t === tab);
   return (
     <aside className="border-b border-line px-4 pt-4 lg:sticky lg:top-16 lg:h-[calc(100vh-4rem)] lg:border-b-0 lg:px-3 lg:pb-3 lg:pt-6">
       <div className="flex flex-col gap-4 lg:gap-6">
@@ -224,14 +266,14 @@ function Sidebar({
           <p className="tabular text-sm text-ink-dim">
             {[formatEventDates(event), event.city].filter(Boolean).join(" · ")}
           </p>
-          <EventStatus event={event} now={now} />
+          <EventStatus event={event} now={now} state={state} />
         </div>
 
         <nav
           aria-label="Event sections"
           className="-mx-4 flex gap-6 overflow-x-auto px-4 [scrollbar-width:none] lg:mx-0 lg:flex-col lg:gap-0.5 lg:px-0"
         >
-          {TABS.map(({ tab: t }) => {
+          {tabs.map(({ tab: t }) => {
             const active = t === tab;
             return (
               <Link
@@ -250,8 +292,8 @@ function Sidebar({
                     aria-hidden="true"
                   />
                 )}
-                {tabLabel(t, event, now)}
-                {t === "livestream" && live && (
+                {tabLabel(t, state)}
+                {t === "livestream" && state.stream && (
                   <span className="h-2 w-2 animate-pulse rounded-full bg-live" aria-label="on air" />
                 )}
               </Link>
@@ -348,7 +390,7 @@ function RightRail({ event, now, nowPlaying }: { event: SeasonEvent; now: number
                   ? `${sp.videos.length} recordings`
                   : sp.videos[0]
                     ? talkTitleFor(sp.name, cleanTitle(sp.videos[0].title, event))
-                    : null);
+                    : sp.bio);
               return (
                 <li key={sp.name}>
                   <Link href={href} className="group flex items-center gap-3 py-2">
@@ -614,12 +656,32 @@ function Empty({ children }: { children: ReactNode }) {
 
 // ------------------------------------------------------------------ Live
 
-async function LiveTab({ event, now }: { event: SeasonEvent; now: number }) {
-  const status = statusOf(event, now);
-  const stream = liveStreamFor(event, now);
+async function LiveTab({ event, now, state }: { event: SeasonEvent; now: number; state: EventState }) {
+  const { status, stream } = state;
   const feed = await eventFeed(event, now);
 
   if (status === "upcoming" && feed.length === 0) return <UpcomingFeed event={event} now={now} />;
+
+  // Nothing recorded yet (or ever): lead with what we do know — stories and
+  // posts, the speakers, the event itself and its earlier editions — not an
+  // empty feed. Abu Dhabi Finance Week 2026 read "LIVE · Day 4 of 4",
+  // then "Nothing here yet", while its 2022–2025 talks sat one click away.
+  if (!state.recorded && status !== "upcoming") {
+    return (
+      <>
+        {feed.length > 0 ? (
+          feedDays(feed, event).map((d) => <DaySection key={d.key} day={d} event={event} now={now} />)
+        ) : (
+          <p className="border-b border-line px-4 py-5 text-[15px] leading-6 text-ink-dim">
+            {status === "past"
+              ? `There are no recordings from ${event.name} on StreamETH.`
+              : `No recordings from ${event.name} on StreamETH yet. Talks show up here as ${event.channelName ?? "the organizers"} uploads them.`}
+          </p>
+        )}
+        <EventOverview event={event} />
+      </>
+    );
+  }
 
   return (
     <>
@@ -650,6 +712,143 @@ async function LiveTab({ event, now }: { event: SeasonEvent; now: number }) {
         feedDays(feed, event).map((d) => <DaySection key={d.key} day={d} event={event} now={now} />)
       )}
     </>
+  );
+}
+
+/** An event without recordings: what it is, who's speaking, and its
+ * earlier editions to watch instead. */
+function EventOverview({ event }: { event: SeasonEvent }) {
+  const speakers = eventSpeakers(event);
+  const imported = importedSpeakerList(event);
+  const schedule = getSchedule(event);
+  return (
+    <>
+      <section className="flex flex-col gap-3 px-4 pb-4 pt-6">
+        <RuleLabel>About</RuleLabel>
+        {event.description && (
+          <p className="line-clamp-6 max-w-[68ch] whitespace-pre-line text-[15px] leading-6 text-ink">{event.description}</p>
+        )}
+        <p className="tabular flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-dim">
+          <span>{formatEventDates(event)}</span>
+          {(event.city || event.country) && <span>{placeOf(event)}</span>}
+          {event.website && (
+            <a href={event.website} target="_blank" rel="noreferrer" className="text-accent hover:underline">
+              {event.website.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+            </a>
+          )}
+          {schedule && (
+            <Link href={tabHref(event, "info")} scroll={false} className="text-accent hover:underline">
+              Agenda · {schedule.sessions.length} sessions
+            </Link>
+          )}
+        </p>
+      </section>
+
+      {speakers.length > 0 && (
+        <section className="flex flex-col gap-3 px-4 pb-4 pt-6">
+          <RuleLabel>
+            {speakers.length} {speakers.length === 1 ? "speaker" : "speakers"}
+          </RuleLabel>
+          <ul className="grid grid-cols-1 gap-x-5 sm:grid-cols-2">
+            {speakers.slice(0, 12).map((sp) => {
+              const slug = findSpeakerSlugForName(sp.name);
+              const about = sp.sessions[0]?.title ?? sp.bio;
+              return (
+                <li key={sp.name} className="flex items-center gap-3 border-b border-line py-2.5">
+                  <Avatar name={sp.name} photo={sp.avatar} className="h-9 w-9 text-xs" />
+                  <div className="min-w-0">
+                    {slug ? (
+                      <Link href={`/speakers/${slug}`} className="block truncate text-sm font-semibold text-ink hover:text-accent">
+                        {sp.name}
+                      </Link>
+                    ) : (
+                      <p className="truncate text-sm font-semibold text-ink">{sp.name}</p>
+                    )}
+                    {about && <p className="truncate text-[13px] text-ink-dim">{about}</p>}
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+          <p className="flex flex-wrap gap-x-4 text-sm">
+            {speakers.length > 12 && (
+              <Link href={tabHref(event, "speakers")} scroll={false} className="text-accent hover:underline">
+                All {speakers.length} speakers
+              </Link>
+            )}
+            {imported && <ImportedSource list={imported} />}
+          </p>
+        </section>
+      )}
+
+      <PreviousEditions event={event} />
+    </>
+  );
+}
+
+/** "From the official speaker list (adfw.com), Dec 10, 2026." */
+function ImportedSource({ list }: { list: NonNullable<ReturnType<typeof importedSpeakerList>> }) {
+  const host = list.source.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
+  const fetched = new Date(`${list.fetched}T12:00:00Z`).toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+  return (
+    <span className="text-ink-faint">
+      From the{" "}
+      <a href={list.source} target="_blank" rel="noreferrer" className="hover:text-ink hover:underline">
+        official speaker list ({host})
+      </a>
+      , {fetched}
+    </span>
+  );
+}
+
+/** The same channel's other editions with recordings: the latest one's
+ * talks to watch right here, then every edition with how much it holds. */
+function PreviousEditions({ event }: { event: SeasonEvent }) {
+  const editions = relatedEvents(event, 10).editions.sort((a, b) => b.to - a.to);
+  if (editions.length === 0) return null;
+  const lead = editions[0];
+  const videos = eventCoverage(lead, 60).filter((v) => v.format !== "short" && v.liveStatus !== "is_upcoming").slice(0, 6);
+  const recordings = (e: SeasonEvent) => {
+    const c = eventFormatCounts(e);
+    const n = c.talk + c.clip + c.stream;
+    return n > 0 ? `${n} ${n === 1 ? "recording" : "recordings"}` : `${c.short} Shorts`;
+  };
+  return (
+    <section className="flex flex-col gap-5 px-4 pb-4 pt-6">
+      <RuleLabel>Watch previous editions</RuleLabel>
+      {videos.length > 0 && (
+        <div className="flex flex-col gap-3">
+          <p className="text-[15px] text-ink-dim">
+            From{" "}
+            <Link href={lead.href!} className="font-semibold text-accent hover:underline">
+              {lead.name}
+            </Link>
+          </p>
+          <div className={VIDEO_GRID}>
+            {videos.map((v) => (
+              <VideoItem key={v.id} video={v} href={playHref(lead, "live", v)} event={lead} />
+            ))}
+          </div>
+        </div>
+      )}
+      <ul className="flex flex-col">
+        {editions.map((e) => (
+          <li key={e.key} className="flex items-baseline justify-between gap-3 border-b border-line py-2.5">
+            <Link href={e.href!} className="min-w-0 truncate text-[15px] font-semibold text-ink hover:text-accent">
+              {e.name}
+            </Link>
+            <span className="tabular shrink-0 text-[13px] text-ink-dim">
+              {recordings(e)} · {formatEventDates(e)}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
@@ -783,8 +982,14 @@ function SpeakersTab({ event }: { event: SeasonEvent }) {
   if (speakers.length === 0) {
     return <Empty>No speakers announced yet. They show up here once the program or recordings are out.</Empty>;
   }
+  const imported = importedSpeakerList(event);
   return (
     <ul>
+      {imported && (
+        <li className="border-b border-line px-4 py-3 text-[13px]">
+          <ImportedSource list={imported} />
+        </li>
+      )}
       {speakers.map((sp) => {
         const slug = findSpeakerSlugForName(sp.name);
         return (
@@ -908,7 +1113,10 @@ function VideosTab({ event, length, playing }: { event: SeasonEvent; length: Vid
       </nav>
 
       {filters[0].count === 0 && (
-        <Empty>No recordings yet. They show up here as {event.channelName ?? "the channel"} uploads them.</Empty>
+        <>
+          <Empty>No recordings yet. They show up here as {event.channelName ?? "the channel"} uploads them.</Empty>
+          <PreviousEditions event={event} />
+        </>
       )}
 
       {length !== "short" && long.length > 0 && (

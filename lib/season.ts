@@ -34,6 +34,7 @@ import {
   inCoverage,
   type EventStatus,
 } from "./seasonCore.mjs";
+import importedSpeakerLists from "@/content/event-speakers.json";
 
 export type { EventStatus };
 
@@ -671,9 +672,29 @@ export function eventSpeakers(event: SeasonEvent): EventSpeaker[] {
   for (const video of eventCoverage(event)) {
     for (const name of video.speakers) get(name).videos.push(video);
   }
-  return [...byName.values()].sort(
+  const known = [...byName.values()].sort(
     (a, b) => b.sessions.length + b.videos.length - (a.sessions.length + a.videos.length) || a.name.localeCompare(b.name)
   );
+  // The organizer's published lineup, in their order, after everyone we
+  // already know from the schedule or a recording.
+  const seen = new Set(known.map((sp) => sp.name.toLowerCase()));
+  const imported = (importedSpeakerList(event)?.speakers ?? [])
+    .filter((sp) => !seen.has(sp.name.toLowerCase()))
+    .map((sp) => ({ name: sp.name, avatar: null, bio: sp.role ?? null, twitter: null, sessions: [], videos: [] }));
+  return [...known, ...imported];
+}
+
+interface ImportedSpeakerList {
+  source: string;
+  fetched: string;
+  speakers: { name: string; role?: string }[];
+}
+
+/** An event's official speaker list, imported with
+ * scripts/import-event-speakers.mjs, for events whose schedule we don't
+ * pull (Abu Dhabi Finance Week 2026: 707 speakers from adfw.com). */
+export function importedSpeakerList(event: SeasonEvent): ImportedSpeakerList | undefined {
+  return (importedSpeakerLists as Record<string, ImportedSpeakerList>)[event.key];
 }
 
 /** The event's schedule grouped by local day ("Tue, Nov 3"), each day's

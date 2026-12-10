@@ -1,0 +1,2827 @@
+{
+ "mira:recWPyQgzGUBiDv5i": {
+  "source": "https://www.adfw.com/event/2026/speakers",
+  "fetched": "2026-12-10",
+  "speakers": [
+   {
+    "name": "Jamal Al Awadhi",
+    "role": "CEO, Al Hilal Bank"
+   },
+   {
+    "name": "Shiv Srinivasan",
+    "role": "CIO, Public Markets, Abu Dhabi Investment Council"
+   },
+   {
+    "name": "Nicolas Sibuet",
+    "role": "Chief Financial and Corporate Development Officer, Aramex"
+   },
+   {
+    "name": "Maurice Gravier",
+    "role": "Group CIO, Emirates NBD"
+   },
+   {
+    "name": "Sriram Krishnan",
+    "role": "Former Advisor on Artificial Intelligence, The White House"
+   },
+   {
+    "name": "Brad Garlinghouse",
+    "role": "CEO, Ripple"
+   },
+   {
+    "name": "Fatima Mohammed Al Hammadi",
+    "role": "Chief Commercial Officer, KEZAD Group"
+   },
+   {
+    "name": "Jihyun Kim",
+    "role": "Co-Founder & CEO, Zomma"
+   },
+   {
+    "name": "Matthias Büchler",
+    "role": "Chief Strategy and Transformation Officer, Abu Dhabi Securities Exchange (ADX)"
+   },
+   {
+    "name": "Pal Erik Sjatil",
+    "role": "Managing Partner & CEO, Lightrock"
+   },
+   {
+    "name": "Hamad Al Mazrouei",
+    "role": "Undersecretary, ADDED"
+   },
+   {
+    "name": "Mansoor Ibrahim Al Mansoori",
+    "role": "Chairman, Department of Health, Abu Dhabi"
+   },
+   {
+    "name": "Mohamed Jameel Al Ramahi",
+    "role": "CEO, Masdar"
+   },
+   {
+    "name": "Iskandar Vanblarcum",
+    "role": "Managing Director, Crypto.com"
+   },
+   {
+    "name": "Aminu Umar-Sadiq",
+    "role": "CEO, Nigeria Sovereign Investment"
+   },
+   {
+    "name": "Anne Neuberger",
+    "role": "General Partner & Head of Global Affairs, A16Z"
+   },
+   {
+    "name": "Stergios Voskopoulos",
+    "role": "Founder & CEO, AltNovel"
+   },
+   {
+    "name": "Mohamed Al Marzooqi",
+    "role": "HSBC UAE"
+   },
+   {
+    "name": "Matt Damon",
+    "role": "Co-Founder, Water.org"
+   },
+   {
+    "name": "Bhavin Shah",
+    "role": "Founder & CEO, Sherlocq"
+   },
+   {
+    "name": "Ekta Tolani",
+    "role": "KBW Ventures"
+   },
+   {
+    "name": "Adam Lawrence",
+    "role": "Co-Founder & CEO, RWA.xyz"
+   },
+   {
+    "name": "Dan Vahdat",
+    "role": "Founder & CEO, Huma"
+   },
+   {
+    "name": "Matthew Shroder",
+    "role": "Co-founder, President & COO, 1Money"
+   },
+   {
+    "name": "Ludovic Nobili",
+    "role": "Chief Corporate, Wealth and Investment Banking Officer, ADCB"
+   },
+   {
+    "name": "Clive Bellows",
+    "role": "Co-President of Asset Servicing, Northern Trust"
+   },
+   {
+    "name": "Hasan Haider",
+    "role": "Founder & Managing Partner, Plus VC"
+   },
+   {
+    "name": "Metodi Dimitrov",
+    "role": "Co-Founder, RB Labs"
+   },
+   {
+    "name": "Hussein Matar",
+    "role": "AMEA Power"
+   },
+   {
+    "name": "Abdulla Salem Alnuaimi",
+    "role": "Group CEO, Abu Dhabi Securities Exchange"
+   },
+   {
+    "name": "Li Dun",
+    "role": "Executive Director & CFO, Wison Group"
+   },
+   {
+    "name": "Tristan Thompson",
+    "role": "Former Basketball Player, NBA"
+   },
+   {
+    "name": "Silvia Mogas",
+    "role": "Co-founder & CEO, BMBWeb3 Global FZCO"
+   },
+   {
+    "name": "Naqash Tahir",
+    "role": "MD, Real Asset X, PGIM"
+   },
+   {
+    "name": "Rahul Garg",
+    "role": "Investor, General Catalyst"
+   },
+   {
+    "name": "Tarik Chebib",
+    "role": "Capital.com"
+   },
+   {
+    "name": "Carmen James",
+    "role": "CSO, Liquidity"
+   },
+   {
+    "name": "Chris Brummer",
+    "role": "Professor of Financial Technology, Georgetown"
+   },
+   {
+    "name": "Shamma bint Sultan bin Khalifa Al Nahyan",
+    "role": "Chairperson, Frontier25"
+   },
+   {
+    "name": "Iskandar Najjar",
+    "role": "Co-Founder & CEO, Equiti Group"
+   },
+   {
+    "name": "Adrian Cheng",
+    "role": "Chairman & Founder, K11 by AC"
+   },
+   {
+    "name": "Aalia Mehreen Ahmed",
+    "role": "Senior Features Editor, Entrepreneur Middle East"
+   },
+   {
+    "name": "Fatima Al Hamadi",
+    "role": "Head of Financial Services Cluster, Abu Dhabi Investment Office (ADIO)"
+   },
+   {
+    "name": "Fady Elborno",
+    "role": "Chief Development Officer, Aldar"
+   },
+   {
+    "name": "Dong-wook Kim",
+    "role": "Chief Global Business Officer, Hanwha Life"
+   },
+   {
+    "name": "Yasmin Mostehy",
+    "role": "Managing Director, Beacon Hills Abu Dhabi"
+   },
+   {
+    "name": "Khaled Al Shamlan Al Marri",
+    "role": "CEO, Real Assets, Mubadala Investment Company"
+   },
+   {
+    "name": "Murat Cagri Suzer",
+    "role": "CEO, Network International"
+   },
+   {
+    "name": "Rod Wong",
+    "role": "Managing Partner & CIO, RTW"
+   },
+   {
+    "name": "Marwan Elaraby",
+    "role": "President, BlueFive Capital"
+   },
+   {
+    "name": "Chris Arsenault",
+    "role": "CEO, Inovia Capital"
+   },
+   {
+    "name": "Saeed Al Mazrouei",
+    "role": "MD & CEO, Abu Dhabi Investment Council & Chairman, Awqaf Abu Dhabi"
+   },
+   {
+    "name": "Colin Gagich",
+    "role": "Co-Founder, Inference Labs"
+   },
+   {
+    "name": "Mahmoud Adi",
+    "role": "Shorooq"
+   },
+   {
+    "name": "Dillon Lawson-Johnston",
+    "role": "Co-Founder & Managing Partner, Guggenheim Brothers Media"
+   },
+   {
+    "name": "Max Davis",
+    "role": "Legal Director, Al Tamimi & Co"
+   },
+   {
+    "name": "Suad Shamma",
+    "role": "Senior Communications Lead, Hub71"
+   },
+   {
+    "name": "Khatija Ali",
+    "role": "BioSapien"
+   },
+   {
+    "name": "Annelie Ajami",
+    "role": "Founder & General Partner, Anamcara"
+   },
+   {
+    "name": "Eric Arnould",
+    "role": "Jolt Capital"
+   },
+   {
+    "name": "Christopher Smith",
+    "role": "Co-Founder & CEO, Quantus"
+   },
+   {
+    "name": "Massimo Falcioni",
+    "role": "Chief Competitiveness Officer, Abu Dhabi Investment Office"
+   },
+   {
+    "name": "Ronit Ghose",
+    "role": "MENA Fintech Association"
+   },
+   {
+    "name": "Michael Lints",
+    "role": "Founding Partner MENA, Golden Gate Ventures"
+   },
+   {
+    "name": "Tim Kopra",
+    "role": "Astronaut & Chief Human Exploration Officer, Voyager Technologies"
+   },
+   {
+    "name": "Stephanie Nour Prince",
+    "role": "Partner, Nuwa Capital"
+   },
+   {
+    "name": "Eugene Willemsen",
+    "role": "CEO, International, PepsiCo"
+   },
+   {
+    "name": "Jeanette Tawk",
+    "role": "Director, CFA Institute"
+   },
+   {
+    "name": "John Podgore",
+    "role": "Head of Legal Transactional Practice, ADG Legal"
+   },
+   {
+    "name": "Joseph Scott Mauro",
+    "role": "President, Kirkoswald Asset Management"
+   },
+   {
+    "name": "Isa Al Khalifa",
+    "role": "Managing Director & Head of MENA Real Estate Investments, Arcapita"
+   },
+   {
+    "name": "Mahmoud Bouchelif",
+    "role": "Co-Founder and CEO, Wafrchain"
+   },
+   {
+    "name": "Fatema Rashed Zaid Abdulla AlShehhi",
+    "role": "Vice Chairman Office Manager, Investment and Development Office (IDO), Ras Al Khaimah"
+   },
+   {
+    "name": "Ebrahim Hamdan Alalkeem Al Zaabi",
+    "role": "National Risk and Policy Director, Executive Office of Anti-Money Laundering and Counter Terrorism Financing"
+   },
+   {
+    "name": "Alain Ebobisse",
+    "role": "Group CEO, Africa50"
+   },
+   {
+    "name": "Nikhil Arora",
+    "role": "CEO, BugleRock Capital"
+   },
+   {
+    "name": "Larry Fink",
+    "role": "Chairman & CEO, Blackrock"
+   },
+   {
+    "name": "Mariam bint Mohammed AlMheiri",
+    "role": "Vice Chair & MD, 2PointZero Group"
+   },
+   {
+    "name": "Steffen Meister",
+    "role": "Executive Chairman, Partners Group"
+   },
+   {
+    "name": "Sonia Ben Jaafar",
+    "role": "CEO, AGF"
+   },
+   {
+    "name": "Brad Levy",
+    "role": "CEO, ThetaRay"
+   },
+   {
+    "name": "Shirish Wadivkar",
+    "role": "Chief of Payments, Partior"
+   },
+   {
+    "name": "Thani Al Zeyoudi",
+    "role": "Minister for Foreign Trade, Govt. of U.A.E."
+   },
+   {
+    "name": "Andrew Lockhart",
+    "role": "Metrics Credit Partners"
+   },
+   {
+    "name": "Insung An",
+    "role": "Executive VP & Head of Digital Division, Hanwha Investment & Securities"
+   },
+   {
+    "name": "Nadine Chakar",
+    "role": "Digital Assets Executive, Independent"
+   },
+   {
+    "name": "Robert Koenigsberger",
+    "role": "CIO & Managing Partner, Gramercy Funds Management"
+   },
+   {
+    "name": "Courtney Powell",
+    "role": "COO & Managing Partner, 500 Global"
+   },
+   {
+    "name": "Laila Faridoon",
+    "role": "CEO, The New Economy Academy"
+   },
+   {
+    "name": "Per Franzén",
+    "role": "CEO & Managing Partner, EQT"
+   },
+   {
+    "name": "Hashim Shawa",
+    "role": "Chairman, Bank of Palestine"
+   },
+   {
+    "name": "Jihad Azour",
+    "role": "Director of the Middle East and Central Asia Department, International Monetary Fund"
+   },
+   {
+    "name": "Nicole Sandler",
+    "role": "Chief Ecosystem Officer, UBYX"
+   },
+   {
+    "name": "Nicole Weber",
+    "role": "PGIM"
+   },
+   {
+    "name": "Antonoaldo Neves",
+    "role": "CEO, Etihad Airways"
+   },
+   {
+    "name": "Abdul Rafay Gadit",
+    "role": "Co-Founder & CCO, ZIG Finance"
+   },
+   {
+    "name": "Naveen Zutshi",
+    "role": "CIO, Databricks"
+   },
+   {
+    "name": "Will Tovey",
+    "role": "Head of UK, Point72 Asset Management"
+   },
+   {
+    "name": "Mehdi Tazi",
+    "role": "Co-Founder & COO, Lean Technologies"
+   },
+   {
+    "name": "Bilal Abu-Ghazaleh",
+    "role": "Founder & CEO, 1001 AI"
+   },
+   {
+    "name": "Yinka Adegoke",
+    "role": "Semafor"
+   },
+   {
+    "name": "Fatema Al Nuaimi",
+    "role": "Chief Executive Officer, ADNOC Gas"
+   },
+   {
+    "name": "Richard Nordell",
+    "role": "Executive Director of Infrastructure, Mubadala Investment Company"
+   },
+   {
+    "name": "Farid Khreino",
+    "role": "Sourcing & Selection, Hub71"
+   },
+   {
+    "name": "Zia Uddin",
+    "role": "President, Monroe Capital"
+   },
+   {
+    "name": "Anna Tutova",
+    "role": "Co-Founder, AI Crypto Minds Podcast"
+   },
+   {
+    "name": "Jeff Zucker",
+    "role": "RedBird IMI"
+   },
+   {
+    "name": "Sunidhi Pasan",
+    "role": "Finstreet"
+   },
+   {
+    "name": "Bill O'Regan",
+    "role": "GCEO, Modon Holding"
+   },
+   {
+    "name": "David Steinbach",
+    "role": "Managing Partner & CIO, Hines"
+   },
+   {
+    "name": "Ed Crosse",
+    "role": "Partner, Head of Disputes & Investigations (Middle East), Simmons & Simmons"
+   },
+   {
+    "name": "Khaled Said",
+    "role": "Founding Partner, Capital Generation Partners"
+   },
+   {
+    "name": "Basil Al Askari",
+    "role": "Midchains"
+   },
+   {
+    "name": "Becky Anderson",
+    "role": "Anchor, CNN"
+   },
+   {
+    "name": "Aleksandar Ivanovic",
+    "role": "President, Asset Management, UBS"
+   },
+   {
+    "name": "Samia Bouazza",
+    "role": "CEO, 2PointZero Group"
+   },
+   {
+    "name": "Saeed Sultan Aldhaheri"
+   },
+   {
+    "name": "Abdullah bin Sultan bin Al Nuaimi",
+    "role": "Minister of Justice, Govt. of U.A.E."
+   },
+   {
+    "name": "Nirmal S. Chhabria",
+    "role": "Professor of Practice, McDonough School of Business, Georgetown University"
+   },
+   {
+    "name": "Rania Saadi",
+    "role": "Morning Majlis"
+   },
+   {
+    "name": "Arvind Ramamurthy",
+    "role": "Chief of Market Development, ADGM"
+   },
+   {
+    "name": "Othman Ben Abbes",
+    "role": "Co-founder & CEO, Aqua"
+   },
+   {
+    "name": "Adam Dixon",
+    "role": "Adam Smith Chair and Director, Panmure House"
+   },
+   {
+    "name": "Mohammed Ahmed",
+    "role": "CEO, DDSC"
+   },
+   {
+    "name": "Afroditi Boura"
+   },
+   {
+    "name": "Jonathan Pollack",
+    "role": "President, Starwood"
+   },
+   {
+    "name": "Arif Husain",
+    "role": "CIO, T. Rowe Price Group"
+   },
+   {
+    "name": "Paula Naoufal",
+    "role": "Senior Reporter, CNN Business Arabic"
+   },
+   {
+    "name": "Atanas Bostandjiev",
+    "role": "CEO & Founder, Gemcorp"
+   },
+   {
+    "name": "Paul Crowe",
+    "role": "CEO, Plenary Group"
+   },
+   {
+    "name": "Mohamed Khalifa Al Mubarak",
+    "role": "DCT"
+   },
+   {
+    "name": "John Ions",
+    "role": "Chief Executive Officer, Liontrust Asset Management"
+   },
+   {
+    "name": "Marsha Lipton",
+    "role": "Co-Founder & CEO, Numeraire Future Trends"
+   },
+   {
+    "name": "Rahul Kumar",
+    "role": "Head of Digital Assets, Capital.com"
+   },
+   {
+    "name": "John Nahas",
+    "role": "Chief Business Officer, Ava Labs"
+   },
+   {
+    "name": "Brant Arseneau",
+    "role": "Mach33"
+   },
+   {
+    "name": "Rawan Alsamawi",
+    "role": "Brand and strategic partnerships, Sarwa"
+   },
+   {
+    "name": "Shaikha Salem Al Dhaheri",
+    "role": "Secretary General, Environment Agency Abu Dhabi"
+   },
+   {
+    "name": "Shamis Ali Al Dhaheri",
+    "role": "Chairman of Department of Community Development, Second Vice Chairman of Abu Dhabi Chamber"
+   },
+   {
+    "name": "Clarisse Hagège",
+    "role": "Co-Founder & CEO, Dfns"
+   },
+   {
+    "name": "Deborah Backus",
+    "role": "CEO, Clean Rivers"
+   },
+   {
+    "name": "Rishi Kapoor",
+    "role": "Vice Chairman & CIO, Investcorp"
+   },
+   {
+    "name": "Mahdi Amjad",
+    "role": "Founder & Executive Chairman, Omniyat Group"
+   },
+   {
+    "name": "Thomas Nides",
+    "role": "Vice Chairman, Blackstone"
+   },
+   {
+    "name": "Spyros Kouvelis",
+    "role": "EU-GCC Green Transition Project"
+   },
+   {
+    "name": "Moza Obaid Saif Al Nasri",
+    "role": "CEO, Khalifa Fund"
+   },
+   {
+    "name": "Susan Li",
+    "role": "Correspondent, Fox Business Network"
+   },
+   {
+    "name": "Tan Su Shan",
+    "role": "CEO & Director, DBS Group"
+   },
+   {
+    "name": "Patrick Brauer",
+    "role": "Head of Real Estate, Emirates Investment Authority"
+   },
+   {
+    "name": "Arjun Kharpal",
+    "role": "Senior Technology Correspondent, CNBC"
+   },
+   {
+    "name": "Rene Michau",
+    "role": "Global Head, Digital Asset Advisory, Standard Chartered"
+   },
+   {
+    "name": "Yasmina Kazitani",
+    "role": "President, Blockchain Game Alliance"
+   },
+   {
+    "name": "Yanan Wu",
+    "role": "Surfin Meta Digital"
+   },
+   {
+    "name": "Mohammed bin Saeed bin Hamdan Al Nahyan",
+    "role": "Chairman, VIAI"
+   },
+   {
+    "name": "Stefan Bollinger",
+    "role": "CEO, Julius Baer"
+   },
+   {
+    "name": "Chris Gordon",
+    "role": "Global Head of Private Equity, Bain Capital"
+   },
+   {
+    "name": "Clinton Clarke",
+    "role": "SEO, Absa Group"
+   },
+   {
+    "name": "Michael Piwowar",
+    "role": "Executive Director, Psaros Center for Financial Markets and Policy, Georgetown University"
+   },
+   {
+    "name": "Ryan Taylor",
+    "role": "Brevan Howard"
+   },
+   {
+    "name": "Lubna Bouza",
+    "role": "Business Presenter, Sky News Arabia"
+   },
+   {
+    "name": "Benjamin Cavalli",
+    "role": "Head of Strategic Clients, UBS Global Wealth Management"
+   },
+   {
+    "name": "Gary Sheynkman",
+    "role": "Venture Partner, Further"
+   },
+   {
+    "name": "Vincenzo Vedda",
+    "role": "CIO, Deutsche Asset Management"
+   },
+   {
+    "name": "Edwin Cheung",
+    "role": "Executive Director, Gate"
+   },
+   {
+    "name": "Ali Ishaq",
+    "role": "Senior Director, Al Ain Asset Management"
+   },
+   {
+    "name": "Melissa J. Ma",
+    "role": "Co-Founder & Managing Partner, Asia Alternatives"
+   },
+   {
+    "name": "Paul Faecks",
+    "role": "Plasma"
+   },
+   {
+    "name": "Nasser Saidi"
+   },
+   {
+    "name": "Reza Bundy",
+    "role": "Chairman & CEO, Atlas Capital Team"
+   },
+   {
+    "name": "Rashed Mohammed Al Kaabi",
+    "role": "Acting Deputy Director General, Abu Dhabi Fund for Development"
+   },
+   {
+    "name": "Esteban Gómez Nadal",
+    "role": "Group CEO, e7 Group"
+   },
+   {
+    "name": "Kelsey Warner",
+    "role": "Semafor"
+   },
+   {
+    "name": "Christiane El Habre",
+    "role": "Head of Family Office and Regional Head of Middle East, Apex Group"
+   },
+   {
+    "name": "William Nash",
+    "role": "Partner, Morgan, Lewis & Bockius"
+   },
+   {
+    "name": "Melissa Moncada",
+    "role": "Founder & CEO, Aurora Vision Group"
+   },
+   {
+    "name": "Ibrahim N. Al Zubi",
+    "role": "SVP Sustainability and Climate, ADNOC"
+   },
+   {
+    "name": "Michael Sacks",
+    "role": "Board Chairman & CEO, GCM Grosvenor"
+   },
+   {
+    "name": "John Andrews",
+    "role": "CFO, Ledger"
+   },
+   {
+    "name": "Torbjorn Caesar",
+    "role": "Chairman, Actis"
+   },
+   {
+    "name": "Melvin Deng",
+    "role": "CEO, QCP Group"
+   },
+   {
+    "name": "Shaikha Al Mazrouei",
+    "role": "Emirates Drug Establishment"
+   },
+   {
+    "name": "Majid Al Suwaidi",
+    "role": "CEO, Alterra"
+   },
+   {
+    "name": "Adrian Grenier",
+    "role": "Actor, Entrepreneur & Investor"
+   },
+   {
+    "name": "Georgia Tolley"
+   },
+   {
+    "name": "Roald Smeets",
+    "role": "CEO, Citco Group"
+   },
+   {
+    "name": "Andrea Bonomi",
+    "role": "Chairman of Advisory Board, Investindustrial"
+   },
+   {
+    "name": "Kyle Chasse",
+    "role": "Founder & Chairman, Master Ventures - WLTH"
+   },
+   {
+    "name": "Alfredo Saenger",
+    "role": "CEO & Co-Founder, Electrogenos"
+   },
+   {
+    "name": "Leda Braga",
+    "role": "CEO, Systematica Investments"
+   },
+   {
+    "name": "Majed Sultan Alzaabi",
+    "role": "Acting Director of the Investment Office, ADAFSA"
+   },
+   {
+    "name": "Lalitha Wemel",
+    "role": "Programs Lead, Hub71"
+   },
+   {
+    "name": "Yasin Bhatti",
+    "role": "Senior Director, ADGM Academy"
+   },
+   {
+    "name": "Dhaen Al Hameli",
+    "role": "Executive Director, ADIA"
+   },
+   {
+    "name": "Rima Najjar",
+    "role": "Business Anchor, CNN Business Arabic"
+   },
+   {
+    "name": "Andrey Lazorenko",
+    "role": "ADI Foundation"
+   },
+   {
+    "name": "Steven T. Mnuchin",
+    "role": "77th US Secretary of Treasury & Founder, Liberty Strategic Capital"
+   },
+   {
+    "name": "Jo Malone",
+    "role": "Founder & Creative Director, Jo Loves"
+   },
+   {
+    "name": "Evin McMullen",
+    "role": "Co-founder & CEO, AmanTrue"
+   },
+   {
+    "name": "Ahmed Al Zaabi",
+    "role": "Modon"
+   },
+   {
+    "name": "Jack Inglis",
+    "role": "CEO, AIMA"
+   },
+   {
+    "name": "Jonathan Chait",
+    "role": "Executive Vice President and Chief Operating Officer, Interactive Brokers"
+   },
+   {
+    "name": "Simon Taylor",
+    "role": "Co-Founder, Brainfood"
+   },
+   {
+    "name": "Roberto Mancone",
+    "role": "CEO, du Pay"
+   },
+   {
+    "name": "Jeremy Shorter",
+    "role": "Aldar"
+   },
+   {
+    "name": "Philippe Bekhazi",
+    "role": "Founder & CEO, XBTO Global"
+   },
+   {
+    "name": "Inaki Azaldegui",
+    "role": "Chief Investment and Strategy Officer, IMKAN Properties"
+   },
+   {
+    "name": "May Nasrallah",
+    "role": "Executive Chairwoman, PJT deNovo"
+   },
+   {
+    "name": "Mariam Al Nuaimi",
+    "role": "Programs Lead, Hub71"
+   },
+   {
+    "name": "Mohamed Ali Al Shorafa",
+    "role": "‫‪Chairman‬‬, ‫‪Department‬‬ ‫‪of‬‬ ‫‪Municipalities‬‬ ‫‪and‬‬ ‫‪Transport‬‬"
+   },
+   {
+    "name": "Benjamin Bergen",
+    "role": "CEO, Canadian Private Equity & Venture Capital Association"
+   },
+   {
+    "name": "Peggy Choi",
+    "role": "Founder, Craftt"
+   },
+   {
+    "name": "Michael R. Pompeo",
+    "role": "Member of the Board of Directors, Veon"
+   },
+   {
+    "name": "Haroon Rahmathulla",
+    "role": "Chief Commercial & Growth Officer, Fertiglobe"
+   },
+   {
+    "name": "Antoine Blondeau",
+    "role": "Founder / Chairman, Alpha Intelligence Capital / Crypto.com"
+   },
+   {
+    "name": "Marco Dal Lago",
+    "role": "Chief Expansion Officer, Tether"
+   },
+   {
+    "name": "Guilhem Chaumont",
+    "role": "CEO, Flowdesk"
+   },
+   {
+    "name": "Justin Muzinich",
+    "role": "CEO, Muzinich & Co."
+   },
+   {
+    "name": "Claude Stephanie Ngningha",
+    "role": "Managing Director, Middle East & Africa Investment Banking, Citi Bank"
+   },
+   {
+    "name": "Ferdinand Dabitz",
+    "role": "Co-Founder and CEO, Augustus"
+   },
+   {
+    "name": "Wedad Al Hassan",
+    "role": "Director of Strategic Relations, XRG"
+   },
+   {
+    "name": "Roberto Hoornweg",
+    "role": "Standard Chartered"
+   },
+   {
+    "name": "Richard Chenel",
+    "role": "Founder and Managing Partner, Chenel Capital Partners"
+   },
+   {
+    "name": "Christopher Merrill",
+    "role": "Co-Founder & Global CEO, Harrison Street"
+   },
+   {
+    "name": "Amenallah Reghimi",
+    "role": "Group CTO, Product and AI Officer, Omniyat"
+   },
+   {
+    "name": "Gaurav Modgill",
+    "role": "Sokin"
+   },
+   {
+    "name": "Yat Siu",
+    "role": "Co-Founder & Executive Chairman, Animoca Brands"
+   },
+   {
+    "name": "Sonia Weymuller",
+    "role": "Co-Founder & General Partner, VentureSouq"
+   },
+   {
+    "name": "Idrissa Boly",
+    "role": "Co-CIO, Ajeej Capital"
+   },
+   {
+    "name": "Andrea Viganò",
+    "role": "Executive Chairman & CEO, FAB Asset Management"
+   },
+   {
+    "name": "Yoni Assia",
+    "role": "Co-Founder, eToro"
+   },
+   {
+    "name": "Burak Daglioglu",
+    "role": "President, Investment & Finance Office, Presidency of Turkey, Board Member, Türkiye Wealth Fund"
+   },
+   {
+    "name": "Maria Paula Oliveira",
+    "role": "NeoVentures"
+   },
+   {
+    "name": "Emine Sabancı Kamışlı",
+    "role": "Co-Founder & Vice Chairperson, ESAS"
+   },
+   {
+    "name": "Steve Sedgwick"
+   },
+   {
+    "name": "Peter Stephenson",
+    "role": "OMNIYAT"
+   },
+   {
+    "name": "Matt Dalio",
+    "role": "Founder, Endless"
+   },
+   {
+    "name": "Manus Cranny",
+    "role": "the National"
+   },
+   {
+    "name": "Miriam Kiwan",
+    "role": "CEO, MEA & APAC, Confirmo"
+   },
+   {
+    "name": "Karl Mohan",
+    "role": "Binance"
+   },
+   {
+    "name": "Talib Alhinai",
+    "role": "MD, Archer Aviation"
+   },
+   {
+    "name": "Chi-Man Kwan",
+    "role": "Raffles"
+   },
+   {
+    "name": "Pascal Podvin",
+    "role": "Co-Founder & Chief Revenue Officer, nSureAI"
+   },
+   {
+    "name": "Nameer Khan",
+    "role": "Chairman, MENA Fintech Association"
+   },
+   {
+    "name": "Patrick Stauber",
+    "role": "Marcuard Heritage"
+   },
+   {
+    "name": "Noor Dabboussi",
+    "role": "Associate Director, MENA Futures Lab, Atlantic Council"
+   },
+   {
+    "name": "Mustafa Alrawi",
+    "role": "Host of Exchange Podcast by Mubadala, Mubadala Exchange"
+   },
+   {
+    "name": "Abdulla Al Shamsi",
+    "role": "Group CBO, ADCB"
+   },
+   {
+    "name": "Michel Longhini",
+    "role": "CEO, Emirates Investment Bank"
+   },
+   {
+    "name": "Nabyl Al Maskari",
+    "role": "Executive Chairman, Al Maskari Holding"
+   },
+   {
+    "name": "Raja Al Mazrouei",
+    "role": "CEO, Etihad Credit Insurance"
+   },
+   {
+    "name": "Daniel Glaser",
+    "role": "K2 Integrity"
+   },
+   {
+    "name": "Iva Hamel",
+    "role": "Resident Representative for the World Bank in the United Arab Emirates and Bahrain, World Bank"
+   },
+   {
+    "name": "Dan Murphy",
+    "role": "Middle East Anchor, CNBC"
+   },
+   {
+    "name": "Victoria Ferres",
+    "role": "Partner, Morgan Lewis"
+   },
+   {
+    "name": "Amir Nagammy",
+    "role": "CEO, Wizz Financial"
+   },
+   {
+    "name": "Peter Ware",
+    "role": "ADGM Academy"
+   },
+   {
+    "name": "James Munce",
+    "role": "CFO, Misa Group"
+   },
+   {
+    "name": "James Stavridis (USN, Ret)",
+    "role": "Vice Chairman, Carlyle"
+   },
+   {
+    "name": "Michele Fiorentino",
+    "role": "President, Energy Solutions, XRG"
+   },
+   {
+    "name": "Mercedes Vela Monserrate",
+    "role": "CEO, Global Climate Finance Centre"
+   },
+   {
+    "name": "Edward Winter",
+    "role": "CIO, Abu Dhabi Investment Council"
+   },
+   {
+    "name": "Simon Oxley",
+    "role": "CFO, International Gas, XRG"
+   },
+   {
+    "name": "Prakash Govindan",
+    "role": "Co-Founder and CEO, Gradiant"
+   },
+   {
+    "name": "Rotem Alaluf",
+    "role": "Founder & CEO, Wand AI"
+   },
+   {
+    "name": "Adriana Ennab",
+    "role": "Executive Director and Head of Global Policy & Regulation, Global Digital Finance"
+   },
+   {
+    "name": "Laura Buckwell",
+    "role": "Emcee"
+   },
+   {
+    "name": "Beatriz Martín",
+    "role": "Group Chief Operating Officer and President UBS EMEA, UBS Group AG"
+   },
+   {
+    "name": "Christian Lawless",
+    "role": "Cognition AI"
+   },
+   {
+    "name": "Noor Sweid",
+    "role": "Founder & Managing Partner, Global Ventures"
+   },
+   {
+    "name": "Gina Petersen-Skyrme",
+    "role": "Senior Vice President & Country Manager, Mastercard"
+   },
+   {
+    "name": "Peter Kerstens",
+    "role": "Advisor for Financial Sector Digitalisation and Cybersecurity, European Commission"
+   },
+   {
+    "name": "Sasha Summers",
+    "role": "Founder & CEO, Maison 71"
+   },
+   {
+    "name": "Emmanuel Givanakis",
+    "role": "CEO, ADGM Financial Services Regulatory Authority"
+   },
+   {
+    "name": "Jayesh Patel",
+    "role": "CEO, Wio Bank"
+   },
+   {
+    "name": "Jerome de Bontin",
+    "role": "Capricorn"
+   },
+   {
+    "name": "Dennis Jol",
+    "role": "CEO, AIQ"
+   },
+   {
+    "name": "Randy Boissonnault",
+    "role": "Founder & President, Superbia Group"
+   },
+   {
+    "name": "Subodh Kulkarni",
+    "role": "President & CEO, Rigetti"
+   },
+   {
+    "name": "Trevor Thompson",
+    "role": "Managing Director – Global, Scale AI"
+   },
+   {
+    "name": "Alison Livesey",
+    "role": "Europe & UK Head of Subsidiary Banking, Global Banking, JPMorgan"
+   },
+   {
+    "name": "Raluca Ragab",
+    "role": "Partner, Growth, Eurazeo"
+   },
+   {
+    "name": "Marwan Ahmad Lutfi",
+    "role": "Director General, Etihad Credit Bureau"
+   },
+   {
+    "name": "Raj Ganguly",
+    "role": "Co-Founder & Co-CEO, B Capital"
+   },
+   {
+    "name": "Ben Bolger",
+    "role": "CEO, Squirrel Education"
+   },
+   {
+    "name": "Maximilian Biagosch",
+    "role": "Global Head of Real Assets & Head of Europe, CPP Investments"
+   },
+   {
+    "name": "Maninder Sidhu",
+    "role": "Minister of International Trade, Govt. of Canada"
+   },
+   {
+    "name": "Emma Graham",
+    "role": "Middle East Bureau Chief, CNBC"
+   },
+   {
+    "name": "Martina Fuchs",
+    "role": "Business Journalist, Xinhua News Agency"
+   },
+   {
+    "name": "Nadine Mezher",
+    "role": "Co-Founder & CEO, Nawá"
+   },
+   {
+    "name": "Jane Fraser",
+    "role": "Chair & CEO, Citigroup"
+   },
+   {
+    "name": "Mohamed Fairooz",
+    "role": "SC Ventures Lead, Standard Chartered"
+   },
+   {
+    "name": "Tirto Adji",
+    "role": "Founder & Managing Partner, Samudra Pacific"
+   },
+   {
+    "name": "Raj Agrawal",
+    "role": "Partner, Global Head of Real Assets, KKR"
+   },
+   {
+    "name": "Marcos A. Rodriguez",
+    "role": "Chairman & CEO, Palladium"
+   },
+   {
+    "name": "Tom Kehoe",
+    "role": "MD, AIMA"
+   },
+   {
+    "name": "Ciaran Lyons",
+    "role": "Head of Multimedia, Cointelegraph"
+   },
+   {
+    "name": "Bilal Baloch",
+    "role": "Shorooq"
+   },
+   {
+    "name": "Laura Merlini",
+    "role": "CAIA"
+   },
+   {
+    "name": "Constance Chalchat",
+    "role": "Chief Sustainability Officer, BNP Paribas"
+   },
+   {
+    "name": "Christine Tsai",
+    "role": "CEO & Founding Partner, 500 Global"
+   },
+   {
+    "name": "Gido Van Graas",
+    "role": "Global Head of Natural Resources & Energy, FAB"
+   },
+   {
+    "name": "Michael Gale",
+    "role": "Group CEO, Al Liwan Group"
+   },
+   {
+    "name": "Francisco Galan",
+    "role": "Executive Director Commercial, Modon"
+   },
+   {
+    "name": "Parag Khanna",
+    "role": "Founder & CEO, AlphaGeo"
+   },
+   {
+    "name": "Lindsey McMurray",
+    "role": "Founder, Pollen Street Capital"
+   },
+   {
+    "name": "Elie Saab Jr.",
+    "role": "Vice Chairman & CEO, ELIE SAAB"
+   },
+   {
+    "name": "Mazin Khan",
+    "role": "CFO, Masdar"
+   },
+   {
+    "name": "Azeem Khan",
+    "role": "Co-Founder, Miden"
+   },
+   {
+    "name": "Hanan El Kabat",
+    "role": "Multimedia Producer, CNN Business Arabic"
+   },
+   {
+    "name": "Mohamed Abdelbary",
+    "role": "Group CEO, Abu Dhabi Islamic Bank"
+   },
+   {
+    "name": "Fariha Ansari",
+    "role": "Partner, GCC & Global Head of Capital Formation, Stride"
+   },
+   {
+    "name": "Khalid Azim",
+    "role": "Atlantic Council"
+   },
+   {
+    "name": "Mafalda Duarte",
+    "role": "Executive Director, Green Climate Fund"
+   },
+   {
+    "name": "Stefano Domenicali",
+    "role": "CEO, Formula One"
+   },
+   {
+    "name": "Ingrid Osborne",
+    "role": "Executive Director and Development Management, Aldar"
+   },
+   {
+    "name": "Jon De Jager",
+    "role": "CEO, Consello"
+   },
+   {
+    "name": "Mohammed Alsuwaidi",
+    "role": "Minister of Investment, Govt. of U.A.E."
+   },
+   {
+    "name": "Raymond Dalio",
+    "role": "Founder and Mentor, Bridgewater Associates"
+   },
+   {
+    "name": "Areeb Pasha",
+    "role": "CFO, Dubizzle"
+   },
+   {
+    "name": "François Jerphagnon",
+    "role": "Executive Vice-President, Ardian"
+   },
+   {
+    "name": "Anisa Shyti",
+    "role": "Principal Investigator, Cities of Finance Benchmark"
+   },
+   {
+    "name": "Slawomir Rzeszotko",
+    "role": "CEO, MENA & Head of Institutional Sales & Trading, Europe & Asia, Jane Street"
+   },
+   {
+    "name": "Claude Marx",
+    "role": "Director General, CSSF"
+   },
+   {
+    "name": "Ben Zhou",
+    "role": "Co-Founder & CEO, ByBit"
+   },
+   {
+    "name": "Tariq bin Hendi",
+    "role": "CEO, Botim"
+   },
+   {
+    "name": "Mike Freno",
+    "role": "Chairman, President & CEO, Barings"
+   },
+   {
+    "name": "Darius Alexander",
+    "role": "Managing Director, FTI"
+   },
+   {
+    "name": "Mohamed A. El-Erian",
+    "role": "Economist & Chair, Gramercy Funds Management"
+   },
+   {
+    "name": "Renato Leite Monteiro",
+    "role": "Etisalat"
+   },
+   {
+    "name": "Torsten Lodberg Smed",
+    "role": "Co-Founder & Senior Partner, Copenhagen Infrastructure Partners"
+   },
+   {
+    "name": "Paul Kayrouz",
+    "role": "Chief Fintech Officer, Central Bank of the UAE"
+   },
+   {
+    "name": "Salem Butti Salem Al Qubaisi",
+    "role": "Director General, UAE Space Agency"
+   },
+   {
+    "name": "Iryna Telychko",
+    "role": "General Legal Counsel, Etihad Rail"
+   },
+   {
+    "name": "Ali-Reza Fassa",
+    "role": "Executive Head, Private Banking & Wealth Management, ADCB"
+   },
+   {
+    "name": "Jim Mellon",
+    "role": "Founder, Burnbrae Group"
+   },
+   {
+    "name": "Andrée Chaktoura",
+    "role": "Head of Investment Banking MENA, Bank of America"
+   },
+   {
+    "name": "Pierre-Yves Mathonet",
+    "role": "Mubadala"
+   },
+   {
+    "name": "Steven Desmyter",
+    "role": "President, Man Group"
+   },
+   {
+    "name": "Michael Chan",
+    "role": "CEO, Zand Bank"
+   },
+   {
+    "name": "Bhaskar Dasgupta",
+    "role": "Chairman of the Board, FundRock"
+   },
+   {
+    "name": "Jahed Rahman",
+    "role": "Managing Partner and CIO, Aldar Capital"
+   },
+   {
+    "name": "Pedro Uria-Recio",
+    "role": "Chief AI Officer, ADIB"
+   },
+   {
+    "name": "Michael Roberts",
+    "role": "CEO, Corporate & Institutional Banking, HSBC"
+   },
+   {
+    "name": "Lori Heinel",
+    "role": "Executive Vice President, Global Chief Investment Officer, State Street"
+   },
+   {
+    "name": "Frank Kane",
+    "role": "Editor-at-Large, Arabian Gulf Business Insight"
+   },
+   {
+    "name": "Adam Sadiq",
+    "role": "Founder & CEO, New World Group"
+   },
+   {
+    "name": "Suleiman Hamdan",
+    "role": "CFO, Miral"
+   },
+   {
+    "name": "Amine Sabry",
+    "role": "Group CFO, Mal"
+   },
+   {
+    "name": "Charles-Edouard Bouée",
+    "role": "Co-Founder, AIQ"
+   },
+   {
+    "name": "Arifa A. Ala",
+    "role": "Assistant Governor, Bangko Sentral ng Pilipinas"
+   },
+   {
+    "name": "Ian Horne",
+    "role": "Emcee"
+   },
+   {
+    "name": "Rachel Conlan",
+    "role": "Chief Strategy Officer, Solana Foundation"
+   },
+   {
+    "name": "Ahmad Naseer",
+    "role": "ADX"
+   },
+   {
+    "name": "Wilson (Yiming) Zhang",
+    "role": "Chairman of Global Equities, CICC"
+   },
+   {
+    "name": "Hazem Ben-Gacem",
+    "role": "Founder & Chief Executive, BlueFive Capital"
+   },
+   {
+    "name": "Dany Farha",
+    "role": "Founder & Managing Partner, BECO Capital"
+   },
+   {
+    "name": "Tej Bhatia",
+    "role": "Founder & CEO, Nebex"
+   },
+   {
+    "name": "Hamid Alzaabi"
+   },
+   {
+    "name": "Iqbal Khan",
+    "role": "CEO, Fajr Capital"
+   },
+   {
+    "name": "Ravi Velloor",
+    "role": "Senior Columnist, The Straits Times"
+   },
+   {
+    "name": "Ronald O’Hanley",
+    "role": "Chairman & CEO, State Street"
+   },
+   {
+    "name": "Hamza Lemssouguer",
+    "role": "Founder & CIO, Arini"
+   },
+   {
+    "name": "Stephane Timpano",
+    "role": "ASPIRE"
+   },
+   {
+    "name": "Selim Kervanci",
+    "role": "HSBC"
+   },
+   {
+    "name": "Troy Rieck",
+    "role": "CIO, Asset Management, Emirates Investment Authority"
+   },
+   {
+    "name": "Ashish Koshy",
+    "role": "CEO, Inception42"
+   },
+   {
+    "name": "Prakash Sunkara",
+    "role": "CFO, Wio Bank"
+   },
+   {
+    "name": "Tarek Sultan",
+    "role": "Chairman, Agility"
+   },
+   {
+    "name": "Nicholas Howarth",
+    "role": "Director of Strategy, Frontier25"
+   },
+   {
+    "name": "Nancy Gleason",
+    "role": "Professor of Practice of Political Science, Mohammed Bin Zayed University of Artificial Intelligence"
+   },
+   {
+    "name": "Karen Ward",
+    "role": "EMEA Chief Market Strategist, J.P. Morgan"
+   },
+   {
+    "name": "Dina DiLorenzo",
+    "role": "President & Head, Guggenheim Investments"
+   },
+   {
+    "name": "Marius Smith",
+    "role": "Ethereum Institutional"
+   },
+   {
+    "name": "Ruth Wandhöfer",
+    "role": "CEO, Leximar Advisory"
+   },
+   {
+    "name": "Louisa Preston",
+    "role": "Co-Founder, Composure Media"
+   },
+   {
+    "name": "Salman Mahdi",
+    "role": "Global Vice Chairman – Private Bank, Deutsche Bank"
+   },
+   {
+    "name": "Basil Moftah",
+    "role": "Managing Partner, Key Capital Ltd"
+   },
+   {
+    "name": "Brian Rohan",
+    "role": "Consultant"
+   },
+   {
+    "name": "William Ma",
+    "role": "Grow"
+   },
+   {
+    "name": "Issam Al Mamlouk",
+    "role": "Founder & CEO, I.M. Mamlouk & Co"
+   },
+   {
+    "name": "Tim Jenkinson",
+    "role": "Saïd Business School, University of Oxford"
+   },
+   {
+    "name": "Daniel Gamba",
+    "role": "Co-President, Franklin Templeton"
+   },
+   {
+    "name": "Michel Lowy",
+    "role": "Co-Founder, SC Lowy"
+   },
+   {
+    "name": "Shrey Rastogi",
+    "role": "Co-Founder & CEO, Kaio Labs"
+   },
+   {
+    "name": "Thomas Stringer",
+    "role": "Founder, Flybox"
+   },
+   {
+    "name": "Brett Tejpaul",
+    "role": "Co-CEO, Coinbase Institutional"
+   },
+   {
+    "name": "Cristian G. Pastrana",
+    "role": "Co-Founder & CEO, eVoost AI"
+   },
+   {
+    "name": "Ole Kjems Sørensen",
+    "role": "Co-Head, Growth Markets Fund, Copenhagen Infrastructure Partners"
+   },
+   {
+    "name": "Pradeep Kurukulasuriya",
+    "role": "Executive Secretary, UNCDF"
+   },
+   {
+    "name": "Irina Heaver",
+    "role": "Managing Partner, NeosLegal"
+   },
+   {
+    "name": "Ibrahim Ajami",
+    "role": "Head of Ventures, Mubadala Capital"
+   },
+   {
+    "name": "Lucy Gazmararian",
+    "role": "Founder & Managing Partner, Token Bay Capital"
+   },
+   {
+    "name": "Nicholas Pont",
+    "role": "Partner, One IM"
+   },
+   {
+    "name": "Douglas Edwards",
+    "role": "Project Vesta"
+   },
+   {
+    "name": "Ahmad Ali Alwan",
+    "role": "CEO, Hub71"
+   },
+   {
+    "name": "Charles Lobo",
+    "role": "Senior Vice President & Regional Risk Officer (CEMEA), Visa"
+   },
+   {
+    "name": "Soumaya Ben Beya Dridje",
+    "role": "Partner, Rasmal Ventures"
+   },
+   {
+    "name": "Seth Fischer",
+    "role": "Founder & CIO, Oasis Management Company"
+   },
+   {
+    "name": "Robby Yung",
+    "role": "CEO of Investments, Animoca Brands"
+   },
+   {
+    "name": "Drew Goldman",
+    "role": "Global Head of Real Estate, ADIA"
+   },
+   {
+    "name": "Paul Quinsee",
+    "role": "Global Head of Equities, J.P. Morgan"
+   },
+   {
+    "name": "Ahmet Kayhan",
+    "role": "Chief Payments & Digital Assets Officer, VEON"
+   },
+   {
+    "name": "Palmer Luckey",
+    "role": "Founder, Anduril"
+   },
+   {
+    "name": "Kaushik Subramanian",
+    "role": "Partner, EQT Ventures"
+   },
+   {
+    "name": "Suhaimi Zainul-Abidin",
+    "role": "CEO, Quantedge Capital"
+   },
+   {
+    "name": "Ajay Bhatia",
+    "role": "CEO, Sirius Holdings"
+   },
+   {
+    "name": "Maya Hojeij",
+    "role": "Business Anchor, CNN Business Arabic"
+   },
+   {
+    "name": "Sara Molina Pérez-Tomé",
+    "role": "Partner, Pérez-Llorca"
+   },
+   {
+    "name": "Mohammed Sergie",
+    "role": "Semafor"
+   },
+   {
+    "name": "Jenny Johnson",
+    "role": "CEO, Franklin Templeton"
+   },
+   {
+    "name": "Michael Dorrell",
+    "role": "Co-Founder, Chairman, & CEO, Stonepeak"
+   },
+   {
+    "name": "Mo Ali Yusuf",
+    "role": "Fuze"
+   },
+   {
+    "name": "Stephanie Sirota",
+    "role": "Chief Business Officer, RTW Investments"
+   },
+   {
+    "name": "Asoka Woehrmann",
+    "role": "CEO and Executive Director, PATRIZIA"
+   },
+   {
+    "name": "Raghavendra Rau",
+    "role": "Visiting Professor of Finance, Stern School of Business, NYU Abu Dhabi"
+   },
+   {
+    "name": "Gina Clarke",
+    "role": "ADFW"
+   },
+   {
+    "name": "Charles Palmer",
+    "role": "FTI"
+   },
+   {
+    "name": "Yuji Kumagai",
+    "role": "Head of Soneium Protocol, Startale"
+   },
+   {
+    "name": "Mohamed El Jamal",
+    "role": "CIO, Waha Investment"
+   },
+   {
+    "name": "Fahad Abdulqader Al Qassim",
+    "role": "Director General, Endowments and Minors Funds Authority (Awqaf Abu Dhabi)"
+   },
+   {
+    "name": "Hasan Al Hosani",
+    "role": "CEO Smart Solutions, Space42"
+   },
+   {
+    "name": "Mike Germano",
+    "role": "Production Team, Self-Custody"
+   },
+   {
+    "name": "Ryan Rockefeller",
+    "role": "Founder & CEO, Rising Tide"
+   },
+   {
+    "name": "Fatma Al Jabri",
+    "role": "Assistant Governor for Financial Crime, Market Conduct and Consumer Protection, Central Bank of the UAE"
+   },
+   {
+    "name": "Andrew Cole",
+    "role": "CFO, Space42"
+   },
+   {
+    "name": "Karim El Solh",
+    "role": "Co-Founder & CEO, Gulf Capital"
+   },
+   {
+    "name": "Henadi Al-Salah",
+    "role": "Board Member & CEO, Agility"
+   },
+   {
+    "name": "Omar Abbas",
+    "role": "Founder, BurjX"
+   },
+   {
+    "name": "Marcus Weyll",
+    "role": "CEO for Middle East & Africa; CEO, Gemcorp; Imbono"
+   },
+   {
+    "name": "Bing Yan",
+    "role": "Executive Director, Abu Dhabi International Arbitration Centre"
+   },
+   {
+    "name": "Reem Albanna",
+    "role": "ADCB"
+   },
+   {
+    "name": "Salem Mohammed Al Darei",
+    "role": "CEO, ADGM Authority"
+   },
+   {
+    "name": "Huda Al Lawati",
+    "role": "Founder & CEO, Aliph Capital"
+   },
+   {
+    "name": "Cate Ambrose",
+    "role": "CEO & Board Member, Global Private Capital Association"
+   },
+   {
+    "name": "Seif Fikry",
+    "role": "Lunate"
+   },
+   {
+    "name": "Martin Sorrell",
+    "role": "Founder & Executive Chairman, S4 Capital"
+   },
+   {
+    "name": "Dina Al Selmy",
+    "role": "Founder & CEO, Urban Business"
+   },
+   {
+    "name": "Kim Fejfer",
+    "role": "Managing Partner & CEO, A.P. Moller Capital"
+   },
+   {
+    "name": "Ahmed Jasim Al Zaabi",
+    "role": "Chairman, ADGM & ADDED"
+   },
+   {
+    "name": "Paul Brumpton",
+    "role": "Partner, White & Case LLP"
+   },
+   {
+    "name": "Gregory Peters",
+    "role": "Co-CIO, PGIM Credit"
+   },
+   {
+    "name": "Majid Al Qassimi",
+    "role": "Founding Partner, Soma Mater"
+   },
+   {
+    "name": "Parthi Duraisamy",
+    "role": "Co-Founder & CEO, Alaan"
+   },
+   {
+    "name": "John Graham",
+    "role": "President & CEO, CPP Investments"
+   },
+   {
+    "name": "Tala al Jabri",
+    "role": "Founder and Managing Partner, WYLD VC"
+   },
+   {
+    "name": "Youssef Salem",
+    "role": "CFO, ADNOC Drilling"
+   },
+   {
+    "name": "Areeba Khan",
+    "role": "Deputy Chair, Association of Shariah Asset Managers (ASAM)"
+   },
+   {
+    "name": "Amer Al Ahbabi",
+    "role": "Group Chairman, Vertix Holdings"
+   },
+   {
+    "name": "Joseph Chalom",
+    "role": "CEO, Sharplink"
+   },
+   {
+    "name": "Michael O’Grady",
+    "role": "Chairman, President & CEO, Northern Trust"
+   },
+   {
+    "name": "Eugene Mak",
+    "role": "CEO & Founder, HODLife"
+   },
+   {
+    "name": "Mina Al Oraibi",
+    "role": "The National"
+   },
+   {
+    "name": "Anand Joawn",
+    "role": "Journalist, The Wall Street Journal"
+   },
+   {
+    "name": "Boaz Weinstein",
+    "role": "Founder & CIO, Saba Capital Management"
+   },
+   {
+    "name": "Gary White",
+    "role": "Co-Founder, Water.org"
+   },
+   {
+    "name": "Ambar Amleh",
+    "role": "Founder & Managing Partner, Ibtikar Fund"
+   },
+   {
+    "name": "Eric Shahadeh",
+    "role": "Group Head of Financial Services, Al Futtaim Group"
+   },
+   {
+    "name": "Ahmed Hashem",
+    "role": "CEO, FAB ADGM"
+   },
+   {
+    "name": "Rabih Karam",
+    "role": "Group CEO, Al Ain Asset Management"
+   },
+   {
+    "name": "Divyesh Vithlani",
+    "role": "Group CTO & Transformation Officer, FAB"
+   },
+   {
+    "name": "Pascal Gauthier",
+    "role": "CEO and Chairman, Ledger"
+   },
+   {
+    "name": "Guy Hacking",
+    "role": "CEO, MISA Group"
+   },
+   {
+    "name": "Paromita Dey",
+    "role": "Deputy Editor, Middle East, Citywire"
+   },
+   {
+    "name": "Brooks Entwistle",
+    "role": "Head of International, iCapital"
+   },
+   {
+    "name": "Omar Shaikh",
+    "role": "Co-Founder, Managing Director, UK Islamic Finance Council, Global Ethical Finance Initiative"
+   },
+   {
+    "name": "Khurram Hilal",
+    "role": "CEO Group Islamic Banking, Standard Chartered"
+   },
+   {
+    "name": "Simon Penney",
+    "role": "Deputy CEO, Innovo"
+   },
+   {
+    "name": "Stephen Richardson",
+    "role": "Chief Strategy Officer, Fireblocks"
+   },
+   {
+    "name": "Nadine Jaafar",
+    "role": "Chief Business Officer, Moyasar"
+   },
+   {
+    "name": "Max Bernt",
+    "role": "International Managing Director & Global Head of Regulatory Affairs, Taxbit"
+   },
+   {
+    "name": "Henson Orser",
+    "role": "Founder & CEO, Soter"
+   },
+   {
+    "name": "Lori Schwartz",
+    "role": "CFO – Payments, J.P. Morgan"
+   },
+   {
+    "name": "John Bowman",
+    "role": "CEO, CAIA Association"
+   },
+   {
+    "name": "Robbie Nakarmi",
+    "role": "Further Ventures"
+   },
+   {
+    "name": "Roger Kearns",
+    "role": "CEO, Borouge International AG"
+   },
+   {
+    "name": "Arjun Raghavan",
+    "role": "Global CEO, Partners Capital"
+   },
+   {
+    "name": "Guillaume Doane",
+    "role": "Semafor"
+   },
+   {
+    "name": "Emma Joyce",
+    "role": "CRO, GBBC"
+   },
+   {
+    "name": "Cameron Cohen",
+    "role": "EVP & General Counsel, Remitly"
+   },
+   {
+    "name": "Suhail Mohamed Al Mazrouei",
+    "role": "Minister of Energy & Infrastructure, Govt of U.A.E."
+   },
+   {
+    "name": "Tobias Pross",
+    "role": "CEO, Allianz Global Investors"
+   },
+   {
+    "name": "Luica Berger",
+    "role": "Ambassador of the European Union to the UAE"
+   },
+   {
+    "name": "Nikolay Filichkin",
+    "role": "Co-Founder, Compute Labs"
+   },
+   {
+    "name": "Ernst van Orsouw",
+    "role": "CEO, Roslin Technologies"
+   },
+   {
+    "name": "Ali Mohamed Al Marzooqi",
+    "role": "Director General, Abu Dhabi Chamber of Commerce and Industry"
+   },
+   {
+    "name": "Abe Finkelstein",
+    "role": "Co-Managing Partner, Vintage Investment Partners"
+   },
+   {
+    "name": "Khaled Al Fahim",
+    "role": "Board Member, and Chairman of Abu Dhabi Family Business Council, Al Fahim Group"
+   },
+   {
+    "name": "Michael Hamp",
+    "role": "Co-Founding Partner, Middle West Partners"
+   },
+   {
+    "name": "Abdulla Balala",
+    "role": "Assistant Minister of Foreign Affairs for Energy & Sustainability, Ministry of Foreign Affairs"
+   },
+   {
+    "name": "Monte Safieddine",
+    "role": "Head of Research, Capital.com"
+   },
+   {
+    "name": "Samantha Bohbot",
+    "role": "General Partner & Chief Growth Officer, RockawayX"
+   },
+   {
+    "name": "Basil Mimi",
+    "role": "Founder, Mantas"
+   },
+   {
+    "name": "Haythem Riahi",
+    "role": "Founder, Circa Biotech"
+   },
+   {
+    "name": "Martin Gilbert",
+    "role": "Chairman, Revolut"
+   },
+   {
+    "name": "Fabrice Dumonteil",
+    "role": "Eiffel IG"
+   },
+   {
+    "name": "Tony Ashraf",
+    "role": "Blackrock"
+   },
+   {
+    "name": "Hamad Al Ameri",
+    "role": "Managing Director & Group CEO, Alpha Dhabi Holding"
+   },
+   {
+    "name": "Scott Keller",
+    "role": "CEO, T. Rowe Price International"
+   },
+   {
+    "name": "Rob McGrath",
+    "role": "Founder & CEO, Ironlight"
+   },
+   {
+    "name": "Kim-See Lim",
+    "role": "CIO, Asian Investment Infrastructure Bank"
+   },
+   {
+    "name": "Peter Abou Hachem",
+    "role": "Founder and CEO, Perspace"
+   },
+   {
+    "name": "Laurence Pessez",
+    "role": "Chief Sustainability Officer, BNP Paribas"
+   },
+   {
+    "name": "Sarah Cocker",
+    "role": "The National"
+   },
+   {
+    "name": "Todd Boehly",
+    "role": "Chairman & CEO, Eldridge"
+   },
+   {
+    "name": "Young-Jin Choi",
+    "role": "Executive VP, CMO & Chief Digital Asset Officer, Hanwha Asset Management"
+   },
+   {
+    "name": "Leiming Chen",
+    "role": "SVP & Chief Sustainability Officer, Ant International"
+   },
+   {
+    "name": "Loic Fery",
+    "role": "CEO & Co-Chief Investment Officer, Chenavari"
+   },
+   {
+    "name": "Amen Ghebre",
+    "role": "Sarwa"
+   },
+   {
+    "name": "David Rubenstein",
+    "role": "Co-Founder and Co-Chairman, Carlyle"
+   },
+   {
+    "name": "Meera Judge",
+    "role": "Head of Global Policy and Regulation, Elliptic"
+   },
+   {
+    "name": "Saeed Amidi",
+    "role": "CEO & Founder, Plug and Play"
+   },
+   {
+    "name": "Andre Esteves",
+    "role": "Chairman & Senior Partner, BTG Pactual"
+   },
+   {
+    "name": "Jose Marin",
+    "role": "Co-Founder, FJ Labs"
+   },
+   {
+    "name": "Janne Hirvimies",
+    "role": "QuantumGate"
+   },
+   {
+    "name": "Karim Sabbagh",
+    "role": "MD, Space42"
+   },
+   {
+    "name": "Mike Kuehnel"
+   },
+   {
+    "name": "David Siegel",
+    "role": "Co-Founder & Co-Chairman, Two Sigma"
+   },
+   {
+    "name": "Hasan Fardan Al Fardan",
+    "role": "CEO, Al Fardan Exchange"
+   },
+   {
+    "name": "Mazen ElJundi",
+    "role": "Global Business Head of Investments, Revolut"
+   },
+   {
+    "name": "Jeffrey Bandman",
+    "role": "CEO, Kalshi Prime"
+   },
+   {
+    "name": "David Tait",
+    "role": "CEO, World Gold Council"
+   },
+   {
+    "name": "Margaret O'Connor",
+    "role": "Chairperson, Launch Africa Ventures"
+   },
+   {
+    "name": "Jasem Abdulla Al Nowais",
+    "role": "Founder, Zarah"
+   },
+   {
+    "name": "Mashal Waqar",
+    "role": "CMO, Golem Foundation"
+   },
+   {
+    "name": "Dilhan Pillay Sandrasegara",
+    "role": "CEO, Temasek Holdings"
+   },
+   {
+    "name": "Abdulaziz Kanoo",
+    "role": "Co-Founder & Co-CEO, ARP Digital"
+   },
+   {
+    "name": "Colin Van Ostern",
+    "role": "Head of EMEA & Executive Managing Director, Alumni Ventures"
+   },
+   {
+    "name": "Lily Liu",
+    "role": "President, Solana Foundation"
+   },
+   {
+    "name": "Gareth Nicholson",
+    "role": "CIO, FAB Asset Management"
+   },
+   {
+    "name": "Dickon Johnstone",
+    "role": "Group CEO & Founder, Themis"
+   },
+   {
+    "name": "Bishoy Azmy",
+    "role": "CEO, Innovo"
+   },
+   {
+    "name": "Haytham Haidar",
+    "role": "Chief Executive Officer, LEAD Development"
+   },
+   {
+    "name": "Christoph Koster",
+    "role": "CEO, Ruya"
+   },
+   {
+    "name": "Roman Axelrod",
+    "role": "Founder, XPANCEO"
+   },
+   {
+    "name": "Nicole Valentine",
+    "role": "Senior Director, Milken Institute"
+   },
+   {
+    "name": "Henri Arslanian",
+    "role": "Co-Founder, Nine Blocks Capital Management"
+   },
+   {
+    "name": "Harvey M. Schwartz",
+    "role": "CEO, Carlyle"
+   },
+   {
+    "name": "John Aylward",
+    "role": "Founder, Sona Asset Management"
+   },
+   {
+    "name": "Mohit Kumar",
+    "role": "Ultrahuman"
+   },
+   {
+    "name": "Andrej Majcen",
+    "role": "Bitcoin Suisse"
+   },
+   {
+    "name": "Rashed Abdulkarim Al Blooshi",
+    "role": "CEO, ADGM Registration Authority"
+   },
+   {
+    "name": "Hamza Derbas",
+    "role": "Maven Robotics"
+   },
+   {
+    "name": "Anne Walsh",
+    "role": "CIO, Guggenheim Partners Investment Management"
+   },
+   {
+    "name": "Nikita Fadeev",
+    "role": "Managing Partner – Fasanara Digital, Fasanara Capital"
+   },
+   {
+    "name": "Marc Milosevic",
+    "role": "Modon Infrastructure"
+   },
+   {
+    "name": "Oliver Cartade",
+    "role": "Head of the Asset Management, J. Safra Sarasin"
+   },
+   {
+    "name": "Hamdullah Mohib",
+    "role": "CEO, Marlan Space"
+   },
+   {
+    "name": "Olivier Behets",
+    "role": "Further Ventures"
+   },
+   {
+    "name": "Tobias Seidl",
+    "role": "Founder, Nia Health"
+   },
+   {
+    "name": "Toddington Harper",
+    "role": "CEO, Gigatons"
+   },
+   {
+    "name": "Ambareen Musa",
+    "role": "Revolut GCC"
+   },
+   {
+    "name": "Sabir Ahmed",
+    "role": "MD of Global Head Banking & Markets, Standard Chartered"
+   },
+   {
+    "name": "Ellecia Saffron",
+    "role": "Founder & Managing Director"
+   },
+   {
+    "name": "Lina Hediah",
+    "role": "CEO, Chi-X"
+   },
+   {
+    "name": "Magnus Grimeland",
+    "role": "Founder & CEO, Antler"
+   },
+   {
+    "name": "Chris Hughes",
+    "role": "ADFW"
+   },
+   {
+    "name": "Dana Khraiche",
+    "role": "Middle East Breaking News Editor, Bloomberg"
+   },
+   {
+    "name": "Flo Akinbiyi"
+   },
+   {
+    "name": "Tamara Pupic",
+    "role": "Editor-in-Chief, Entrepreneur Middle East"
+   },
+   {
+    "name": "Ulrik Nehammer",
+    "role": "CCO, Salesforce"
+   },
+   {
+    "name": "Mariano Albera",
+    "role": "Chief Technology Officer, Checkout.com"
+   },
+   {
+    "name": "Faisal Al Hammadi",
+    "role": "Managing Partner, Further Ventures"
+   },
+   {
+    "name": "Garrett Patten",
+    "role": "Director & Actor, Self-Custody"
+   },
+   {
+    "name": "Usman Ahmad",
+    "role": "Euroclear"
+   },
+   {
+    "name": "Alex Dooler",
+    "role": "Reporter, Bloomberg News"
+   },
+   {
+    "name": "Jamie Dimon",
+    "role": "Chairman & CEO, J.P. Morgan Chase"
+   },
+   {
+    "name": "Jennifer Gavito",
+    "role": "Senior Advisor, The Cohen Group"
+   },
+   {
+    "name": "Reda Nidhakou",
+    "role": "CEO, VentureOne"
+   },
+   {
+    "name": "Dimitrios Psarrakis",
+    "role": "CEO, ADI Predictstreet"
+   },
+   {
+    "name": "Fraz Siddiqui",
+    "role": "CFO, Abu Dhabi Investment Council"
+   },
+   {
+    "name": "Adeeb Ahamed",
+    "role": "MD, LuLu Financial Holdings"
+   },
+   {
+    "name": "Saker Asllan",
+    "role": "COO, Abu Dhabi Securities Exchange (ADX)"
+   },
+   {
+    "name": "Zainab Fattah",
+    "role": "Middle East Economy & Govt Correspondent, Bloomberg"
+   },
+   {
+    "name": "Jake Moilanen",
+    "role": "Founder & CTO, Ironlight"
+   },
+   {
+    "name": "Samir Tahraoui",
+    "role": "Founder, LabLabee AI"
+   },
+   {
+    "name": "Hani Kablawi",
+    "role": "Executive Vice Chair, BNY"
+   },
+   {
+    "name": "Rashed Al Omaira",
+    "role": "Director General, ADREC, DMT"
+   },
+   {
+    "name": "Asif Sinay",
+    "role": "Co-Founder & CEO, Qedma"
+   },
+   {
+    "name": "Tarikua Erda",
+    "role": "Assistant Professor of Finance, NYU STERN"
+   },
+   {
+    "name": "Richard Muirhead",
+    "role": "Co-Founder & Managing Partner, Fabric Ventures"
+   },
+   {
+    "name": "Linda Fitz-Alan",
+    "role": "Registrar & Chief Executive, ADGM Courts"
+   },
+   {
+    "name": "Melanie Aimer",
+    "role": "CCO, Finance in Motion"
+   },
+   {
+    "name": "Gabriel Lim",
+    "role": "CEO, Seviora"
+   },
+   {
+    "name": "Mervyn Davies of Abersoch CBE",
+    "role": "Co-Chair, UAE-UK Business Council"
+   },
+   {
+    "name": "Kfir Godrich",
+    "role": "Founder, Maindfulness"
+   },
+   {
+    "name": "Scott McMunn",
+    "role": "CEO, Loans Market Association"
+   },
+   {
+    "name": "Gary Goldman"
+   },
+   {
+    "name": "Daniil Shuleyko",
+    "role": "CEO, Yango"
+   },
+   {
+    "name": "Gautam Bhandari",
+    "role": "Co-Founder & Global CIO, I Squared Capital"
+   },
+   {
+    "name": "Stephen Shaya",
+    "role": "Founder, Akkad Holding"
+   },
+   {
+    "name": "Basma AlBadi AlDhaheri",
+    "role": "Head of Value Creation, Hub71"
+   },
+   {
+    "name": "Maria Temasvari",
+    "role": "Program Coordinator UNODC OGCCR, United Nations Office on Drugs and Crime (UNODC)"
+   },
+   {
+    "name": "Ashwin Joshi",
+    "role": "Director, StartAD, NYU"
+   },
+   {
+    "name": "Mohamed Al Binali",
+    "role": "Numou"
+   },
+   {
+    "name": "Andrei Kirilenko",
+    "role": "Professor of Finance, University of Cambridge, Judge Business School"
+   },
+   {
+    "name": "Olivia Wassenaar",
+    "role": "Global Head of Infrastructure, Apollo Global Management"
+   },
+   {
+    "name": "Ken Nguyen",
+    "role": "Republic"
+   },
+   {
+    "name": "Clare Woodman",
+    "role": "CEO, Morgan Stanley & Co. International"
+   },
+   {
+    "name": "Danny Sebright",
+    "role": "President, US UAE Business Council"
+   },
+   {
+    "name": "Claus Rosenberg Gotthard",
+    "role": "Founder & CEO, Dovehouse Capital"
+   },
+   {
+    "name": "Michele Joyeux",
+    "role": "Managing Director, Investor Partners Group, Golub Capital"
+   },
+   {
+    "name": "Robert Smith",
+    "role": "Founder, Chairman & CEO, Vista Equity Partners"
+   },
+   {
+    "name": "Bader Al Lamki",
+    "role": "CEO, ADNOC Distribution"
+   },
+   {
+    "name": "Nameer Siddiqui",
+    "role": "CIO, XRG"
+   },
+   {
+    "name": "Vibhor Mundhada",
+    "role": "CEO, NEOPAY"
+   },
+   {
+    "name": "Peter Hughes",
+    "role": "Founder, Apex Group"
+   },
+   {
+    "name": "Salim Essaid",
+    "role": "Business Editor, The National"
+   },
+   {
+    "name": "Vincent Lucas",
+    "role": "CFO, XRG"
+   },
+   {
+    "name": "Peter Zemsky",
+    "role": "Professor of Strategy and Innovation, INSEAD"
+   },
+   {
+    "name": "Matthew Martin",
+    "role": "Global SWF Correspondent, Semafor"
+   },
+   {
+    "name": "Alex Yousefian",
+    "role": "Co-founder & Head of Sales, Persium"
+   },
+   {
+    "name": "Mariët Westermann",
+    "role": "Guggenheim Foundation"
+   },
+   {
+    "name": "Azamat Tyuleubay",
+    "role": "Senior Managing Director & Head of Projects, Eurasian Development Bank"
+   },
+   {
+    "name": "Magdalena König",
+    "role": "Sirius International Holding"
+   },
+   {
+    "name": "Volkan Kurtas",
+    "role": "Founder & CIO, Vibrant Capital"
+   },
+   {
+    "name": "Abdallah Abu-Sheikh",
+    "role": "Founder, Mal"
+   },
+   {
+    "name": "Johannes Hummer",
+    "role": "CEO, Freedom Telecom International"
+   },
+   {
+    "name": "Aaron Lu",
+    "role": "Co-Founder, PingPong"
+   },
+   {
+    "name": "Waleed Al Muhairi",
+    "role": "Deputy Group CEO, Mubadala"
+   },
+   {
+    "name": "Mart Salumäe",
+    "role": "Founder, Decomer Technology"
+   },
+   {
+    "name": "Bella Tonkonogy",
+    "role": "CPI"
+   },
+   {
+    "name": "Nadia Humphreys",
+    "role": "Global Head of Sustainable Finance Data Solutions"
+   },
+   {
+    "name": "Arezu Aghasey",
+    "role": "Innovation Lead, Gingo Foundation"
+   },
+   {
+    "name": "Dean Watson",
+    "role": "CEO, Enersol"
+   },
+   {
+    "name": "Sultan Saif AlNeyadi",
+    "role": "Minister of State for Youth Affairs, Govt. of U.A.E."
+   },
+   {
+    "name": "Rami Ghandour",
+    "role": "CEO, Metito Utilities"
+   },
+   {
+    "name": "Andrea Mollica",
+    "role": "General Partner, TAU Capital"
+   },
+   {
+    "name": "Sabrin Rahman",
+    "role": "Human Planet"
+   },
+   {
+    "name": "Eyad Latif",
+    "role": "Partner, Latham & Watkins"
+   },
+   {
+    "name": "Bouchra Darwazah",
+    "role": "MD, Galaxy Digital"
+   },
+   {
+    "name": "Paul Desmarais III",
+    "role": "Chairman & CEO, Sagard"
+   },
+   {
+    "name": "Emanuela Cisini",
+    "role": "Partner & Head of Middle East and Asia, Investindustrial"
+   },
+   {
+    "name": "Yi He",
+    "role": "Co-Founder & Co-CEO, Binance"
+   },
+   {
+    "name": "T.K. Raman",
+    "role": "CEO, Finance House"
+   },
+   {
+    "name": "Kaan Terzioglu",
+    "role": "Group CEO, VEON"
+   },
+   {
+    "name": "Neil McMahon",
+    "role": "Co-founder and Vice Chairman, Kimmeridge"
+   },
+   {
+    "name": "Faisal Toukan",
+    "role": "Founder & CEO, Ziina"
+   },
+   {
+    "name": "Sarah Bond",
+    "role": "Founder, Digistain"
+   },
+   {
+    "name": "Christopher Rogers",
+    "role": "Partner, Lumia Capital"
+   },
+   {
+    "name": "Tehseen Majid",
+    "role": "Head of Middle East Strategy & Growth, Citywire"
+   },
+   {
+    "name": "Rachel Pether",
+    "role": "Head of Middle East, 3iQ"
+   },
+   {
+    "name": "Horst Simon",
+    "role": "Director, ADIA Lab"
+   },
+   {
+    "name": "Charles Lu",
+    "role": "Co-founder & COO, Espresso Systems"
+   },
+   {
+    "name": "Mohamed Kande",
+    "role": "Global Chairman, PwC"
+   },
+   {
+    "name": "Fahmi Syed",
+    "role": "President, Midnight Foundation"
+   },
+   {
+    "name": "Benoit Verbrugghe",
+    "role": "Managing Partner, Clipway"
+   },
+   {
+    "name": "Abdulla Humaid Al Jarwan",
+    "role": "DoE"
+   },
+   {
+    "name": "Brian Oliver",
+    "role": "VP, RippleX Partnerships"
+   },
+   {
+    "name": "Michelle Bedwin",
+    "role": "CCO, Capula Investment Management"
+   },
+   {
+    "name": "Wedad Almarzooqi",
+    "role": "Head of Sustainability, ADCB"
+   },
+   {
+    "name": "Nick Marsh",
+    "role": "Senior Reporter, BBC News"
+   },
+   {
+    "name": "Hanan Al Sammak",
+    "role": "Emcee, Hanan Al Sammak Consultancy"
+   },
+   {
+    "name": "Mark Elliott",
+    "role": "Division President, Mastercard"
+   },
+   {
+    "name": "Ali Sajwani",
+    "role": "MD Operations, Finance & Hospitality, DAMAC"
+   },
+   {
+    "name": "Bob Diamond",
+    "role": "Founding Partner & CEO, Atlas Merchant Capital"
+   },
+   {
+    "name": "Tania Bryer OBE",
+    "role": "Broadcaster"
+   },
+   {
+    "name": "Hendrik du Toit",
+    "role": "Founder & CEO, Ninety One"
+   },
+   {
+    "name": "Metha Al Hashmi",
+    "role": "Group Chief Credit Officer, ADIB"
+   },
+   {
+    "name": "Chris Hentemann",
+    "role": "CIO & Managing Partner, 400 Capital"
+   },
+   {
+    "name": "Thomas Pramotedham",
+    "role": "CEO, Presight"
+   },
+   {
+    "name": "Abeer Abu Omar",
+    "role": "Anchor, Bloomberg TV"
+   },
+   {
+    "name": "Dino Varkey",
+    "role": "Group CEO, GEMS Education"
+   },
+   {
+    "name": "Shawn Edwards",
+    "role": "CTO, Bloomberg"
+   },
+   {
+    "name": "Marc Ganzi",
+    "role": "CEO, DigitalBridge"
+   },
+   {
+    "name": "Gerry Cardinale",
+    "role": "Founder & CIO, Redbird Capital Partners"
+   },
+   {
+    "name": "Hitoshi Harada",
+    "role": "Alpaca"
+   },
+   {
+    "name": "Francesco La Camera",
+    "role": "Director General, IRENA"
+   },
+   {
+    "name": "Hessa Al Khater",
+    "role": "Senior Officer, ADGM Academy"
+   },
+   {
+    "name": "Jamie Lane",
+    "role": "FWDstart"
+   },
+   {
+    "name": "Mohammed Alardhi",
+    "role": "Executive Chairman, Investcorp"
+   },
+   {
+    "name": "Art Mbanefo",
+    "role": "Phoenix Merchant Partners"
+   },
+   {
+    "name": "Nawal Al Hosany",
+    "role": "Permanent Representative of the UAE to IRENA"
+   },
+   {
+    "name": "Bill Winters",
+    "role": "Group CEO, Standard Chartered"
+   },
+   {
+    "name": "Christl Novakovic",
+    "role": "Head Global Wealth Management (EMEA), UBS"
+   },
+   {
+    "name": "Kartik Renjn",
+    "role": "AWS"
+   },
+   {
+    "name": "Mariam Alhebshi",
+    "role": "Finfluencer, NA"
+   },
+   {
+    "name": "Robert Salomon",
+    "role": "Dean, Stern School of Business, NYU Abu Dhabi"
+   },
+   {
+    "name": "Yusuff Ali M.A.",
+    "role": "Chairman, Lulu Group International"
+   },
+   {
+    "name": "Amer Al Ameri",
+    "role": "Partner, Head of Venture Capital, Lunate"
+   },
+   {
+    "name": "Svyatoslav Senyuta",
+    "role": "Chief Business Officer, ADI Foundation"
+   },
+   {
+    "name": "David Druley",
+    "role": "CEO, Cambridge Associates"
+   },
+   {
+    "name": "Joseph Lubin",
+    "role": "Co-Founder of Ethereum, CEO of MetaMask and Executive Chairman of Consensys, Consensys and Ethereum"
+   },
+   {
+    "name": "Hadley Gamble",
+    "role": "Chief International Anchor, IMI"
+   },
+   {
+    "name": "Scott Greary",
+    "role": "Vice Chair, Wellington Management"
+   },
+   {
+    "name": "Stuart B Richardson",
+    "role": "Founder & CEO, Heimdall Global"
+   },
+   {
+    "name": "Jamie Bell",
+    "role": "FCA"
+   },
+   {
+    "name": "Nicholas Cary",
+    "role": "Co-founder and Vice Chairman, Blockchain.com"
+   },
+   {
+    "name": "Shanu S. P. Hinduja",
+    "role": "Chair, S. P. Hinduja Banque Privée"
+   },
+   {
+    "name": "Omar AlYawer",
+    "role": "Partner, Ruya Partners"
+   },
+   {
+    "name": "Mona Ataya",
+    "role": "Co-Founder, Bayt.com"
+   },
+   {
+    "name": "Mark Chahwan",
+    "role": "Co-Founder & Group CEO, Sarwa"
+   },
+   {
+    "name": "Saker Nusseibeh",
+    "role": "CEO, Federated Hermes – International"
+   },
+   {
+    "name": "Martin Galstyan",
+    "role": "Governor, Central Bank of Armenia"
+   },
+   {
+    "name": "Arzé Karam",
+    "role": "Director of Quantitative Research in Financial Economics Centre, Durham University"
+   },
+   {
+    "name": "Ameena Al Sumaiti",
+    "role": "Associate Professor, Khalifa University"
+   },
+   {
+    "name": "Simon Kim",
+    "role": "CEO & Managing Partner, Hashed"
+   },
+   {
+    "name": "Mohamad Zaraket",
+    "role": "Head of Digital Assets Strategy EMEA, BNY"
+   },
+   {
+    "name": "Joel Blake OBE",
+    "role": "Founder & CEO, GFA Exchange"
+   },
+   {
+    "name": "Catherine Chen",
+    "role": "Head of VIP & Institutional, Binance"
+   },
+   {
+    "name": "Michael Higgins",
+    "role": "CEO, Ripple Prime"
+   },
+   {
+    "name": "Snow Feinan Li",
+    "role": "Chair & Principal, SABA Investments"
+   },
+   {
+    "name": "Paul O'Brien",
+    "role": "Modon"
+   },
+   {
+    "name": "Femina Huddani",
+    "role": "Equiti"
+   },
+   {
+    "name": "Richard Teng",
+    "role": "Co-CEO, Binance"
+   },
+   {
+    "name": "Philippe Richard",
+    "role": "Executive Director, International Affairs, FSRA-ADGM"
+   },
+   {
+    "name": "Henrik Raber",
+    "role": "Global Head of Global Banking, Standard Chartered"
+   },
+   {
+    "name": "Fernando Plaza Lopez",
+    "role": "Chief Digital Officer, Abu Dhabi Islamic Bank"
+   }
+  ]
+ }
+}
