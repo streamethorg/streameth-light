@@ -2,7 +2,7 @@
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-10",
   "seriesCount": 263,
-  "eventCount": 1901,
+  "eventCount": 1902,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -36203,6 +36203,31 @@
       "seriesName": ""
     },
     {
+      "id": "recMObt5KxgWB16wb",
+      "kind": "main",
+      "name": "Wealth Tech Executive Forum",
+      "description": "🇨🇭 The Wealth Tech Executive Forum: Geneva Edition is an invite-only executive series for senior leaders in asset and wealth management shaping the future of capital allocation, digital assets, and institutional infrastructure.On the February 23rd, 2027 in Geneva, a select group of Switzerland’s leading institutional allocators and technology experts gather to discuss the latest innovations in asset and wealth management, how technology is reshaping the investment stack, and what it takes to stay ahead of the next wave of disruption.The event series is brought to you by CV VC, with SCRYPT as the main partner.Participants willAs global financial markets transform, tokenization, programmable settlement, and AI-driven structuring are actively redefining institutional allocation strategies. A new investment era is emerging across digital asset products, market infrastructure, portfolio construction, distribution, and institutional access.\n\n🇨🇭 Geneva, a leading financial center and a...",
+      "startTime": "2027-02-23",
+      "endTime": "2027-02-23",
+      "location": "Geneva, Switzerland 🇨🇭",
+      "city": "Geneva",
+      "country": "Switzerland 🇨🇭",
+      "organizer": "CV VC, The Hub Davos",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "RWA",
+        "AI",
+        "Institutional"
+      ],
+      "website": "https://lu.ma/4ppsu496",
+      "imageUrl": "https://images.lumacdn.com/event-covers/sx/969aac9b-3f1d-4236-a2fb-0d35acce519e.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recv0tDb5g7wVJY4Z",
       "kind": "main",
       "name": "Digital Asset Risk Management and Operations",
@@ -38683,8 +38708,8 @@
       ],
       "website": "https://www.reactmiami.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "ConsensusMiamiEvents2027",
+      "seriesName": "Consensus Miami Events"
     },
     {
       "id": "recN0KW9WQKZVXSkz",
@@ -39016,8 +39041,8 @@
       ],
       "website": "https://vi3nna.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "ViennaBlockchainWeek2027",
+      "seriesName": "Vienna Blockchain Week"
     },
     {
       "id": "rec4CVmUNhIQWBhRS",
@@ -40685,8 +40710,8 @@
       ],
       "website": "https://ai4.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "LasVegasEvents2027",
+      "seriesName": "Las Vegas Events"
     },
     {
       "id": "recNK7NgUIfWs8Pru",
