@@ -1,14 +1,15 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
 import VideoCard from "@/components/VideoCard";
+import UnifiedVideoCard from "@/components/UnifiedVideoCard";
 import Avatar from "@/components/Avatar";
 import PageHero, { HeroLink } from "@/components/PageHero";
 import SectionHeader from "@/components/SectionHeader";
 import { listSpeakers, getSpeakerBySlug, getSpeakerSessions, mergedSpeakerSlug } from "@/lib/people";
 import { getEventById, getOrgForSession } from "@/lib/data";
+import { getVideosByIds, type UnifiedVideo } from "@/lib/videoDb";
 import { buildMetadata } from "@/lib/social";
 import { cleanVideoTitle, joinNames, speakerJsonLd, truncate } from "@/lib/seo";
-import type { Session } from "@/lib/types";
 import JsonLd from "@/components/JsonLd";
 
 export function generateStaticParams() {
@@ -17,24 +18,29 @@ export function generateStaticParams() {
 
 const TITLE_MAX = 70;
 
+/** Their YouTube uploads, newest first. */
+function speakerVideos(videoIds: string[]): UnifiedVideo[] {
+  return getVideosByIds(videoIds).sort((a, b) => b.publishedAt - a.publishedAt);
+}
+
 /** One talk: "Name: <talk> — <venue>", since the talk says more than "1 talk"
  * (/speakers/alina-chan: 106 impressions, 0 clicks). More: "Name: N talks at
  * <venues>". Drops the venue, then truncates, to stay near 70 characters. */
-function speakerPageTitle(name: string, sessions: Session[], venues: string[]): string {
-  if (sessions.length === 1) {
-    const talk = cleanVideoTitle(sessions[0].name ?? "").trim();
+function speakerPageTitle(name: string, talkTitles: string[], venues: string[]): string {
+  if (talkTitles.length === 1) {
+    const talk = cleanVideoTitle(talkTitles[0]).trim();
     if (talk && talk.toLowerCase() !== name.toLowerCase()) {
       const withVenue = venues[0] ? `${name}: ${talk} — ${venues[0]}` : "";
       if (withVenue && withVenue.length <= TITLE_MAX) return withVenue;
       return truncate(`${name}: ${talk}`, TITLE_MAX);
     }
   }
-  const talks = sessions.length === 1 ? "talk" : "talks";
+  const talks = talkTitles.length === 1 ? "talk" : "talks";
   if (venues.length > 0) {
-    const t = `${name}: ${sessions.length} ${talks} at ${joinNames(venues, 2)}`;
+    const t = `${name}: ${talkTitles.length} ${talks} at ${joinNames(venues, 2)}`;
     if (t.length <= TITLE_MAX) return t;
   }
-  return `${name}: ${sessions.length} Ethereum conference ${talks} — StreamETH`;
+  return `${name}: ${talkTitles.length} Ethereum conference ${talks} — StreamETH`;
 }
 
 export async function generateMetadata({
@@ -50,7 +56,8 @@ export async function generateMetadata({
   // Sessions whose event record is gone still name their organizer (Vlad
   // Zamfir's and Alina Chan's Devcon 7 talks), instead of "Ethereum conferences".
   const sessions = getSpeakerSessions(speaker);
-  const count = sessions.length;
+  const videos = speakerVideos(speaker.videoIds);
+  const count = sessions.length + videos.length;
   const talks = count === 1 ? "talk" : "talks";
   const venues = [
     ...new Set(
@@ -59,12 +66,13 @@ export async function generateMetadata({
           const event = getEventById(s.eventId);
           return event?.name ?? getOrgForSession(s, event)?.name;
         })
+        .concat(videos.map((v) => v.orgName))
         .filter((name): name is string => Boolean(name))
     ),
   ];
   const at = venues.length > 0 ? ` at ${joinNames(venues, 3)}` : " at Ethereum conferences";
   return buildMetadata({
-    title: speakerPageTitle(speaker.name, sessions, venues),
+    title: speakerPageTitle(speaker.name, [...sessions.map((s) => s.name ?? ""), ...videos.map((v) => v.title)], venues),
     description: truncate(
       `Watch ${count} ${talks} by ${speaker.name}${speaker.company ? ` (${speaker.company})` : ""}${at}.${speaker.bio ? ` ${speaker.bio}` : ""}`,
       200
@@ -89,6 +97,8 @@ export default async function SpeakerPage({
   }
 
   const sessions = getSpeakerSessions(speaker);
+  const videos = speakerVideos(speaker.videoIds);
+  const count = sessions.length + videos.length;
   const twitterHandle = speaker.twitter?.trim().replace(/^@/, "");
 
   return (
@@ -117,7 +127,7 @@ export default async function SpeakerPage({
           <span className="flex flex-wrap gap-x-4 gap-y-1">
             {speaker.company && <span className="font-medium text-ink">{speaker.company}</span>}
             <span>
-              {sessions.length} {sessions.length === 1 ? "talk" : "talks"}
+              {count} {count === 1 ? "talk" : "talks"}
             </span>
           </span>
         }
@@ -132,6 +142,9 @@ export default async function SpeakerPage({
             const event = getEventById(s.eventId);
             return <VideoCard key={s._id} session={s} event={event} org={getOrgForSession(s, event)} />;
           })}
+          {videos.map((v) => (
+            <UnifiedVideoCard key={v.id} video={v} />
+          ))}
         </div>
       </div>
     </div>

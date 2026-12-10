@@ -365,6 +365,44 @@ export function previousEdition(event: SeasonEvent): SeasonEvent | undefined {
     .find(hasCoverage);
 }
 
+/** Other events worth a link from an event page: the same channel's other
+ * editions with recordings, and events in the same city within two weeks
+ * (Devcon 8, ETHGlobal Mumbai and ETHMumbai share a week and a search). */
+export function relatedEvents(event: SeasonEvent, limit = 6): { editions: SeasonEvent[]; nearby: SeasonEvent[] } {
+  const others = allCoverageEvents().filter((e) => e.href && e.key !== event.key && e.href !== event.href);
+  const editions = event.channelSlug
+    ? others
+        .filter((e) => e.channelSlug === event.channelSlug && hasCoverage(e))
+        .sort((a, b) => Math.abs(a.from - event.from) - Math.abs(b.from - event.from))
+        .slice(0, limit)
+    : [];
+  const city = event.city?.toLowerCase();
+  const window = 14 * 24 * 60 * 60 * 1000;
+  const nearby = city
+    ? others
+        .filter(
+          (e) =>
+            e.city?.toLowerCase() === city &&
+            e.channelSlug !== event.channelSlug &&
+            e.to >= event.from - window &&
+            e.from <= event.to + window
+        )
+        .sort((a, b) => a.from - b.from)
+        .slice(0, limit)
+    : [];
+  return { editions, nearby };
+}
+
+/** The name people search for: "Devcon 8" is searched as "devcon 8
+ * mumbai", "ETHGlobal Mumbai" as "eth global mumbai 2026". Adds the city
+ * and year when the name doesn't already carry them. */
+export function searchName(event: Pick<SeasonEvent, "name" | "city" | "from">): string {
+  let name = event.name;
+  if (event.city && !name.toLowerCase().includes(event.city.toLowerCase())) name += ` ${event.city}`;
+  if (!/\b(19|20)\d\d\b/.test(name) && Number.isFinite(event.from)) name += ` ${new Date(event.from).getUTCFullYear()}`;
+  return name;
+}
+
 /** The event at /<channelSlug>/<eventSlug>. */
 export function getSeasonEventByPath(channelSlug: string, eventSlug: string): SeasonEvent | undefined {
   return allCoverageEvents().find((e) => e.channelSlug === channelSlug && e.slug === eventSlug);

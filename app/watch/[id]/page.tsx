@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
 import SessionPlayer from "@/components/SessionPlayer";
 import YoutubeSessionPlayer from "@/components/YoutubeSessionPlayer";
@@ -19,7 +19,7 @@ import {
   listAllSessions,
   relatedSessions,
 } from "@/lib/data";
-import { getVideoById, relatedVideos, seoDescription } from "@/lib/videoDb";
+import { duplicateTarget, getVideoById, relatedVideos, seoDescription } from "@/lib/videoDb";
 import { getFullTranscript } from "@/lib/transcriptChunks";
 import { slugifyTopic } from "@/lib/topics";
 import { getSessionDurationSeconds } from "@/lib/browseParams";
@@ -245,7 +245,11 @@ export default async function WatchPage({
 
 async function YoutubeWatchPage({ id }: { id: string }) {
   const video = getVideoById(id);
-  if (!video) notFound();
+  if (!video) {
+    const target = duplicateTarget(id);
+    if (target) permanentRedirect(target);
+    notFound();
+  }
 
   const videoId = id.slice("yt-".length);
   const related = relatedVideos(video, 12);
