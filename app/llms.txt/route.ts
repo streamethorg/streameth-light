@@ -1,6 +1,6 @@
 import { archiveStats, listChannelSummaries } from "@/lib/videoDb";
 import { listRecentEvents } from "@/lib/events";
-import { listSpeakers } from "@/lib/people";
+import { listSpeakers, talkCount } from "@/lib/people";
 import { listTopics } from "@/lib/topics";
 import { SITE_NAME } from "@/lib/social";
 import { absoluteUrl } from "@/lib/seo";
@@ -102,7 +102,7 @@ export async function GET() {
     "",
     ...speakers.map(
       (s) =>
-        `- ${mdLink(s.name, `/speakers/${s.slug}`)}: ${s.sessionIds.length} ${s.sessionIds.length === 1 ? "talk" : "talks"}${s.company ? `, ${s.company}` : ""}`
+        `- ${mdLink(s.name, `/speakers/${s.slug}`)}: ${talkCount(s)} ${talkCount(s) === 1 ? "talk" : "talks"}${s.company ? `, ${s.company}` : ""}`
     ),
     "",
     "## Optional",

@@ -217,6 +217,15 @@ export function getVideosByIds(ids: string[]): UnifiedVideo[] {
   return rows.map(rowToVideo);
 }
 
+/** YouTube uploads that credit speakers (matched in the title, or listed
+ * under "Speakers:"/"Panelists:" in the description): their speaker pages. */
+export function youtubeSpeakerCredits(): { id: string; speakers: string[] }[] {
+  const rows = getDb()
+    .prepare("SELECT id, speakers FROM videos WHERE source = 'youtube' AND speakers <> '' ORDER BY published_at DESC")
+    .all() as unknown as { id: string; speakers: string }[];
+  return rows.map((r) => ({ id: r.id, speakers: r.speakers.split(", ").filter(Boolean) }));
+}
+
 export function topTopics(limit = 16): string[] {
   const db = getDb();
   const rows = db
@@ -240,6 +249,14 @@ export function topTopics(limit = 16): string[] {
     .sort((a, b) => b.total - a.total)
     .slice(0, limit)
     .map(({ spellings }) => [...spellings.entries()].sort((a, b) => b[1] - a[1])[0][0]);
+}
+
+/** The session page a YouTube copy of it redirects to (scripts/build-db.mjs). */
+export function duplicateTarget(id: string): string | undefined {
+  const row = getDb().prepare("SELECT target FROM youtube_duplicates WHERE id = ?").get(id) as
+    | { target: string }
+    | undefined;
+  return row?.target;
 }
 
 export function getVideoById(id: string): UnifiedVideo | undefined {

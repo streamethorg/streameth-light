@@ -49,6 +49,16 @@ function channelSummaryLine(slug: string, name: string): string {
   return `${what} from ${name}${including}, with transcripts and speakers.`;
 }
 
+/** "Stable Summit: 140 talks from every edition — StreamETH". The bare
+ * "Stable Summit talks & recordings" held position 6.2 for "stable summit"
+ * (51 impressions, 0 clicks) without saying how much is there. */
+function hubTitle(slug: string, name: string): string {
+  const videos = listChannelSummaries().find((c) => c.slug === slug)?.videos ?? 0;
+  return videos > 1
+    ? `${name}: ${videos.toLocaleString("en-US")} talks from every edition — StreamETH`
+    : `${name} talks & recordings — StreamETH`;
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ org: string }> }): Promise<Metadata> {
   const { org: orgSlug } = await params;
   const org = getOrganization(orgSlug);
@@ -57,7 +67,7 @@ export async function generateMetadata({ params }: { params: Promise<{ org: stri
   if (org) {
     return {
       ...buildMetadata({
-      title: `${org.name} talks & recordings — StreamETH`,
+        title: hubTitle(org.slug, org.name),
       description: truncate(`${channelSummaryLine(org.slug, org.name)} ${org.description ?? ""}`, 200),
         image: org.banner ?? org.logo,
         path: `/${org.slug}`,
@@ -69,7 +79,7 @@ export async function generateMetadata({ params }: { params: Promise<{ org: stri
   if (!entry) return {};
   return {
     ...buildMetadata({
-      title: `${entry.name} talks & recordings — StreamETH`,
+      title: hubTitle(entry.slug, entry.name),
       description: truncate(`${channelSummaryLine(entry.slug, entry.name)} Every edition, with live coverage and reporting.`, 200),
       path: `/${entry.slug}`,
     }),

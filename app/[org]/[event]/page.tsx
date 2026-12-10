@@ -11,10 +11,14 @@ import {
   eventFormatCounts,
   formatEventDates,
   getSeasonEventByPath,
+  relatedEvents,
   requestTime,
+  searchName,
   statusOf,
 } from "@/lib/season";
 import { getInferredEventGroup } from "@/lib/youtube";
+import Link from "next/link";
+import SectionHeader from "@/components/SectionHeader";
 
 /** "12 talks and 3 livestreams" — what's there to watch, for titles and
  * descriptions. */
@@ -47,6 +51,7 @@ export async function generateMetadata({
   const path = event.href ?? `/${orgSlug}/${eventSlug}`;
   const where = `${formatEventDates(event)}${event.city ? ` in ${event.city}` : ""}`;
   const status = statusOf(event);
+  const title = searchName(event);
   const endedSummary = event.videoIds || status === "live" || status === "upcoming" ? undefined : watchSummary(eventFormatCounts(event));
   let meta: Metadata;
   if (event.videoIds) {
@@ -56,7 +61,7 @@ export async function generateMetadata({
     const count = counts.talk + counts.clip + counts.short + counts.stream;
     const summary = watchSummary(counts);
     meta = buildMetadata({
-      title: summary ? `${event.name}: ${summary} — StreamETH` : `${event.name} — StreamETH`,
+      title: summary ? `${title}: ${summary} — StreamETH` : `${title} — StreamETH`,
       description: truncate(
         event.description ||
           `Watch ${summary ?? `${count} ${count === 1 ? "recording" : "recordings"}`} from ${event.name}, ${where}, with speakers and topics.`,
@@ -72,7 +77,7 @@ export async function generateMetadata({
     // impressions at position 3.6, 0 clicks); say what the archive holds.
     const summary = endedSummary;
     meta = buildMetadata({
-      title: summary ? `${event.name}: ${summary} — StreamETH` : `${event.name} talks & recordings — StreamETH`,
+      title: summary ? `${title}: ${summary} — StreamETH` : `${title} talks & recordings — StreamETH`,
       description: truncate(
         `Watch ${summary ?? "the talks"} from ${event.name}, ${where}, with speakers and topics.`,
         200
@@ -82,7 +87,7 @@ export async function generateMetadata({
     });
   } else {
     meta = buildMetadata({
-      title: `${event.name} — live coverage on StreamETH`,
+      title: `${title} — live coverage on StreamETH`,
       description: truncate(`${event.name}, ${where}: talks, streams, Shorts and reporting as it happens.`, 200),
       path,
     });
@@ -147,6 +152,46 @@ export default async function EventPage({
         day={typeof query.day === "string" ? query.day : undefined}
         playing={typeof query.v === "string" ? query.v : undefined}
       />
+      <RelatedEvents event={event} />
     </>
+  );
+}
+
+/** Links to the channel's other editions and to events in the same city
+ * that week, so crawlers and readers can move between them. */
+function RelatedEvents({ event }: { event: NonNullable<ReturnType<typeof getSeasonEventByPath>> }) {
+  const { editions, nearby } = relatedEvents(event);
+  if (editions.length === 0 && nearby.length === 0) return null;
+  const list = (events: typeof editions) => (
+    <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+      {events.map((e) => (
+        <li key={e.key}>
+          <Link href={e.href!} className="hover:underline">
+            {e.name}
+          </Link>
+          <span className="text-sm text-neutral-500">
+            {" "}
+            · {formatEventDates(e)}
+            {e.city ? ` · ${e.city}` : ""}
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+  return (
+    <section className="mx-auto mt-10 max-w-6xl px-4 pb-10">
+      {nearby.length > 0 && (
+        <div className="mb-8">
+          <SectionHeader title={`Also in ${event.city}`} />
+          {list(nearby)}
+        </div>
+      )}
+      {editions.length > 0 && (
+        <div>
+          <SectionHeader title={`More from ${event.channelName ?? "this channel"}`} href={event.channelHref ?? undefined} />
+          {list(editions)}
+        </div>
+      )}
+    </section>
   );
 }

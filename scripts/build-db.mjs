@@ -9,6 +9,7 @@ import { readFileSync, existsSync, unlinkSync } from "node:fs";
 import { join } from "node:path";
 import { cleanAutoLabels } from "../lib/autoLabels.mjs";
 import { videoFormat } from "../lib/videoFormat.mjs";
+import { speakersFromDescription } from "../lib/descriptionSpeakers.mjs";
 import { inCoverage } from "../lib/seasonCore.mjs";
 import { loadSeasonEvents } from "./seasonData.mjs";
 
@@ -469,6 +470,26 @@ const formatCounts = {};
 let youtubeCount = 0;
 let youtubeDupeCount = 0;
 let youtubeReuploadCount = 0;
+let youtubeCrossOrgCount = 0;
+
+// The same recording on another org's channel (the "devcon" YouTube channel
+// re-uploads Devcon 7 talks that are StreamETH sessions under devcon_7_sea):
+// an exact title and a duration within 30s. Its /watch/yt-<id> page split
+// search signals with the session's page, so it redirects there instead
+// (youtube_duplicates; app/watch/[id]/page.tsx).
+db.exec(`CREATE TABLE youtube_duplicates (id TEXT PRIMARY KEY, target TEXT NOT NULL)`);
+const insertDuplicate = db.prepare("INSERT OR IGNORE INTO youtube_duplicates (id, target) VALUES (?, ?)");
+const sessionsByExactTitle = new Map();
+for (const r of db.prepare("SELECT title, duration_seconds, watch_url FROM videos WHERE source = 'streameth'").all()) {
+  const t = normalizeTitle(r.title);
+  if (t.length < 20 || !r.duration_seconds) continue;
+  if (!sessionsByExactTitle.has(t)) sessionsByExactTitle.set(t, []);
+  sessionsByExactTitle.get(t).push(r);
+}
+function crossOrgSessionCopy(title, duration) {
+  if (!duration) return undefined;
+  return sessionsByExactTitle.get(normalizeTitle(title))?.find((r) => Math.abs(r.duration_seconds - duration) <= 30);
+}
 // The same video occasionally turns up under more than one discovered
 // channel slug (shared/cross-posted uploads) — keep the first occurrence.
 const seenVideoIds = new Set();
@@ -482,6 +503,13 @@ for (const [channelSlug, videos] of Object.entries(youtubeVideosBySlug)) {
     }
     if (isReuploadOfSession(channelSlug, v.title)) {
       youtubeReuploadCount++;
+      continue;
+    }
+    const copyOf = crossOrgSessionCopy(v.title, youtubeMetadata[v.videoId]?.duration ?? v.duration);
+    if (copyOf) {
+      insertDuplicate.run(`yt-${v.videoId}`, copyOf.watch_url);
+      seenVideoIds.add(v.videoId);
+      youtubeCrossOrgCount++;
       continue;
     }
     seenVideoIds.add(v.videoId);
@@ -500,7 +528,10 @@ for (const [channelSlug, videos] of Object.entries(youtubeVideosBySlug)) {
     formatCounts[format] = (formatCounts[format] ?? 0) + 1;
     const topics = [...(meta?.tags ?? []), ...(meta?.categories ?? [])].join(", ");
     const descriptionSearchText = [description, entry?.location].filter(Boolean).join(" ");
-    const speakerNames = (youtubeSpeakersBySlug[channelSlug]?.[v.videoId] ?? []).join(", ");
+    // Known speakers matched in the title first; otherwise the names the
+    // description lists under a "Speakers:"/"Panelists:" label.
+    const matchedSpeakers = youtubeSpeakersBySlug[channelSlug]?.[v.videoId] ?? [];
+    const speakerNames = (matchedSpeakers.length ? matchedSpeakers : speakersFromDescription(description)).join(", ");
 
     const { lastInsertRowid: youtubeRowid } = insertVideo.run(
       id,
@@ -536,7 +567,7 @@ db.close();
 console.log(`Built ${DB_PATH}`);
 console.log(`  streameth videos: ${streamethCount}`);
 console.log(
-  `  youtube videos:   ${youtubeCount} (skipped ${youtubeDupeCount} cross-channel dupes, ${youtubeReuploadCount} re-uploads of a StreamETH session)`
+  `  youtube videos:   ${youtubeCount} (skipped ${youtubeDupeCount} cross-channel dupes, ${youtubeReuploadCount} re-uploads of a StreamETH session, ${youtubeCrossOrgCount} copies of another org's session)`
 );
 console.log(`  total:            ${streamethCount + youtubeCount}`);
 console.log(`  in an event feed: ${feedLinkedCount}`);

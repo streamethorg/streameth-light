@@ -1,6 +1,7 @@
 import "server-only";
 import { lazy } from "./lazy";
 import { getStore } from "./data";
+import { youtubeSpeakerCredits } from "./videoDb";
 import type { Session, SessionSpeaker } from "./types";
 
 export interface Speaker {
@@ -11,6 +12,14 @@ export interface Speaker {
   twitter?: string;
   photo?: string;
   sessionIds: string[];
+  /** YouTube uploads crediting them (yt-<id>); the only talks of speakers
+   * who never had a StreamETH session, e.g. Samrat Lekhak. */
+  videoIds: string[];
+}
+
+/** Every talk on their page: StreamETH sessions plus YouTube uploads. */
+export function talkCount(speaker: Speaker): number {
+  return speaker.sessionIds.length + speaker.videoIds.length;
 }
 
 function slugify(name: string): string {
@@ -71,6 +80,7 @@ const getSpeakerIndex = lazy(() => {
           twitter: sp.twitter || undefined,
           photo: sp.photo || undefined,
           sessionIds: [],
+          videoIds: [],
         };
         byName.set(key, speaker);
       } else {
@@ -84,6 +94,23 @@ const getSpeakerIndex = lazy(() => {
         speaker.photo = speaker.photo || sp.photo || undefined;
       }
       speaker.sessionIds.push(session._id);
+    }
+  }
+
+  // YouTube-only speakers ("samrat lekhak liquity": 300+ impressions to a
+  // 404) get a page from the uploads that credit them; known speakers get
+  // those uploads added to theirs.
+  for (const { id, speakers } of youtubeSpeakerCredits()) {
+    for (const raw of speakers) {
+      const name = cleanName(raw);
+      if (!name) continue;
+      const key = speakerKey(name);
+      let speaker = byName.get(key);
+      if (!speaker) {
+        speaker = { name, slug: "", sessionIds: [], videoIds: [] };
+        byName.set(key, speaker);
+      }
+      if (!speaker.videoIds.includes(id)) speaker.videoIds.push(id);
     }
   }
 
@@ -109,7 +136,7 @@ const getSpeakerIndex = lazy(() => {
 
   return {
     all: [...byName.values()].sort(
-      (a, b) => b.sessionIds.length - a.sessionIds.length
+      (a, b) => talkCount(b) - talkCount(a)
     ),
     bySlug,
     slugByName,
