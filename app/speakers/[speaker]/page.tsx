@@ -11,6 +11,7 @@ import { getVideosByIds, type UnifiedVideo } from "@/lib/videoDb";
 import { buildMetadata } from "@/lib/social";
 import { cleanVideoTitle, joinNames, speakerJsonLd, truncate } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
+import { dedupeVenues, speakerOrg } from "@/lib/speakerCore.mjs";
 
 export function generateStaticParams() {
   return listSpeakers().map((sp) => ({ speaker: sp.slug }));
@@ -25,8 +26,18 @@ function speakerVideos(videoIds: string[]): UnifiedVideo[] {
 
 /** One talk: "Name: <talk> — <venue>", since the talk says more than "1 talk"
  * (/speakers/alina-chan: 106 impressions, 0 clicks). More: "Name: N talks at
- * <venues>". Drops the venue, then truncates, to stay near 70 characters. */
-function speakerPageTitle(name: string, talkTitles: string[], venues: string[]): string {
+ * <venues>". Drops the venue, then truncates, to stay near 70 characters.
+ * "Name (Org)" when it fits: a name alone matched people searching for
+ * namesakes (alina-chan 189 impressions at 9.1, 0 clicks; 10 more speaker
+ * pages in the top 10 with 0 clicks). */
+function speakerPageTitle(name: string, talkTitles: string[], venues: string[], org?: string): string {
+  if (org) {
+    const withOrg = speakerPageTitle(`${name} (${org})`, talkTitles, venues);
+    const plain = speakerPageTitle(name, talkTitles, venues);
+    const generic = (t: string) => t.endsWith("…") || t.includes("Ethereum conference");
+    if (withOrg.length <= TITLE_MAX && (!generic(withOrg) || generic(plain))) return withOrg;
+    return plain;
+  }
   if (talkTitles.length === 1) {
     const talk = cleanVideoTitle(talkTitles[0]).trim();
     if (talk && talk.toLowerCase() !== name.toLowerCase()) {
@@ -59,7 +70,7 @@ export async function generateMetadata({
   const videos = speakerVideos(speaker.videoIds);
   const count = sessions.length + videos.length;
   const talks = count === 1 ? "talk" : "talks";
-  const venues = [
+  const venues = dedupeVenues([
     ...new Set(
       sessions
         .map((s) => {
@@ -69,12 +80,13 @@ export async function generateMetadata({
         .concat(videos.map((v) => v.orgName))
         .filter((name): name is string => Boolean(name))
     ),
-  ];
+  ]);
+  const org = speakerOrg(speaker.company, speaker.bio);
   const at = venues.length > 0 ? ` at ${joinNames(venues, 3)}` : " at Ethereum conferences";
   return buildMetadata({
-    title: speakerPageTitle(speaker.name, [...sessions.map((s) => s.name ?? ""), ...videos.map((v) => v.title)], venues),
+    title: speakerPageTitle(speaker.name, [...sessions.map((s) => s.name ?? ""), ...videos.map((v) => v.title)], venues, org),
     description: truncate(
-      `Watch ${count} ${talks} by ${speaker.name}${speaker.company ? ` (${speaker.company})` : ""}${at}.${speaker.bio ? ` ${speaker.bio}` : ""}`,
+      `Watch ${count} ${talks} by ${speaker.name}${org ? ` (${org})` : ""}${at}.${speaker.bio ? ` ${speaker.bio}` : ""}`,
       200
     ),
     image: speaker.photo,
