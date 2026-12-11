@@ -35,6 +35,14 @@ a 10,000+ video cold backlog that gets killed by the job timeout saves
 nothing, and hammering a blocked/rate-limited session harder doesn't
 unblock it.
 
+On those scoped runs it also retries up to BACKLOG_LIMIT (env, default 150)
+older tracked videos that still have no entry, newest first, so a fetch that
+failed on discovery day is retried on later runs instead of being dropped.
+
+Optional env (all skipped when unset/empty): YT_COOKIES (cookies.txt
+contents, e.g. from a repo secret), YT_COOKIES_FILE (path), YT_PROXY,
+YT_PLAYER_CLIENT (default "android").
+
 Run with: python3 scripts/pull-youtube-transcripts.py
 """
 import json
@@ -60,6 +68,12 @@ TIMEOUT_S = 45
 MAX_ATTEMPTS = 3
 RETRY_BACKOFF_S = 5
 BATCH_LIMIT = int(os.environ.get("BATCH_LIMIT", "2000"))
+# Backlog retry: on a scoped (new-video-ids.json) run, also retry up to this
+# many already-tracked videos that still have no transcript entry at all
+# (newest first). Without this, a video whose caption fetch failed on the day
+# it was discovered was never retried: the next run's new-video-ids.json no
+# longer lists it, so "left for next run" silently meant "left forever".
+BACKLOG_LIMIT = int(os.environ.get("BACKLOG_LIMIT", "150"))
 CIRCUIT_BREAKER_AFTER = 30
 CIRCUIT_BREAKER_FAIL_RATE = 0.8
 
@@ -68,6 +82,61 @@ class FetchFailed(Exception):
     """The request itself failed/was blocked — distinct from a confirmed
     absence of captions. Never persisted; the video stays eligible for the
     next run."""
+
+
+_COOKIES_PATH: str | None = None
+
+
+def yt_auth_args() -> list[str]:
+    """Optional yt-dlp auth/network flags from the environment.
+
+    YT_COOKIES       Netscape cookies.txt *contents* (e.g. a repo secret)
+    YT_COOKIES_FILE  path to a cookies.txt file (local runs)
+    YT_PROXY         proxy URL passed to --proxy
+    YT_PLAYER_CLIENT overrides the youtube player_client extractor arg
+
+    Unset or empty variables are skipped, so the script behaves exactly as
+    before when no secret is configured.
+    """
+    global _COOKIES_PATH
+    args: list[str] = []
+    cookies_file = os.environ.get("YT_COOKIES_FILE", "").strip()
+    cookies = os.environ.get("YT_COOKIES", "")
+    if cookies_file and os.path.exists(cookies_file):
+        args += ["--cookies", cookies_file]
+    elif cookies.strip():
+        if _COOKIES_PATH is None:
+            fd, _COOKIES_PATH = tempfile.mkstemp(prefix="yt-cookies-", suffix=".txt")
+            with os.fdopen(fd, "w") as f:
+                f.write(cookies if cookies.endswith("\n") else cookies + "\n")
+            os.chmod(_COOKIES_PATH, 0o600)
+        args += ["--cookies", _COOKIES_PATH]
+    proxy = os.environ.get("YT_PROXY", "").strip()
+    if proxy:
+        args += ["--proxy", proxy]
+    return args
+
+
+def player_client() -> str:
+    return os.environ.get("YT_PLAYER_CLIENT", "").strip() or "android"
+
+
+def select_todo(all_ids, existing_keys, new_only, published, batch_limit, backlog_limit):
+    """Pick this run's video ids.
+
+    Scoped run (new_only is a set): every new id without an entry, then up to
+    backlog_limit older tracked ids that still have no entry (failed earlier
+    or never fetched), newest first. Unscoped run: the whole catalog's missing
+    ids, capped to batch_limit. Ids with a null entry (confirmed no captions)
+    count as done and are never retried.
+    """
+    missing = [vid for vid in all_ids if vid not in existing_keys]
+    if new_only is None:
+        return missing[:batch_limit], []
+    new = [vid for vid in missing if vid in new_only]
+    backlog = [vid for vid in missing if vid not in new_only]
+    backlog.sort(key=lambda vid: published.get(vid) or "", reverse=True)
+    return new, backlog[:max(0, backlog_limit)]
 
 
 def clean_vtt(path: str) -> str:
@@ -114,7 +183,8 @@ def fetch_transcript_once(video_id: str) -> str | None:
                     "--sleep-requests", "1.5",
                     # see module docstring — the default "web" client hits a
                     # bot-check wall after enough requests in a session.
-                    "--extractor-args", "youtube:player_client=android",
+                    "--extractor-args", f"youtube:player_client={player_client()}",
+                    *yt_auth_args(),
                     f"https://www.youtube.com/watch?v={video_id}",
                     "-o", out_template,
                 ],
@@ -150,10 +220,13 @@ def fetch_transcript(video_id: str) -> str | None:
 def main():
     videos = json.load(open(VIDEOS_PATH))
     all_ids = []
+    published: dict[str, str] = {}
     for slug, vids in videos.items():
         for v in vids:
             if v.get("videoId"):
                 all_ids.append(v["videoId"])
+                if v.get("publishedAt") and v["videoId"] not in published:
+                    published[v["videoId"]] = v["publishedAt"]
     all_ids = list(dict.fromkeys(all_ids))  # dedupe, preserve order
 
     shard_data = [shards.load_shard(DATA_DIR, i) for i in range(shards.SHARD_COUNT)]
@@ -179,20 +252,25 @@ def main():
     new_only = None
     if os.path.exists(NEW_IDS_PATH):
         new_only = set(json.load(open(NEW_IDS_PATH)))
-        all_ids = [vid for vid in all_ids if vid in new_only]
 
-    todo_all = [vid for vid in all_ids if vid not in existing_keys]
-    todo = todo_all if new_only is not None else todo_all[:BATCH_LIMIT]
+    new, backlog = select_todo(all_ids, existing_keys, new_only, published, BATCH_LIMIT, BACKLOG_LIMIT)
+    todo = new + backlog
     if new_only is not None:
-        scope = f"{len(new_only)} newly-discovered videos this run"
-        already_done = len(new_only) - len(todo_all)
+        missing_total = sum(1 for vid in all_ids if vid not in existing_keys)
+        print(
+            f"{len(new_only)} newly-discovered videos this run ({len(new)} still need a transcript); "
+            f"{missing_total - len(new)} older tracked videos still missing one, retrying {len(backlog)} "
+            f"newest this run (BACKLOG_LIMIT={BACKLOG_LIMIT}); processing {len(todo)} this run"
+        )
     else:
-        scope = f"{len(all_ids)} total videos"
-        already_done = len(existing_keys)
-    print(
-        f"{scope}, {already_done} already done, "
-        f"{len(todo_all)} remaining, processing {len(todo)} this run"
-    )
+        print(
+            f"{len(all_ids)} total videos, {len(existing_keys)} already done, "
+            f"processing {len(todo)} this run (BATCH_LIMIT={BATCH_LIMIT})"
+        )
+    if any(a == "--cookies" for a in yt_auth_args()):
+        print("using YouTube cookies from YT_COOKIES/YT_COOKIES_FILE")
+    if os.environ.get("YT_PROXY", "").strip():
+        print("using proxy from YT_PROXY")
 
     done_count = 0
     ok_count = 0
