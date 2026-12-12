@@ -12,7 +12,7 @@ import {
   getYoutubeVideosForChannel,
   groupVideosByInferredEvent,
 } from "@/lib/youtube";
-import { getVideoById } from "@/lib/videoDb";
+import { duplicateTarget, getVideoById } from "@/lib/videoDb";
 import { getFullTranscript } from "@/lib/transcriptChunks";
 import { formatDateLong } from "@/lib/format";
 import { buildMetadata } from "@/lib/social";
@@ -59,6 +59,9 @@ export default async function YoutubeEventPage({
   // watch page (its canonical), not the group or event page that only
   // switches the player. Search Console still sends talk queries to these.
   if (v && getVideoById(`yt-${v}`)) permanentRedirect(`/watch/yt-${encodeURIComponent(v)}`);
+  // A second upload of a talk goes straight to the copy that keeps the page.
+  const copyOf = v ? duplicateTarget(`yt-${v}`) : undefined;
+  if (copyOf) permanentRedirect(copyOf);
 
   // Groups that are an event have a coverage page; ?v= plays that video there.
   const coverage = youtubeGroupHref(orgSlug, groupSlug);

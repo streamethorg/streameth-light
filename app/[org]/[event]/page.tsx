@@ -85,6 +85,19 @@ export async function generateMetadata({
       image: eventCover(event) ?? undefined,
       path,
     });
+  } else if (status === "upcoming") {
+    // "EthCC [10] Cannes 2027 — live coverage on StreamETH" (137 impressions
+    // at position 5.9, 0 clicks) didn't answer when it is; lead with the
+    // dates, which is what people search an upcoming event for.
+    const dates = formatEventDates(event).replace(/, (\d{4})$/, (m, year) => (title.includes(year) ? "" : m));
+    meta = buildMetadata({
+      title: `${title} (${dates}): livestream & talks — StreamETH`,
+      description: truncate(
+        `${event.name} runs ${where}. Watch the livestream here as it happens, then every talk with transcripts and speakers.`,
+        200
+      ),
+      path,
+    });
   } else {
     meta = buildMetadata({
       title: `${title} — live coverage on StreamETH`,
