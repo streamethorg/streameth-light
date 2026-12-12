@@ -490,6 +490,51 @@ function crossOrgSessionCopy(title, duration) {
   if (!duration) return undefined;
   return sessionsByExactTitle.get(normalizeTitle(title))?.find((r) => Math.abs(r.duration_seconds - duration) <= 30);
 }
+// The same talk uploaded twice as two YouTube videos (the "devcon" channel
+// has 2wRdNrWMcuc and B1oh1WrU-7g, Chainlink has 6jI8BAE-Nww and
+// IAQdM3TcYkI): two /watch/yt-<id> pages with one title split clicks and
+// links, and Google indexes neither well ("ticket crypto": 159 impressions
+// across the pair, 0 clicks). Same exact title and the same length (within
+// 2s for clips under 5 minutes, 30s otherwise) is one recording; the copy
+// with a transcript, else more views, else the first listed keeps the page
+// and the others redirect to it (youtube_duplicates).
+const sameRecording = (a, b) => Math.abs(a - b) <= (Math.min(a, b) < 300 ? 2 : 30);
+const youtubeCopyKeeper = new Map();
+{
+  const seen = new Set();
+  const byTitle = new Map();
+  for (const [channelSlug, videos] of Object.entries(youtubeVideosBySlug)) {
+    for (const v of videos) {
+      if (seen.has(v.videoId)) continue;
+      seen.add(v.videoId);
+      const duration = youtubeMetadata[v.videoId]?.duration ?? v.duration;
+      const title = normalizeTitle(v.title);
+      if (!duration || title.length < 20) continue;
+      if (isReuploadOfSession(channelSlug, v.title) || crossOrgSessionCopy(v.title, duration)) continue;
+      if (!byTitle.has(title)) byTitle.set(title, []);
+      byTitle.get(title).push({ videoId: v.videoId, duration });
+    }
+  }
+  const rank = (c) => [youtubeTranscripts[c.videoId] ? 1 : 0, youtubeMetadata[c.videoId]?.view_count ?? 0];
+  const better = (a, b) => {
+    const [ra, rb] = [rank(a), rank(b)];
+    return ra[0] !== rb[0] ? ra[0] > rb[0] : ra[1] > rb[1];
+  };
+  for (const copies of byTitle.values()) {
+    const clusters = [];
+    for (const c of copies) {
+      const cluster = clusters.find((k) => sameRecording(k[0].duration, c.duration));
+      if (cluster) cluster.push(c);
+      else clusters.push([c]);
+    }
+    for (const cluster of clusters) {
+      if (cluster.length < 2) continue;
+      const keeper = cluster.reduce((best, c) => (better(c, best) ? c : best));
+      for (const c of cluster) if (c !== keeper) youtubeCopyKeeper.set(c.videoId, keeper.videoId);
+    }
+  }
+}
+let youtubeSameTalkCount = 0;
 // The same video occasionally turns up under more than one discovered
 // channel slug (shared/cross-posted uploads) — keep the first occurrence.
 const seenVideoIds = new Set();
@@ -510,6 +555,13 @@ for (const [channelSlug, videos] of Object.entries(youtubeVideosBySlug)) {
       insertDuplicate.run(`yt-${v.videoId}`, copyOf.watch_url);
       seenVideoIds.add(v.videoId);
       youtubeCrossOrgCount++;
+      continue;
+    }
+    const keeper = youtubeCopyKeeper.get(v.videoId);
+    if (keeper) {
+      insertDuplicate.run(`yt-${v.videoId}`, `/watch/yt-${keeper}`);
+      seenVideoIds.add(v.videoId);
+      youtubeSameTalkCount++;
       continue;
     }
     seenVideoIds.add(v.videoId);
@@ -567,7 +619,7 @@ db.close();
 console.log(`Built ${DB_PATH}`);
 console.log(`  streameth videos: ${streamethCount}`);
 console.log(
-  `  youtube videos:   ${youtubeCount} (skipped ${youtubeDupeCount} cross-channel dupes, ${youtubeReuploadCount} re-uploads of a StreamETH session, ${youtubeCrossOrgCount} copies of another org's session)`
+  `  youtube videos:   ${youtubeCount} (skipped ${youtubeDupeCount} cross-channel dupes, ${youtubeReuploadCount} re-uploads of a StreamETH session, ${youtubeCrossOrgCount} copies of another org's session, ${youtubeSameTalkCount} second uploads of the same talk)`
 );
 console.log(`  total:            ${streamethCount + youtubeCount}`);
 console.log(`  in an event feed: ${feedLinkedCount}`);
