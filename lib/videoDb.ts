@@ -3,6 +3,11 @@ import { DatabaseSync } from "node:sqlite";
 import { join } from "node:path";
 import { lazy } from "./lazy";
 import type { BrowseFilters, DurationBucket } from "./browseParams";
+import type { VideoFormat } from "./videoFormat.mjs";
+import { boilerplateKeys, cleanDescription } from "./descriptionCore.mjs";
+
+export type { VideoFormat };
+export type LiveStatus = "is_live" | "is_upcoming" | "was_live";
 
 export interface UnifiedVideo {
   id: string;
@@ -26,6 +31,12 @@ export interface UnifiedVideo {
   downloadUrl: string | null;
   /** Playable stream/file URL for StreamETH sessions; null for YouTube. */
   contentUrl: string | null;
+  format: VideoFormat;
+  /** The event page that plays it in its feed, when it belongs to a
+   * season event; links prefer it over watchUrl (see videoLink). */
+  feedUrl: string | null;
+  /** Livestreams only: whether it's on air, scheduled, or a recording. */
+  liveStatus: LiveStatus | null;
 }
 
 export interface OrgOption {
@@ -51,6 +62,9 @@ interface VideoRow {
   has_transcript: number;
   download_url: string | null;
   content_url: string | null;
+  format: VideoFormat;
+  feed_url: string | null;
+  live_status: LiveStatus | null;
 }
 
 function rowToVideo(row: VideoRow): UnifiedVideo {
@@ -72,6 +86,9 @@ function rowToVideo(row: VideoRow): UnifiedVideo {
     hasTranscript: Boolean(row.has_transcript),
     downloadUrl: row.download_url,
     contentUrl: row.content_url,
+    format: row.format,
+    feedUrl: row.feed_url,
+    liveStatus: row.live_status,
   };
 }
 
@@ -79,6 +96,31 @@ const getDb = lazy(() => {
   const dbPath = join(process.cwd(), "data", "streameth.db");
   return new DatabaseSync(dbPath, { readOnly: true });
 });
+
+const boilerplateByChannel = new Map<string, Set<string>>();
+
+/** A channel's repeated YouTube description paragraphs (promo, links
+ * footer), computed once per channel per server instance (~25 ms for the
+ * biggest, ETHGlobal's 3,177 uploads). */
+function channelBoilerplate(orgSlug: string): Set<string> {
+  let keys = boilerplateByChannel.get(orgSlug);
+  if (!keys) {
+    const rows = getDb()
+      .prepare(`SELECT description FROM videos WHERE source = 'youtube' AND org_slug = ? AND description != ''`)
+      .all(orgSlug) as { description: string }[];
+    keys = boilerplateKeys(rows.map((r) => r.description));
+    boilerplateByChannel.set(orgSlug, keys);
+  }
+  return keys;
+}
+
+/** The description search snippets, VideoObject and the video sitemap use:
+ * for YouTube uploads, without the channel's boilerplate and raw links (see
+ * lib/descriptionCore.mjs). StreamETH session descriptions are as written. */
+export function seoDescription(video: { source: "streameth" | "youtube"; orgSlug: string; description: string }): string {
+  if (video.source !== "youtube" || !video.description) return video.description;
+  return cleanDescription(video.description, video.orgSlug ? channelBoilerplate(video.orgSlug) : undefined);
+}
 
 const DURATION_BOUNDS: Record<DurationBucket, [number, number]> = {
   short: [0, 4 * 60],
@@ -175,6 +217,15 @@ export function getVideosByIds(ids: string[]): UnifiedVideo[] {
   return rows.map(rowToVideo);
 }
 
+/** YouTube uploads that credit speakers (matched in the title, or listed
+ * under "Speakers:"/"Panelists:" in the description): their speaker pages. */
+export function youtubeSpeakerCredits(): { id: string; speakers: string[] }[] {
+  const rows = getDb()
+    .prepare("SELECT id, speakers FROM videos WHERE source = 'youtube' AND speakers <> '' ORDER BY published_at DESC")
+    .all() as unknown as { id: string; speakers: string }[];
+  return rows.map((r) => ({ id: r.id, speakers: r.speakers.split(", ").filter(Boolean) }));
+}
+
 export function topTopics(limit = 16): string[] {
   const db = getDb();
   const rows = db
@@ -198,6 +249,14 @@ export function topTopics(limit = 16): string[] {
     .sort((a, b) => b.total - a.total)
     .slice(0, limit)
     .map(({ spellings }) => [...spellings.entries()].sort((a, b) => b[1] - a[1])[0][0]);
+}
+
+/** The session page a YouTube copy of it redirects to (scripts/build-db.mjs). */
+export function duplicateTarget(id: string): string | undefined {
+  const row = getDb().prepare("SELECT target FROM youtube_duplicates WHERE id = ?").get(id) as
+    | { target: string }
+    | undefined;
+  return row?.target;
 }
 
 export function getVideoById(id: string): UnifiedVideo | undefined {
@@ -298,16 +357,73 @@ export function archiveStats(): { videos: number; channels: number; transcripts:
   return { videos: row.videos, channels: row.channels, transcripts: row.transcripts ?? 0 };
 }
 
-/** A channel's videos, newest first, for its "Videos" tab. */
-export function channelVideos(slug: string, limit: number): { videos: UnifiedVideo[]; total: number } {
+/** A channel's videos, newest first, for its format tabs — optionally just
+ * some formats (e.g. everything but Shorts for "Talks"). */
+export function channelVideos(
+  slug: string,
+  limit: number,
+  formats?: VideoFormat[]
+): { videos: UnifiedVideo[]; total: number } {
   const db = getDb();
+  const formatSql = formats?.length ? `AND format IN (${formats.map(() => "?").join(",")})` : "";
+  const formatParams = formats ?? [];
   const rows = db
-    .prepare(`SELECT * FROM videos WHERE org_slug = ? ORDER BY published_at DESC LIMIT ?`)
-    .all(slug, limit) as unknown as VideoRow[];
+    .prepare(`SELECT * FROM videos WHERE org_slug = ? ${formatSql} ORDER BY published_at DESC LIMIT ?`)
+    .all(slug, ...formatParams, limit) as unknown as VideoRow[];
   const { total } = db
-    .prepare(`SELECT COUNT(*) AS total FROM videos WHERE org_slug = ?`)
-    .get(slug) as unknown as { total: number };
+    .prepare(`SELECT COUNT(*) AS total FROM videos WHERE org_slug = ? ${formatSql}`)
+    .get(slug, ...formatParams) as unknown as { total: number };
   return { videos: rows.map(rowToVideo), total };
+}
+
+/** Videos from some channels published in [from, to) (ms), newest first —
+ * an event's coverage while and after it runs. */
+export function channelVideosBetween(
+  slugs: string[],
+  from: number,
+  to: number,
+  limit = 500
+): UnifiedVideo[] {
+  if (slugs.length === 0) return [];
+  const rows = getDb()
+    .prepare(
+      `SELECT * FROM videos
+       WHERE org_slug IN (${slugs.map(() => "?").join(",")}) AND published_at >= ? AND published_at < ?
+       ORDER BY published_at DESC LIMIT ?`
+    )
+    .all(...slugs, from, to, limit) as unknown as VideoRow[];
+  return rows.map(rowToVideo);
+}
+
+/** How many of a set of channels' videos per format, within [from, to). */
+export function countFormatsBetween(slugs: string[], from: number, to: number): Record<VideoFormat, number> {
+  const counts: Record<VideoFormat, number> = { talk: 0, clip: 0, short: 0, stream: 0 };
+  if (slugs.length === 0) return counts;
+  const rows = getDb()
+    .prepare(
+      `SELECT format, COUNT(*) AS n FROM videos
+       WHERE org_slug IN (${slugs.map(() => "?").join(",")}) AND published_at >= ? AND published_at < ?
+       GROUP BY format`
+    )
+    .all(...slugs, from, to) as unknown as { format: VideoFormat; n: number }[];
+  for (const r of rows) counts[r.format] = r.n;
+  return counts;
+}
+
+/** A channel's livestream that's on air right now, per the last pull. When
+ * none was on air yet at the last pull (it runs hourly at best), one of its
+ * scheduled streams, the main stage first: embedded by id, it plays once it
+ * goes live, where YouTube's live_stream?channel= embed shows "unavailable"
+ * while a channel has several streams scheduled. */
+export function liveStreamForChannel(slug: string): UnifiedVideo | undefined {
+  const row = getDb()
+    .prepare(
+      `SELECT * FROM videos WHERE org_slug = ? AND live_status IN ('is_live', 'is_upcoming')
+       ORDER BY live_status = 'is_live' DESC, LOWER(title) LIKE '%main stage%' DESC, published_at DESC, id
+       LIMIT 1`
+    )
+    .get(slug) as VideoRow | undefined;
+  return row ? rowToVideo(row) : undefined;
 }
 
 export interface ChannelSummary {

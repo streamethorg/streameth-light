@@ -3,8 +3,10 @@ import { z } from "zod";
 import { getVideoById, getVideosByIds, type UnifiedVideo } from "./videoDb";
 import { embedQuery, getTranscriptChunks, matchChunks } from "./transcriptChunks";
 import { formatDateShort } from "./format";
+import { videoLink } from "./videoLink";
 import { SITE_NAME, SITE_URL } from "./social";
 import { relevanceThreshold, scorePassages } from "./jev";
+import type { BriefSection } from "./eventBrief";
 
 /** One talk the answer can cite as [n]. */
 export interface AskSource {
@@ -117,10 +119,12 @@ async function runSearch(
   query: string,
   question: string,
   sources: AskSource[],
-  seen: Map<string, number>
+  seen: Map<string, number>,
+  /** Only search these videos (an event's talks). */
+  scopeIds?: string[]
 ): Promise<{ text: string; added: AskSource[] }> {
   const queryEmbedding = await embedQuery(query);
-  const matches = await matchChunks(queryEmbedding, CHUNK_MATCH_COUNT);
+  const matches = await matchChunks(queryEmbedding, CHUNK_MATCH_COUNT, scopeIds);
   if (matches.length === 0) return { text: `No talks matched "${query}".`, added: [] };
 
   // Group by video in similarity order, capped at VIDEOS_PER_SEARCH distinct
@@ -178,7 +182,7 @@ async function runSearch(
           event: v.eventName,
           channel: v.orgName,
           date: v.publishedAt ? formatDateShort(v.publishedAt) : null,
-          watchUrl: v.watchUrl,
+          watchUrl: videoLink(v),
           coverImage: v.coverImage,
           excerpt,
         };
@@ -270,7 +274,7 @@ function registerSource(
     event: video.eventName,
     channel: video.orgName,
     date: video.publishedAt ? formatDateShort(video.publishedAt) : null,
-    watchUrl: video.watchUrl,
+    watchUrl: videoLink(video),
     coverImage: video.coverImage,
     excerpt,
   };
@@ -427,12 +431,47 @@ function parseSearchArgs(args: string): string | null {
   }
 }
 
+/** Scopes a question to one event: searches only cover its talks, and
+ * the event's page (overview, agenda, speakers, stories, shared links) is
+ * given up front as citable sections. */
+export interface AskEventScope {
+  name: string;
+  /** The event's transcribed recordings. */
+  videoIds: string[];
+  brief: BriefSection[];
+}
+
+// What a source card shows of an event-page section.
+const BRIEF_EXCERPT_CHARS = 400;
+
+/** An event-page section as a citable source; its "video id" is never a
+ * real one, so it's never mistaken for the talk being watched. */
+function registerBriefSource(section: BriefSection, event: string, sources: AskSource[]): AskSource {
+  const source: AskSource = {
+    n: sources.length + 1,
+    videoId: `event-info:${section.id}`,
+    title: section.title,
+    speakers: [],
+    event,
+    channel: "",
+    date: null,
+    watchUrl: section.url,
+    coverImage: section.coverImage,
+    excerpt: section.text.slice(0, BRIEF_EXCERPT_CHARS),
+  };
+  sources.push(source);
+  return source;
+}
+
 /** Answers a question from the archive: the model searches (via a tool)
- * and writes a cited answer, streamed as events. */
+ * and writes a cited answer, streamed as events. `videoId` asks about one
+ * talk (its transcript first); `event` limits every search to one event's
+ * talks. */
 export async function* answerQuestion(
   question: string,
   signal?: AbortSignal,
-  videoId?: string
+  videoId?: string,
+  event?: AskEventScope
 ): AsyncGenerator<AskEvent> {
   const sources: AskSource[] = [];
   const seen = new Map<string, number>();
@@ -442,6 +481,11 @@ export async function* answerQuestion(
     const { text, added } = await talkContext(talk, sources, seen);
     if (added.length) yield { type: "sources", sources: added };
     userContent = `I'm watching this talk:\n\n${text}\n\nMy question: ${question}\n\nAnswer from this talk first, citing its passages. Only search the archive if the talk doesn't cover the question, or the question asks about other talks.`;
+  } else if (event) {
+    const added = event.brief.map((section) => registerBriefSource(section, event.name, sources));
+    if (added.length) yield { type: "sources", sources: added };
+    const info = event.brief.map((section, i) => `[${added[i].n}] ${section.text}`).join("\n\n");
+    userContent = `I'm following ${event.name}. Here is everything on its event page, as numbered sources you can cite:\n\n${info}\n\nsearch_archive searches what was said in its ${event.videoIds.length} transcribed recordings.\n\nMy question: ${question}\n\nAnswer about ${event.name}. Use the event page above for facts about the event (dates, place, agenda, speakers, side events, stories, shared links) and search_archive for what speakers said on stage. Cite either kind by number. If neither covers the question, say so.`;
   }
   const messages: ChatMessage[] = [
     { role: "system", content: SYSTEM },
@@ -498,7 +542,7 @@ export async function* answerQuestion(
         continue;
       }
       yield { type: "search", query };
-      const result = await runSearch(query, question, sources, seen);
+      const result = await runSearch(query, question, sources, seen, event?.videoIds);
       if (result.added.length) yield { type: "sources", sources: result.added };
       messages.push({ role: "tool", tool_call_id: call.id, content: result.text });
     }

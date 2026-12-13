@@ -5,7 +5,8 @@ name: Refresh video data
 # list, backfills metadata/transcripts for just the videos that pull found as
 # new (not the whole tracked catalog — see the new-video-ids.json note
 # below), classifies videos into real event editions and matches speaker
-# names, rebuilds the unified DB, and opens a PR with the diff for review —
+# names, rebuilds the unified DB, and opens a PR with the diff, merged once
+# its Vercel preview build passes —
 # see scripts/fetch-mira-events.py, scripts/fetch-ethereum-org-communities.py,
 # scripts/sync-new-orgs.py, scripts/find-youtube-channels.py,
 # scripts/guess-youtube-handles.py, scripts/merge-found-channels.py,
@@ -26,6 +27,12 @@ name: Refresh video data
 # (`python3 scripts/pull-youtube-metadata.py`, etc.) to do a manual,
 # BATCH_LIMIT-capped backfill of the historical catalog instead.
 #
+# Also pulls talk schedules for events that publish one
+# (scripts/pull-event-schedules.py) and runs the house story writer
+# (scripts/write-stories.mjs), which publishes verified stories straight to
+# Supabase — stories aren't part of the PR. The hourly refresh-live.yml does
+# the same for events that are on right now.
+#
 # Also does NOT re-run scripts/remote-export.mjs (the StreamETH session
 # export) — that needs VPS SSH access and isn't wired up here.
 
@@ -38,16 +45,29 @@ permissions:
   contents: write
   pull-requests: write
 
+# Shared with refresh-live.yml: both write data/ and open PRs, so they take
+# turns instead of racing each other's branches.
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # Three channel tabs (/videos, /shorts, /streams) per channel now.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+
+      # embed-transcripts.mjs imports @supabase/supabase-js.
+      - name: Install Node dependencies
+        run: |
+          corepack enable
+          pnpm install --frozen-lockfile
 
       - uses: actions/setup-python@v5
         with:
@@ -88,10 +108,23 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/embed-transcripts.mjs
 
+      - name: Pull event schedules
+        # A schedule API being down keeps the last good copy; never fails the run.
+        run: python3 scripts/pull-event-schedules.py || true
+
       - name: Rebuild DB
         run: node scripts/build-db.mjs
 
+      - name: Write and publish stories
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL }}
+        run: node scripts/write-stories.mjs
+
       - name: Open PR with refreshed data
+        id: pr
         uses: peter-evans/create-pull-request@v6
         with:
           commit-message: "Refresh video data (automated)"
@@ -103,10 +136,43 @@ jobs:
             backfilled for today's new videos only, classified into real
             event editions, speaker names matched, DB rebuilt.
 
-            Review before merging — a scrape run can occasionally misclassify
-            an event or channel match.
+            Merged automatically once the Vercel preview build passes, so new
+            talks reach the site (and the weekly digest) the same day. A scrape
+            run can occasionally misclassify an event or channel match; fix
+            those with a follow-up PR.
           branch: automated/refresh-video-data
           delete-branch: true
+          # The transcript shards live one directory down; without them the
+          # day's pulled transcripts were never committed, so the site built
+          # those talks as having no transcript.
           add-paths: |
             data/directory.json
             data/sources/*.json
+            data/sources/youtube-transcripts/*.json
+
+      # Left open, these PRs went unmerged for up to 12 days, so the site's
+      # talk list froze and the weekly digest found nothing new. Merge once
+      # Vercel's preview build of the PR succeeds; a failed build leaves the
+      # PR open for a look.
+      - name: Merge PR once the Vercel preview build passes
+        if: steps.pr.outputs.pull-request-number != '' && steps.pr.outputs.pull-request-operation != 'closed'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.pr.outputs.pull-request-number }}
+          SHA: ${{ steps.pr.outputs.pull-request-head-sha }}
+        run: |
+          for _ in $(seq 1 60); do
+            state=$(gh api "repos/$GITHUB_REPOSITORY/commits/$SHA/status" \
+              -q '[.statuses[] | select(.context == "Vercel") | .state][0] // "pending"')
+            case "$state" in
+              success)
+                gh pr merge "$PR" --squash --delete-branch --match-head-commit "$SHA"
+                exit 0 ;;
+              failure|error)
+                echo "::error::Vercel preview build of #$PR ended in '$state'; leaving the PR open."
+                exit 1 ;;
+            esac
+            sleep 20
+          done
+          echo "::error::Vercel preview build of #$PR still pending after 20 minutes; leaving the PR open."
+          exit 1

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
 import SessionPlayer from "@/components/SessionPlayer";
 import YoutubeSessionPlayer from "@/components/YoutubeSessionPlayer";
@@ -19,7 +19,7 @@ import {
   listAllSessions,
   relatedSessions,
 } from "@/lib/data";
-import { getVideoById, relatedVideos } from "@/lib/videoDb";
+import { duplicateTarget, getVideoById, relatedVideos, seoDescription } from "@/lib/videoDb";
 import { getFullTranscript } from "@/lib/transcriptChunks";
 import { slugifyTopic } from "@/lib/topics";
 import { getSessionDurationSeconds } from "@/lib/browseParams";
@@ -30,6 +30,7 @@ import JsonLd from "@/components/JsonLd";
 import {
   breadcrumbJsonLd,
   videoJsonLd,
+  cleanVideoTitle,
   videoMetaDescription,
   videoPageTitle,
   videoThumbnail,
@@ -73,7 +74,7 @@ function toSeoInput(video: UnifiedVideo) {
   return {
     id: video.id,
     title: video.title,
-    description: video.description,
+    description: seoDescription(video),
     speakers: video.speakers,
     eventName: video.eventName,
     orgName: video.orgName,
@@ -88,15 +89,15 @@ function speakerPath(name: string): string | undefined {
 }
 
 /** VideoObject + BreadcrumbList for a watch page. `event`/`org` are only
- * known for StreamETH-hosted sessions. */
-function watchJsonLd(video: UnifiedVideo, event?: Event, org?: Organization): JsonLdData[] {
+ * known for StreamETH-hosted sessions; `transcript` when the talk has one. */
+function watchJsonLd(video: UnifiedVideo, transcript: string | null, event?: Event, org?: Organization): JsonLdData[] {
   const orgPath = org ? `/${org.slug}` : video.orgSlug ? `/${video.orgSlug}` : undefined;
   const orgName = org?.name ?? video.orgName;
   const eventPath = event && org ? `/${org.slug}/${event.slug}` : undefined;
   const crumbs = [{ name: "Home", path: "/" }];
   if (orgPath && orgName) crumbs.push({ name: orgName, path: orgPath });
   if (event && eventPath) crumbs.push({ name: event.name, path: eventPath });
-  crumbs.push({ name: video.title, path: `/watch/${video.id}` });
+  crumbs.push({ name: cleanVideoTitle(video.title), path: `/watch/${video.id}` });
 
   return [
     videoJsonLd({
@@ -105,6 +106,7 @@ function watchJsonLd(video: UnifiedVideo, event?: Event, org?: Organization): Js
       coverImage: video.coverImage,
       durationSeconds: video.durationSeconds,
       contentUrl: video.contentUrl,
+      transcript,
       speakerPath,
       orgPath,
       event: event
@@ -152,7 +154,7 @@ export default async function WatchPage({
 
   return (
     <>
-      {video && <JsonLd data={watchJsonLd(video, event, org)} />}
+      {video && <JsonLd data={watchJsonLd(video, transcript, event, org)} />}
       <WatchLayout
         accentColor={event?.accentColor ?? org?.accentColor}
         orgName={org?.name}
@@ -197,12 +199,12 @@ export default async function WatchPage({
         topics={
           session.autoLabels &&
           session.autoLabels.length > 0 && (
-            <div className="flex flex-wrap gap-x-2">
+            <div className="flex flex-wrap gap-x-3 sm:gap-x-2">
               {session.autoLabels.map((topic) => (
                 <Link
                   key={topic}
                   href={`/topics/${slugifyTopic(topic)}`}
-                  className="rounded-sm font-medium text-accent hover:underline"
+                  className="rounded-sm py-1.5 font-medium text-accent hover:underline sm:py-0"
                 >
                   #{topic.replace(/\s+/g, "")}
                 </Link>
@@ -243,7 +245,11 @@ export default async function WatchPage({
 
 async function YoutubeWatchPage({ id }: { id: string }) {
   const video = getVideoById(id);
-  if (!video) notFound();
+  if (!video) {
+    const target = duplicateTarget(id);
+    if (target) permanentRedirect(target);
+    notFound();
+  }
 
   const videoId = id.slice("yt-".length);
   const related = relatedVideos(video, 12);
@@ -251,17 +257,19 @@ async function YoutubeWatchPage({ id }: { id: string }) {
 
   return (
     <>
-      <JsonLd data={watchJsonLd(video)} />
+      <JsonLd data={watchJsonLd(video, transcript)} />
       <WatchLayout
         orgName={video.orgName}
         orgSlug={video.orgSlug}
         crumb={video.eventName || undefined}
         speakerNames={video.speakers}
+        pinPlayer={video.format !== "short"}
         player={
           <YoutubeSessionPlayer
             videoId={videoId}
             title={video.title}
             poster={video.coverImage}
+            vertical={video.format === "short"}
             track={{
               source: "youtube",
               id: video.id,

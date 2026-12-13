@@ -8,6 +8,10 @@ import { DatabaseSync } from "node:sqlite";
 import { readFileSync, existsSync, unlinkSync } from "node:fs";
 import { join } from "node:path";
 import { cleanAutoLabels } from "../lib/autoLabels.mjs";
+import { videoFormat } from "../lib/videoFormat.mjs";
+import { speakersFromDescription } from "../lib/descriptionSpeakers.mjs";
+import { inCoverage } from "../lib/seasonCore.mjs";
+import { loadSeasonEvents } from "./seasonData.mjs";
 
 const DATA_DIR = join(process.cwd(), "data");
 const DB_PATH = join(DATA_DIR, "streameth.db");
@@ -295,13 +299,24 @@ db.exec(`
     topics TEXT NOT NULL DEFAULT '',
     has_transcript INTEGER NOT NULL DEFAULT 0,
     download_url TEXT,
-    content_url TEXT
+    content_url TEXT,
+    -- lib/videoFormat.mjs: 'short' | 'clip' | 'talk' | 'stream'
+    format TEXT NOT NULL,
+    -- The event page that plays it in its feed (/<channel>/<event>?v=<id>),
+    -- when the video belongs to a season event; else NULL and links fall
+    -- back to watch_url.
+    feed_url TEXT,
+    -- yt-dlp live_status for /streams entries: 'is_live' | 'is_upcoming' |
+    -- 'was_live' | NULL
+    live_status TEXT
   );
 
   CREATE INDEX idx_videos_org ON videos(org_id);
   CREATE INDEX idx_videos_event ON videos(event_id);
   CREATE INDEX idx_videos_published ON videos(published_at);
   CREATE INDEX idx_videos_duration ON videos(duration_seconds);
+  CREATE INDEX idx_videos_format ON videos(format);
+  CREATE INDEX idx_videos_org_slug_published ON videos(org_slug, published_at);
 
   -- Contentless (content=''): only the search index is stored, not a second
   -- copy of every column. Transcript text lives in Supabase's
@@ -330,13 +345,34 @@ const insertVideo = db.prepare(`
   INSERT INTO videos (
     id, source, title, description, org_id, org_name, org_slug, event_id,
     event_name, published_at, duration_seconds, cover_image, watch_url,
-    speakers, topics, has_transcript, download_url, content_url
-  ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    speakers, topics, has_transcript, download_url, content_url, format,
+    feed_url, live_status
+  ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
 `);
 const insertFts = db.prepare(`
   INSERT INTO videos_fts (rowid, title, description, speakers, topics, org_name, event_name)
   VALUES (?, ?, ?, ?, ?, ?, ?)
 `);
+
+// Season events by channel, to send each recording to the event page whose
+// feed it belongs to — same channel, uploaded within the event's coverage
+// window (lib/seasonCore.mjs). The newest matching edition wins.
+const seasonEventsByChannel = new Map();
+for (const event of loadSeasonEvents().events) {
+  if (!event.channelSlug || !event.href) continue;
+  const list = seasonEventsByChannel.get(event.channelSlug) ?? [];
+  list.push(event);
+  seasonEventsByChannel.set(event.channelSlug, list);
+}
+for (const list of seasonEventsByChannel.values()) list.sort((a, b) => b.from - a.from);
+let feedLinkedCount = 0;
+function feedUrlFor(channelSlug, publishedAt, id) {
+  if (!channelSlug || !publishedAt) return null;
+  const event = seasonEventsByChannel.get(channelSlug)?.find((e) => inCoverage(e, publishedAt));
+  if (!event) return null;
+  feedLinkedCount++;
+  return `${event.href}?v=${encodeURIComponent(id)}`;
+}
 
 let streamethCount = 0;
 const seenIds = new Set();
@@ -406,7 +442,10 @@ for (const s of sessions) {
     topicsDisplay,
     transcript ? 1 : 0,
     resolvedDownloadUrl(s),
-    resolvedContentUrl(s)
+    resolvedContentUrl(s),
+    videoFormat({ source: "streameth" }),
+    feedUrlFor(org?.slug ?? "", sessionStart(s), s._id),
+    null
   );
   insertFts.run(
     streamethRowid,
@@ -420,9 +459,82 @@ for (const s of sessions) {
   streamethCount++;
 }
 
+// meta.upload_date is "YYYYMMDD" — the only date a /shorts listing entry gets.
+function uploadDateMs(meta) {
+  const d = meta?.upload_date;
+  if (!d || !/^\d{8}$/.test(d)) return 0;
+  return Date.UTC(Number(d.slice(0, 4)), Number(d.slice(4, 6)) - 1, Number(d.slice(6, 8)));
+}
+
+const formatCounts = {};
 let youtubeCount = 0;
 let youtubeDupeCount = 0;
 let youtubeReuploadCount = 0;
+let youtubeCrossOrgCount = 0;
+
+// The same recording on another org's channel (the "devcon" YouTube channel
+// re-uploads Devcon 7 talks that are StreamETH sessions under devcon_7_sea):
+// an exact title and a duration within 30s. Its /watch/yt-<id> page split
+// search signals with the session's page, so it redirects there instead
+// (youtube_duplicates; app/watch/[id]/page.tsx).
+db.exec(`CREATE TABLE youtube_duplicates (id TEXT PRIMARY KEY, target TEXT NOT NULL)`);
+const insertDuplicate = db.prepare("INSERT OR IGNORE INTO youtube_duplicates (id, target) VALUES (?, ?)");
+const sessionsByExactTitle = new Map();
+for (const r of db.prepare("SELECT title, duration_seconds, watch_url FROM videos WHERE source = 'streameth'").all()) {
+  const t = normalizeTitle(r.title);
+  if (t.length < 20 || !r.duration_seconds) continue;
+  if (!sessionsByExactTitle.has(t)) sessionsByExactTitle.set(t, []);
+  sessionsByExactTitle.get(t).push(r);
+}
+function crossOrgSessionCopy(title, duration) {
+  if (!duration) return undefined;
+  return sessionsByExactTitle.get(normalizeTitle(title))?.find((r) => Math.abs(r.duration_seconds - duration) <= 30);
+}
+// The same talk uploaded twice as two YouTube videos (the "devcon" channel
+// has 2wRdNrWMcuc and B1oh1WrU-7g, Chainlink has 6jI8BAE-Nww and
+// IAQdM3TcYkI): two /watch/yt-<id> pages with one title split clicks and
+// links, and Google indexes neither well ("ticket crypto": 159 impressions
+// across the pair, 0 clicks). Same exact title and the same length (within
+// 2s for clips under 5 minutes, 30s otherwise) is one recording; the copy
+// with a transcript, else more views, else the first listed keeps the page
+// and the others redirect to it (youtube_duplicates).
+const sameRecording = (a, b) => Math.abs(a - b) <= (Math.min(a, b) < 300 ? 2 : 30);
+const youtubeCopyKeeper = new Map();
+{
+  const seen = new Set();
+  const byTitle = new Map();
+  for (const [channelSlug, videos] of Object.entries(youtubeVideosBySlug)) {
+    for (const v of videos) {
+      if (seen.has(v.videoId)) continue;
+      seen.add(v.videoId);
+      const duration = youtubeMetadata[v.videoId]?.duration ?? v.duration;
+      const title = normalizeTitle(v.title);
+      if (!duration || title.length < 20) continue;
+      if (isReuploadOfSession(channelSlug, v.title) || crossOrgSessionCopy(v.title, duration)) continue;
+      if (!byTitle.has(title)) byTitle.set(title, []);
+      byTitle.get(title).push({ videoId: v.videoId, duration });
+    }
+  }
+  const rank = (c) => [youtubeTranscripts[c.videoId] ? 1 : 0, youtubeMetadata[c.videoId]?.view_count ?? 0];
+  const better = (a, b) => {
+    const [ra, rb] = [rank(a), rank(b)];
+    return ra[0] !== rb[0] ? ra[0] > rb[0] : ra[1] > rb[1];
+  };
+  for (const copies of byTitle.values()) {
+    const clusters = [];
+    for (const c of copies) {
+      const cluster = clusters.find((k) => sameRecording(k[0].duration, c.duration));
+      if (cluster) cluster.push(c);
+      else clusters.push([c]);
+    }
+    for (const cluster of clusters) {
+      if (cluster.length < 2) continue;
+      const keeper = cluster.reduce((best, c) => (better(c, best) ? c : best));
+      for (const c of cluster) if (c !== keeper) youtubeCopyKeeper.set(c.videoId, keeper.videoId);
+    }
+  }
+}
+let youtubeSameTalkCount = 0;
 // The same video occasionally turns up under more than one discovered
 // channel slug (shared/cross-posted uploads) — keep the first occurrence.
 const seenVideoIds = new Set();
@@ -438,16 +550,40 @@ for (const [channelSlug, videos] of Object.entries(youtubeVideosBySlug)) {
       youtubeReuploadCount++;
       continue;
     }
+    const copyOf = crossOrgSessionCopy(v.title, youtubeMetadata[v.videoId]?.duration ?? v.duration);
+    if (copyOf) {
+      insertDuplicate.run(`yt-${v.videoId}`, copyOf.watch_url);
+      seenVideoIds.add(v.videoId);
+      youtubeCrossOrgCount++;
+      continue;
+    }
+    const keeper = youtubeCopyKeeper.get(v.videoId);
+    if (keeper) {
+      insertDuplicate.run(`yt-${v.videoId}`, `/watch/yt-${keeper}`);
+      seenVideoIds.add(v.videoId);
+      youtubeSameTalkCount++;
+      continue;
+    }
     seenVideoIds.add(v.videoId);
     const meta = youtubeMetadata[v.videoId];
     const transcript = youtubeTranscripts[v.videoId] ?? "";
-    const publishedAt = v.publishedAt ? new Date(v.publishedAt).getTime() : 0;
+    const publishedAt = v.publishedAt ? new Date(v.publishedAt).getTime() : uploadDateMs(meta);
     const id = `yt-${v.videoId}`;
     const description = meta?.description || v.description || "";
-    const duration = meta?.duration ?? null;
+    const duration = meta?.duration ?? v.duration ?? null;
+    const format = videoFormat({
+      source: "youtube",
+      tab: v.tab,
+      liveStatus: v.liveStatus,
+      durationSeconds: duration,
+    });
+    formatCounts[format] = (formatCounts[format] ?? 0) + 1;
     const topics = [...(meta?.tags ?? []), ...(meta?.categories ?? [])].join(", ");
     const descriptionSearchText = [description, entry?.location].filter(Boolean).join(" ");
-    const speakerNames = (youtubeSpeakersBySlug[channelSlug]?.[v.videoId] ?? []).join(", ");
+    // Known speakers matched in the title first; otherwise the names the
+    // description lists under a "Speakers:"/"Panelists:" label.
+    const matchedSpeakers = youtubeSpeakersBySlug[channelSlug]?.[v.videoId] ?? [];
+    const speakerNames = (matchedSpeakers.length ? matchedSpeakers : speakersFromDescription(description)).join(", ");
 
     const { lastInsertRowid: youtubeRowid } = insertVideo.run(
       id,
@@ -467,7 +603,10 @@ for (const [channelSlug, videos] of Object.entries(youtubeVideosBySlug)) {
       topics,
       transcript ? 1 : 0,
       null,
-      null
+      null,
+      format,
+      feedUrlFor(channelSlug, publishedAt, id),
+      v.liveStatus ?? null
     );
     insertFts.run(youtubeRowid, v.title ?? "", descriptionSearchText, speakerNames, topics, orgName, "");
     youtubeCount++;
@@ -480,6 +619,12 @@ db.close();
 console.log(`Built ${DB_PATH}`);
 console.log(`  streameth videos: ${streamethCount}`);
 console.log(
-  `  youtube videos:   ${youtubeCount} (skipped ${youtubeDupeCount} cross-channel dupes, ${youtubeReuploadCount} re-uploads of a StreamETH session)`
+  `  youtube videos:   ${youtubeCount} (skipped ${youtubeDupeCount} cross-channel dupes, ${youtubeReuploadCount} re-uploads of a StreamETH session, ${youtubeCrossOrgCount} copies of another org's session, ${youtubeSameTalkCount} second uploads of the same talk)`
 );
 console.log(`  total:            ${streamethCount + youtubeCount}`);
+console.log(`  in an event feed: ${feedLinkedCount}`);
+console.log(
+  `  youtube formats:  ${Object.entries(formatCounts)
+    .map(([f, n]) => `${n} ${f}`)
+    .join(", ")}`
+);

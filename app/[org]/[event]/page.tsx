@@ -1,34 +1,35 @@
-import Link from "next/link";
-import PageHero, { HeroLink } from "@/components/PageHero";
-import SectionHeader from "@/components/SectionHeader";
-import type { CSSProperties } from "react";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
-import VideoCard from "@/components/VideoCard";
-import YoutubeVideoCard from "@/components/YoutubeVideoCard";
-import {
-  getOrganization,
-  getEvent,
-  getOrgForEvent,
-  listAllEvents,
-  listSessionsForEvent,
-  listStagesForEvent,
-} from "@/lib/data";
-import { getDirectoryEntry } from "@/lib/directory";
-import {
-  findMatchingEventName,
-  getYoutubeVideosForChannel,
-  groupVideosByInferredEvent,
-} from "@/lib/youtube";
-import {
-  getOrphanSessionsForOrg,
-  groupSessionsByInferredEvent,
-} from "@/lib/orphanSessions";
-import { accentStyle, formatDateShort } from "@/lib/format";
+import { getOrgForEvent, listAllEvents } from "@/lib/data";
 import { buildMetadata } from "@/lib/social";
-import { breadcrumbJsonLd, eventJsonLd, itemListJsonLd, truncate } from "@/lib/seo";
+import { breadcrumbJsonLd, eventJsonLd, truncate } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
-import type { Session, Stage } from "@/lib/types";
+import type { VideoFormat } from "@/lib/videoDb";
+import EventCoverage, { parseEventTab, parseVideoLength } from "@/components/EventCoverage";
+import {
+  eventCover,
+  eventFormatCounts,
+  formatEventDates,
+  getSeasonEventByPath,
+  relatedEvents,
+  requestTime,
+  searchName,
+  statusOf,
+} from "@/lib/season";
+import { getInferredEventGroup } from "@/lib/youtube";
+import Link from "next/link";
+import SectionHeader from "@/components/SectionHeader";
+
+/** "12 talks and 3 livestreams" — what's there to watch, for titles and
+ * descriptions. */
+function watchSummary(counts: Record<VideoFormat, number>): string | undefined {
+  const parts: string[] = [];
+  const talks = counts.talk + counts.clip;
+  if (talks > 0) parts.push(`${talks} ${talks === 1 ? "talk" : "talks"}`);
+  if (counts.stream > 0) parts.push(`${counts.stream} ${counts.stream === 1 ? "livestream" : "livestreams"}`);
+  if (parts.length === 0 && counts.short > 0) parts.push(`${counts.short} ${counts.short === 1 ? "Short" : "Shorts"}`);
+  return parts.length > 0 ? parts.join(" and ") : undefined;
+}
 
 export function generateStaticParams() {
   return listAllEvents()
@@ -45,186 +46,165 @@ export async function generateMetadata({
   params: Promise<{ org: string; event: string }>;
 }): Promise<Metadata> {
   const { org: orgSlug, event: eventSlug } = await params;
-  const event = getEvent(eventSlug);
+  const event = getSeasonEventByPath(orgSlug, eventSlug);
   if (!event) return {};
-  const count = listSessionsForEvent(event._id).length;
-  return buildMetadata({
-    title: `${event.name} — StreamETH`,
-    description: truncate(
-      event.description ||
-        `${count} recorded ${count === 1 ? "talk" : "talks"} from ${event.name}${event.location ? ` in ${event.location}` : ""}.`,
-      200
-    ),
-    image: event.eventCover ?? event.banner ?? event.logo,
-    path: `/${orgSlug}/${event.slug}`,
-  });
+  const path = event.href ?? `/${orgSlug}/${eventSlug}`;
+  const where = `${formatEventDates(event)}${event.city ? ` in ${event.city}` : ""}`;
+  const status = statusOf(event);
+  const title = searchName(event);
+  const endedSummary = event.videoIds || status === "live" || status === "upcoming" ? undefined : watchSummary(eventFormatCounts(event));
+  let meta: Metadata;
+  if (event.videoIds) {
+    // "Pragma (ETHGlobal) — 2026 — StreamETH" (13 impressions at position
+    // 6.7, 0 clicks) doesn't say there's anything to watch; lead with it.
+    const counts = eventFormatCounts(event);
+    const count = counts.talk + counts.clip + counts.short + counts.stream;
+    const summary = watchSummary(counts);
+    meta = buildMetadata({
+      title: summary ? `${title}: ${summary} — StreamETH` : `${title} — StreamETH`,
+      description: truncate(
+        event.description ||
+          `Watch ${summary ?? `${count} ${count === 1 ? "recording" : "recordings"}`} from ${event.name}, ${where}, with speakers and topics.`,
+        200
+      ),
+      image: eventCover(event) ?? undefined,
+      path,
+    });
+  } else if (status === "past" || (status === "recent" && endedSummary)) {
+    // Once it's over, nobody is looking for live coverage any more
+    // (TOKEN2049 Singapore 2026: 14 impressions at position 4.5, 0 clicks;
+    // Stable Summit IV London, ended Nov 13: "stable summit london" 37
+    // impressions at position 3.6, 0 clicks); say what the archive holds.
+    const summary = endedSummary;
+    meta = buildMetadata({
+      title: summary ? `${title}: ${summary} — StreamETH` : `${title} talks & recordings — StreamETH`,
+      description: truncate(
+        `Watch ${summary ?? "the talks"} from ${event.name}, ${where}, with speakers and topics.`,
+        200
+      ),
+      image: eventCover(event) ?? undefined,
+      path,
+    });
+  } else if (status === "upcoming") {
+    // "EthCC [10] Cannes 2027 — live coverage on StreamETH" (137 impressions
+    // at position 5.9, 0 clicks) didn't answer when it is; lead with the
+    // dates, which is what people search an upcoming event for.
+    const dates = formatEventDates(event).replace(/, (\d{4})$/, (m, year) => (title.includes(year) ? "" : m));
+    meta = buildMetadata({
+      title: `${title} (${dates}): livestream & talks — StreamETH`,
+      description: truncate(
+        `${event.name} runs ${where}. Watch the livestream here as it happens, then every talk with transcripts and speakers.`,
+        200
+      ),
+      path,
+    });
+  } else {
+    meta = buildMetadata({
+      title: `${title} — live coverage on StreamETH`,
+      description: truncate(`${event.name}, ${where}: talks, streams, Shorts and reporting as it happens.`, 200),
+      path,
+    });
+  }
+  // Feed readers find the event's RSS feed from the page.
+  return {
+    ...meta,
+    alternates: { canonical: path, types: { "application/rss+xml": `${path}/feed.xml` } },
+  };
 }
 
+/** Every event's coverage page — calendar events and archive events alike.
+ * Rendered per request, since what's live changes by the minute
+ * (searchParams makes it dynamic; ?now= previews in development). */
 export default async function EventPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ org: string; event: string }>;
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const { org: orgSlug, event: eventSlug } = await params;
-  const org = getOrganization(orgSlug);
-  const event = getEvent(eventSlug);
-  if (!org || !event || event.organizationId !== org._id) notFound();
-
-  const sessions = listSessionsForEvent(event._id);
-  const stages = listStagesForEvent(event._id);
-
-  const stageById = new Map(stages.map((s) => [s._id, s]));
-  const groups = new Map<string, Session[]>();
-  for (const session of sessions) {
-    const key = stageById.has(session.stageId) ? session.stageId : "__other";
-    const list = groups.get(key) ?? [];
-    list.push(session);
-    groups.set(key, list);
-  }
-  const orderedStages: (Stage | { _id: "__other"; name: "Other sessions" })[] =
-    [...stages.filter((s) => groups.has(s._id))];
-  if (groups.has("__other")) orderedStages.push({ _id: "__other", name: "Other sessions" });
-
-  const directoryEntry = getDirectoryEntry(org.slug);
-  const youtubeGroups = directoryEntry
-    ? groupVideosByInferredEvent(getYoutubeVideosForChannel(directoryEntry.slug), directoryEntry.slug)
-    : [];
-  const matchedYoutubeGroup = youtubeGroups.find(
-    (g) => findMatchingEventName(g.label, [event.name]) === event.name
-  );
-
-  const orphanSessionGroups = groupSessionsByInferredEvent(
-    getOrphanSessionsForOrg(org._id),
-    org.slug,
-    org.name
-  );
-  const matchedOrphanGroup = orphanSessionGroups.find(
-    (g) => findMatchingEventName(g.label, [event.name]) === event.name
-  );
-  if (matchedOrphanGroup) {
-    const key = stageById.has(matchedOrphanGroup.sessions[0]?.stageId ?? "")
-      ? matchedOrphanGroup.sessions[0].stageId
-      : "__other";
-    const list = groups.get(key) ?? [];
-    groups.set(key, [...list, ...matchedOrphanGroup.sessions]);
-    if (key === "__other" && !orderedStages.some((s) => s._id === "__other")) {
-      orderedStages.push({ _id: "__other", name: "Other sessions" });
+  const event = getSeasonEventByPath(orgSlug, eventSlug);
+  if (!event) {
+    // A YouTube year group without a coverage page lives at /<org>/y/<slug>;
+    // its bare /<org>/<slug> form (e.g. /devconnect/devconnect-2026) gets
+    // search impressions, so send it there instead of a 404.
+    if (getInferredEventGroup(orgSlug, eventSlug)) {
+      permanentRedirect(`/${orgSlug}/y/${encodeURIComponent(eventSlug)}`);
     }
+    notFound();
   }
-
-  const totalVideoCount =
-    sessions.length +
-    (matchedYoutubeGroup?.videos.length ?? 0) +
-    (matchedOrphanGroup?.sessions.length ?? 0);
-
-  const visibleStages = orderedStages.filter((stage) => (groups.get(stage._id)?.length ?? 0) > 0);
-  const stageAnchor = (id: string) => `stage-${id}`;
+  const query = await searchParams;
+  const path = event.href ?? `/${orgSlug}/${eventSlug}`;
 
   return (
-    <div
-      style={accentStyle(event.accentColor ?? org.accentColor) as CSSProperties | undefined}
-      className="flex flex-1 flex-col"
-    >
+    <>
       <JsonLd
         data={[
           eventJsonLd({
             name: event.name,
-            path: `/${org.slug}/${event.slug}`,
-            description: event.description,
-            start: event.start || undefined,
-            end: event.end || undefined,
-            location: event.location || undefined,
-            image: event.eventCover ?? event.banner ?? event.logo,
-            organizer: { name: org.name, path: `/${org.slug}` },
+            path,
+            description: event.description ?? undefined,
+            start: event.start,
+            end: event.end,
+            location: event.city ?? undefined,
+            image: eventCover(event) ?? undefined,
+            organizer: event.channelName && event.channelHref ? { name: event.channelName, path: event.channelHref } : undefined,
           }),
-          itemListJsonLd(
-            `Talks from ${event.name}`,
-            sessions.map((s) => `/watch/${s._id}`)
-          ),
           breadcrumbJsonLd([
             { name: "Home", path: "/" },
-            { name: org.name, path: `/${org.slug}` },
-            { name: event.name, path: `/${org.slug}/${event.slug}` },
+            ...(event.channelName && event.channelHref ? [{ name: event.channelName, path: event.channelHref }] : []),
+            { name: event.name, path },
           ]),
         ]}
       />
-      <PageHero
-        back={{ href: `/${org.slug}`, label: org.name }}
-        title={event.name}
-        meta={
-          <span className="flex flex-wrap gap-x-4 gap-y-1">
-            {event.start && <span className="font-medium text-ink">{formatDateShort(event.start)}</span>}
-            {event.location && <span>{event.location}</span>}
-            <span>
-              {totalVideoCount.toLocaleString()} {totalVideoCount === 1 ? "video" : "videos"}
-            </span>
-          </span>
-        }
-        description={event.description}
-        actions={
-          visibleStages.length > 1 &&
-          visibleStages.map((stage) => (
-            <HeroLink key={stage._id} href={`#${stageAnchor(stage._id)}`}>
-              {stage.name}
-            </HeroLink>
-          ))
-        }
+      <EventCoverage
+        event={event}
+        now={requestTime(query.now)}
+        tab={parseEventTab(query.tab)}
+        length={parseVideoLength(query.length)}
+        day={typeof query.day === "string" ? query.day : undefined}
+        playing={typeof query.v === "string" ? query.v : undefined}
       />
+      <RelatedEvents event={event} />
+    </>
+  );
+}
 
-      <div className="flex flex-1 flex-col gap-10 px-4 py-6 sm:px-6">
-        {totalVideoCount === 0 ? (
-          <div className="flex flex-col items-center gap-3 rounded-2xl bg-panel px-6 py-14 text-center ring-1 ring-line">
-            <p className="text-lg font-bold tracking-[-0.01em] text-ink">No public videos yet</p>
-            <p className="max-w-md text-sm text-ink-dim">
-              Nothing from {event.name} has been published. Other {org.name} events may have
-              recordings.
-            </p>
-            <Link
-              href={`/${org.slug}`}
-              className="mt-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-accent-ink transition-opacity hover:opacity-90"
-            >
-              See all {org.name} events
-            </Link>
-          </div>
-        ) : (
-          <>
-            {matchedYoutubeGroup && (
-              <div className="flex flex-col gap-5">
-                <SectionHeader
-                  title={`From ${directoryEntry?.name ?? org.name}'s YouTube channel`}
-                  detail={`${matchedYoutubeGroup.videos.length} videos`}
-                />
-                <div className="grid grid-cols-1 gap-x-4 gap-y-10 min-[560px]:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
-                  {matchedYoutubeGroup.videos.map((v) => (
-                    <YoutubeVideoCard
-                      key={v.videoId}
-                      video={v}
-                      orgSlug={org.slug}
-                      groupSlug={matchedYoutubeGroup.slug}
-                    />
-                  ))}
-                </div>
-              </div>
-            )}
-            {visibleStages.map((stage) => {
-              const stageSessions = groups.get(stage._id) ?? [];
-              return (
-                <div key={stage._id} id={stageAnchor(stage._id)} className="flex scroll-mt-24 flex-col gap-5">
-                  <SectionHeader
-                    title={stage.name}
-                    detail={`${stageSessions.length} ${stageSessions.length === 1 ? "talk" : "talks"}`}
-                  />
-                  <div className="grid grid-cols-1 gap-x-4 gap-y-10 min-[560px]:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
-                    {stageSessions.map((s) => (
-                      <VideoCard key={s._id} session={s} event={event} org={org} />
-                    ))}
-                  </div>
-                </div>
-              );
-            })}
-          </>
-        )}
-      </div>
-    </div>
+/** Links to the channel's other editions and to events in the same city
+ * that week, so crawlers and readers can move between them. */
+function RelatedEvents({ event }: { event: NonNullable<ReturnType<typeof getSeasonEventByPath>> }) {
+  const { editions, nearby } = relatedEvents(event);
+  if (editions.length === 0 && nearby.length === 0) return null;
+  const list = (events: typeof editions) => (
+    <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+      {events.map((e) => (
+        <li key={e.key}>
+          <Link href={e.href!} className="hover:underline">
+            {e.name}
+          </Link>
+          <span className="text-sm text-neutral-500">
+            {" "}
+            · {formatEventDates(e)}
+            {e.city ? ` · ${e.city}` : ""}
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+  return (
+    <section className="mx-auto mt-10 max-w-6xl px-4 pb-10">
+      {nearby.length > 0 && (
+        <div className="mb-8">
+          <SectionHeader title={`Also in ${event.city}`} />
+          {list(nearby)}
+        </div>
+      )}
+      {editions.length > 0 && (
+        <div>
+          <SectionHeader title={`More from ${event.channelName ?? "this channel"}`} href={event.channelHref ?? undefined} />
+          {list(editions)}
+        </div>
+      )}
+    </section>
   );
 }

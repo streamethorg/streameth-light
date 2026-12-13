@@ -186,6 +186,10 @@ Every video should be indexable by Google and quotable by AI answer engines:
 - `pnpm build` runs `scripts/check-seo.mjs` afterwards and fails if any watch
   page or sitemap entry is missing what indexing needs.
 
+Set `NEXT_PUBLIC_GA_ID` (a GA4 measurement ID, `G-…`) to load Google
+Analytics on every page; it's inlined at build time, so redeploy after
+changing it.
+
 Set `NEXT_PUBLIC_SITE_URL` to the production domain if it differs from Vercel's
 production URL — canonical URLs, sitemaps and JSON-LD are built from it. Set
 `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` to verify the site in
@@ -201,10 +205,10 @@ pnpm dev
 
 ## Deploy
 
-Deployed on Vercel. `data/*.json` is committed to git, so the video archive
-itself needs no environment variables or database — `data/streameth.db` is
-rebuilt from it during `pnpm build`. Accounts need the env vars above set in the
-Vercel project.
+Deployed on Vercel, with Vercel Web Analytics and Speed Insights (enable both
+in the Vercel project). `data/*.json` is committed to git, so the video archive
+itself needs no database — `data/streameth.db` is rebuilt from it during
+`pnpm build`. Accounts need the env vars above set in the Vercel project.
 
 ## License
 

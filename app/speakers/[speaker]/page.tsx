@@ -1,17 +1,57 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
 import VideoCard from "@/components/VideoCard";
+import UnifiedVideoCard from "@/components/UnifiedVideoCard";
 import Avatar from "@/components/Avatar";
 import PageHero, { HeroLink } from "@/components/PageHero";
 import SectionHeader from "@/components/SectionHeader";
-import { listSpeakers, getSpeakerBySlug, getSpeakerSessions } from "@/lib/people";
-import { getEventById, getOrgForEvent } from "@/lib/data";
+import { listSpeakers, getSpeakerBySlug, getSpeakerSessions, mergedSpeakerSlug } from "@/lib/people";
+import { getEventById, getOrgForSession } from "@/lib/data";
+import { getVideosByIds, type UnifiedVideo } from "@/lib/videoDb";
 import { buildMetadata } from "@/lib/social";
-import { speakerJsonLd, truncate } from "@/lib/seo";
+import { cleanVideoTitle, joinNames, speakerJsonLd, truncate } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
+import { dedupeVenues, speakerOrg } from "@/lib/speakerCore.mjs";
 
 export function generateStaticParams() {
   return listSpeakers().map((sp) => ({ speaker: sp.slug }));
+}
+
+const TITLE_MAX = 70;
+
+/** Their YouTube uploads, newest first. */
+function speakerVideos(videoIds: string[]): UnifiedVideo[] {
+  return getVideosByIds(videoIds).sort((a, b) => b.publishedAt - a.publishedAt);
+}
+
+/** One talk: "Name: <talk> — <venue>", since the talk says more than "1 talk"
+ * (/speakers/alina-chan: 106 impressions, 0 clicks). More: "Name: N talks at
+ * <venues>". Drops the venue, then truncates, to stay near 70 characters.
+ * "Name (Org)" when it fits: a name alone matched people searching for
+ * namesakes (alina-chan 189 impressions at 9.1, 0 clicks; 10 more speaker
+ * pages in the top 10 with 0 clicks). */
+function speakerPageTitle(name: string, talkTitles: string[], venues: string[], org?: string): string {
+  if (org) {
+    const withOrg = speakerPageTitle(`${name} (${org})`, talkTitles, venues);
+    const plain = speakerPageTitle(name, talkTitles, venues);
+    const generic = (t: string) => t.endsWith("…") || t.includes("Ethereum conference");
+    if (withOrg.length <= TITLE_MAX && (!generic(withOrg) || generic(plain))) return withOrg;
+    return plain;
+  }
+  if (talkTitles.length === 1) {
+    const talk = cleanVideoTitle(talkTitles[0]).trim();
+    if (talk && talk.toLowerCase() !== name.toLowerCase()) {
+      const withVenue = venues[0] ? `${name}: ${talk} — ${venues[0]}` : "";
+      if (withVenue && withVenue.length <= TITLE_MAX) return withVenue;
+      return truncate(`${name}: ${talk}`, TITLE_MAX);
+    }
+  }
+  const talks = talkTitles.length === 1 ? "talk" : "talks";
+  if (venues.length > 0) {
+    const t = `${name}: ${talkTitles.length} ${talks} at ${joinNames(venues, 2)}`;
+    if (t.length <= TITLE_MAX) return t;
+  }
+  return `${name}: ${talkTitles.length} Ethereum conference ${talks} — StreamETH`;
 }
 
 export async function generateMetadata({
@@ -22,11 +62,31 @@ export async function generateMetadata({
   const { speaker: slug } = await params;
   const speaker = getSpeakerBySlug(slug);
   if (!speaker) return {};
+  // The bio alone (e.g. /speakers/vlad-zamfir: 193 impressions, 0 clicks)
+  // doesn't say there are talks to watch here; lead with the talks and where.
+  // Sessions whose event record is gone still name their organizer (Vlad
+  // Zamfir's and Alina Chan's Devcon 7 talks), instead of "Ethereum conferences".
+  const sessions = getSpeakerSessions(speaker);
+  const videos = speakerVideos(speaker.videoIds);
+  const count = sessions.length + videos.length;
+  const talks = count === 1 ? "talk" : "talks";
+  const venues = dedupeVenues([
+    ...new Set(
+      sessions
+        .map((s) => {
+          const event = getEventById(s.eventId);
+          return event?.name ?? getOrgForSession(s, event)?.name;
+        })
+        .concat(videos.map((v) => v.orgName))
+        .filter((name): name is string => Boolean(name))
+    ),
+  ]);
+  const org = speakerOrg(speaker.company, speaker.bio);
+  const at = venues.length > 0 ? ` at ${joinNames(venues, 3)}` : " at Ethereum conferences";
   return buildMetadata({
-    title: `${speaker.name} — Talks — StreamETH`,
+    title: speakerPageTitle(speaker.name, [...sessions.map((s) => s.name ?? ""), ...videos.map((v) => v.title)], venues, org),
     description: truncate(
-      speaker.bio ||
-        `${speaker.sessionIds.length} ${speaker.sessionIds.length === 1 ? "talk" : "talks"} by ${speaker.name}${speaker.company ? ` (${speaker.company})` : ""} at Ethereum conferences.`,
+      `Watch ${count} ${talks} by ${speaker.name}${org ? ` (${org})` : ""}${at}.${speaker.bio ? ` ${speaker.bio}` : ""}`,
       200
     ),
     image: speaker.photo,
@@ -42,9 +102,15 @@ export default async function SpeakerPage({
 }) {
   const { speaker: slug } = await params;
   const speaker = getSpeakerBySlug(slug);
-  if (!speaker) notFound();
+  if (!speaker) {
+    const merged = mergedSpeakerSlug(slug);
+    if (merged) permanentRedirect(`/speakers/${merged}`);
+    notFound();
+  }
 
   const sessions = getSpeakerSessions(speaker);
+  const videos = speakerVideos(speaker.videoIds);
+  const count = sessions.length + videos.length;
   const twitterHandle = speaker.twitter?.trim().replace(/^@/, "");
 
   return (
@@ -73,7 +139,7 @@ export default async function SpeakerPage({
           <span className="flex flex-wrap gap-x-4 gap-y-1">
             {speaker.company && <span className="font-medium text-ink">{speaker.company}</span>}
             <span>
-              {sessions.length} {sessions.length === 1 ? "talk" : "talks"}
+              {count} {count === 1 ? "talk" : "talks"}
             </span>
           </span>
         }
@@ -81,13 +147,16 @@ export default async function SpeakerPage({
         actions={twitterHandle && <HeroLink href={`https://x.com/${twitterHandle}`}>@{twitterHandle}</HeroLink>}
       />
 
-      <div className="flex flex-1 flex-col gap-6 px-4 py-6 sm:px-6">
+      <div className="flex flex-1 flex-col gap-6 px-4 py-6 sm:px-8">
         <SectionHeader title="Talks" />
         <div className="grid grid-cols-1 gap-x-4 gap-y-10 min-[560px]:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
           {sessions.map((s) => {
             const event = getEventById(s.eventId);
-            return <VideoCard key={s._id} session={s} event={event} org={getOrgForEvent(event)} />;
+            return <VideoCard key={s._id} session={s} event={event} org={getOrgForSession(s, event)} />;
           })}
+          {videos.map((v) => (
+            <UnifiedVideoCard key={v.id} video={v} />
+          ))}
         </div>
       </div>
     </div>
