@@ -1,0 +1,62 @@
+/** Which talks of a course a viewer has finished, kept in localStorage per
+ * course and read via useSyncExternalStore (see components/CoursePlayer.tsx).
+ * Plain module, so the audio player can mark a talk done even after the
+ * viewer has left the course page. */
+
+const KEY_PREFIX = "streameth:course:";
+const CHANGE_EVENT = "streameth:course-progress";
+const EMPTY = "[]";
+
+function key(slug: string) {
+  return `${KEY_PREFIX}${slug}`;
+}
+
+/** The raw stored value (a JSON array of video ids); a string so
+ * useSyncExternalStore can compare snapshots cheaply. */
+export function readProgressRaw(slug: string): string {
+  try {
+    return window.localStorage.getItem(key(slug)) ?? EMPTY;
+  } catch {
+    return EMPTY;
+  }
+}
+
+export function parseProgress(raw: string): Set<string> {
+  try {
+    const ids: unknown = JSON.parse(raw);
+    return new Set(Array.isArray(ids) ? ids.filter((id): id is string => typeof id === "string") : []);
+  } catch {
+    return new Set();
+  }
+}
+
+export function subscribeProgress(onChange: () => void) {
+  window.addEventListener("storage", onChange);
+  window.addEventListener(CHANGE_EVENT, onChange);
+  return () => {
+    window.removeEventListener("storage", onChange);
+    window.removeEventListener(CHANGE_EVENT, onChange);
+  };
+}
+
+export function setTalkDone(slug: string, videoId: string, done: boolean) {
+  const ids = parseProgress(readProgressRaw(slug));
+  if (ids.has(videoId) === done) return;
+  if (done) ids.add(videoId);
+  else ids.delete(videoId);
+  try {
+    window.localStorage.setItem(key(slug), JSON.stringify([...ids]));
+  } catch {
+    // Storage unavailable: progress lasts for this page view only.
+  }
+  window.dispatchEvent(new Event(CHANGE_EVENT));
+}
+
+export function resetProgress(slug: string) {
+  try {
+    window.localStorage.removeItem(key(slug));
+  } catch {
+    // Nothing stored.
+  }
+  window.dispatchEvent(new Event(CHANGE_EVENT));
+}

@@ -7,6 +7,7 @@ import { getYoutubeVideosForChannel, groupVideosByInferredEvent } from "@/lib/yo
 import { listSpeakers } from "@/lib/people";
 import { listCoverageEvents, statusOf, youtubeGroupHref } from "@/lib/season";
 import { listPublishedForSitemap } from "@/lib/stories";
+import { COURSES, COURSES_UPDATED } from "@/lib/courses";
 import { listTopics } from "@/lib/topics";
 import { absoluteUrl, xmlEscape } from "@/lib/seo";
 
@@ -15,7 +16,7 @@ import { absoluteUrl, xmlEscape } from "@/lib/seo";
 export const revalidate = 3600;
 
 /** Every browsable non-video page: channels, event coverage pages, stories
- * and reporters, speakers and topics. Watch pages are in the video sitemaps
+ * and reporters, speakers, topics and courses. Watch pages are in the video sitemaps
  * (app/watch/sitemap.ts). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: MetadataRoute.Sitemap = [];
@@ -25,6 +26,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   add("/", { changeFrequency: "daily", priority: 1 });
   for (const path of ["/events", "/stories", "/speakers", "/topics"]) {
     add(path, { changeFrequency: "daily", priority: 0.8 });
+  }
+  const coursesUpdated = new Date(COURSES_UPDATED);
+  add("/courses", { changeFrequency: "monthly", priority: 0.8, lastModified: coursesUpdated });
+  for (const course of COURSES) {
+    add(`/courses/${course.slug}`, { changeFrequency: "monthly", priority: 0.7, lastModified: coursesUpdated });
   }
 
   for (const entry of getDirectory()) {

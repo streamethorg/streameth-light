@@ -42,6 +42,13 @@ interface YoutubeTrack {
 
 export type PodcastTrack = StreamethTrack | YoutubeTrack;
 
+/** Tracks to play in order after the requested one (e.g. a course), and what
+ * to do as each one finishes. */
+export interface PodcastQueue {
+  tracks: PodcastTrack[];
+  onFinished?: (track: PodcastTrack) => void;
+}
+
 // Listen mode always starts with sound: Plyr's shared localStorage would
 // otherwise carry over a mute or zero volume from any inline video player.
 const LISTEN_PLYR_OPTIONS: PlyrOptions = {
@@ -74,7 +81,9 @@ interface PodcastPlayerState {
   error: string | null;
   currentTime: number;
   duration: number;
-  playTrack: (track: PodcastTrack, startAt?: number) => void;
+  /** Starts a track. With a queue, the track after it in `queue.tracks`
+   * starts when it ends; without one, any earlier queue is dropped. */
+  playTrack: (track: PodcastTrack, startAt?: number, queue?: PodcastQueue) => void;
   /** Loads a YouTube video into the Listen player ahead of time (when it
    * isn't busy), so a later Listen tap can start it synchronously — inside
    * the tap, which Safari and iOS require for sound. */
@@ -112,6 +121,9 @@ export default function PodcastPlayerProvider({ children }: { children: React.Re
   const startTimerRef = useRef<number | undefined>(undefined);
   // Watch analytics for whatever track is loaded (mode "audio").
   const viewsRef = useRef<ViewTracker | null>(null);
+  const queueRef = useRef<PodcastQueue | null>(null);
+  // Set below once playTrack exists; the media "ended" handlers call it.
+  const endedRef = useRef<() => void>(() => {});
 
   const awaitStart = useCallback(() => {
     window.clearTimeout(startTimerRef.current);
@@ -172,7 +184,9 @@ export default function PodcastPlayerProvider({ children }: { children: React.Re
           viewsRef.current?.paused();
         });
         plyr.on("ended", () => {
-          if (isActive()) viewsRef.current?.paused();
+          if (!isActive()) return;
+          viewsRef.current?.paused();
+          endedRef.current();
         });
         plyr.on("timeupdate", () => {
           if (!isActive()) return;
@@ -196,7 +210,8 @@ export default function PodcastPlayerProvider({ children }: { children: React.Re
   );
 
   const playTrack = useCallback(
-    (next: PodcastTrack, startAt?: number) => {
+    (next: PodcastTrack, startAt?: number, queue?: PodcastQueue) => {
+      queueRef.current = queue ?? null;
       trackRef.current = next;
       setTrack(next);
       setError(null);
@@ -230,6 +245,20 @@ export default function PodcastPlayerProvider({ children }: { children: React.Re
     },
     [awaitStart, loadYoutube]
   );
+
+  // Marks the finished track done and moves on to the next one in the queue.
+  useEffect(() => {
+    endedRef.current = () => {
+      const queue = queueRef.current;
+      const finished = trackRef.current;
+      if (!queue || !finished) return;
+      queue.onFinished?.(finished);
+      const i = queue.tracks.findIndex((t) => t.id === finished.id);
+      const next = i >= 0 ? queue.tracks[i + 1] : undefined;
+      if (next) playTrack(next, 0, queue);
+      else queueRef.current = null;
+    };
+  }, [playTrack]);
 
   const togglePlay = useCallback(() => {
     if (track?.source === "youtube") {
@@ -268,6 +297,7 @@ export default function PodcastPlayerProvider({ children }: { children: React.Re
     window.clearTimeout(startTimerRef.current);
     videoRef.current?.pause();
     ytRef.current?.plyr?.pause();
+    queueRef.current = null;
     trackRef.current = null;
     setTrack(null);
     setPlaying(false);
@@ -342,17 +372,22 @@ export default function PodcastPlayerProvider({ children }: { children: React.Re
     const onDuration = () => {
       if (track?.source === "streameth") setDuration(video.duration || 0);
     };
+    const onEnded = () => {
+      if (track?.source === "streameth") endedRef.current();
+    };
     video.addEventListener("playing", onPlay);
     video.addEventListener("error", onError);
     video.addEventListener("pause", onPause);
     video.addEventListener("timeupdate", onTimeUpdate);
     video.addEventListener("loadedmetadata", onDuration);
+    video.addEventListener("ended", onEnded);
     return () => {
       video.removeEventListener("playing", onPlay);
       video.removeEventListener("error", onError);
       video.removeEventListener("pause", onPause);
       video.removeEventListener("timeupdate", onTimeUpdate);
       video.removeEventListener("loadedmetadata", onDuration);
+      video.removeEventListener("ended", onEnded);
     };
   }, [track, started]);
 
