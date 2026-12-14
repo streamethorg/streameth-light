@@ -33,7 +33,7 @@ export function DigestForm({ tone, autoFocus = false }: { tone: "banner" | "pane
   const compact = tone === "banner";
 
   if (state === "sent") {
-    return <p className="text-sm font-medium text-ink">Check your inbox for a confirmation link.</p>;
+    return <p className="text-sm font-medium text-ink">Almost done: click the link in the email we just sent (check spam if it isn&apos;t there).</p>;
   }
 
   return (
@@ -122,8 +122,8 @@ export function DigestBanner() {
           Get the Monday email →
         </a>
         <p className="hidden min-w-0 flex-1 truncate text-sm text-ink-dim sm:block">
-          <span className="font-semibold text-ink">New Ethereum talks, every Monday.</span>{" "}
-          <span className="hidden md:inline">The week&apos;s conference uploads by event, in your inbox.</span>
+          <span className="font-semibold text-ink">The best Ethereum talks, every Monday.</span>{" "}
+          <span className="hidden md:inline">An editor&apos;s picks from the week&apos;s conferences, in your inbox.</span>
         </p>
         <div className="hidden py-1.5 sm:block">
           <DigestForm tone="banner" />

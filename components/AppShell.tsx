@@ -75,7 +75,7 @@ function AppBody({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="flex min-h-screen flex-col">
-      <DigestBanner />
+      {!pathname.startsWith("/digest/") && <DigestBanner />}
       <header className="sticky top-0 z-40 border-b border-line bg-void/95 backdrop-blur">
         <div className="mx-auto flex h-16 w-full max-w-[1440px] items-center gap-2 px-4 sm:px-8">
           {searchOpen ? (

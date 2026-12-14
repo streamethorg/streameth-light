@@ -1,10 +1,9 @@
 import "server-only";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { lazy } from "./lazy";
-import { newTalksSince, type NewTalksGroup } from "./events";
+import { buildIssue, issueHasContent, renderIssue, type DigestIssue } from "./digestIssue";
 import { SITE_NAME, SITE_URL } from "./social";
 import { absolute, emailLayout, escapeHtml, sendEmail, sendEmailBatch } from "./email";
-import { videoLink } from "./videoLink";
 
 /** Weekly "new talks" email: subscribers (double opt-in) in Supabase's
  * digest_subscribers table, mail sent through Resend's HTTP API. Needs
@@ -14,8 +13,6 @@ const DAY = 24 * 60 * 60 * 1000;
 const RESEND_BATCH_SIZE = 100;
 // Don't resend a confirmation to the same address more often than this.
 const CONFIRM_RESEND_MS = 10 * 60 * 1000;
-const TALKS_PER_EVENT = 5;
-const MAX_EVENTS = 12;
 
 export function digestConfigured(): boolean {
   return Boolean(
@@ -70,24 +67,89 @@ export async function requestSubscription(email: string): Promise<void> {
     token = data.token;
   }
 
-  const link = absolute(`/digest/confirm?token=${token}`);
-  await sendEmail({
-    to: email,
-    subject: `Confirm your ${SITE_NAME} weekly digest`,
-    html: emailLayout(
-      `<p style="margin:0 0 16px">Confirm you'd like a weekly email of new talks from Ethereum conferences and meetups.</p>
-<p style="margin:0 0 16px"><a href="${link}" style="display:inline-block;background:#6426ef;color:#ffffff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:8px">Confirm subscription</a></p>
-<p style="margin:0;color:#55516b;font-size:13px">If you didn't ask for this, ignore this email and nothing will be sent.</p>`,
-      `You're receiving this because someone entered this address at ${SITE_URL.replace(/^https?:\/\//, "")}.`
-    ),
-    text: `Confirm you'd like a weekly email of new talks from Ethereum conferences and meetups:\n\n${link}\n\nIf you didn't ask for this, ignore this email.`,
-  });
+  await sendEmail(confirmationEmail(email, token as string, "signup"));
 
   const { error: updateError } = await db
     .from("digest_subscribers")
     .update({ confirm_sent_at: new Date().toISOString() })
     .eq("email", email);
   if (updateError) throw updateError;
+}
+
+/** The confirmation email: what you get, how often, one big button, and
+ * the plain link for clients that strip buttons. "reminder" is the one-off
+ * nudge to people who signed up but never confirmed. */
+function confirmationEmail(to: string, token: string, kind: "signup" | "reminder") {
+  const link = absolute(`/digest/confirm?token=${token}`);
+  const site = SITE_URL.replace(/^https?:\/\//, "");
+  const opening =
+    kind === "signup"
+      ? `Thanks for signing up at ${site}. One click and you're in:`
+      : `You asked for the ${SITE_NAME} weekly digest at ${site}, but the sign-up was never confirmed, so we haven't sent you anything. If you still want it, one click and you're in:`;
+  const closing =
+    kind === "signup"
+      ? "If you didn't sign up, ignore this email and you won't hear from us."
+      : "This is the only reminder we'll send. If you don't click, you won't hear from us again.";
+  const what = `Every Monday: the week's best talks from Ethereum conferences and meetups, picked by an editor with a line on why each matters, plus our reporters' stories and the events coming up.`;
+  return {
+    to,
+    subject: kind === "signup" ? `Confirm your ${SITE_NAME} weekly digest` : `You asked for the ${SITE_NAME} digest: one click to confirm`,
+    html: emailLayout(
+      `<p style="margin:0 0 12px">${escapeHtml(opening)}</p>
+<p style="margin:0 0 20px"><a href="${link}" style="display:inline-block;background:#6426ef;color:#ffffff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px">Yes, send me the digest</a></p>
+<p style="margin:0 0 12px;color:#55516b">${escapeHtml(what)} One email a week; unsubscribe from any issue.</p>
+<p style="margin:0 0 12px;color:#55516b;font-size:13px">Button not working? Paste this link into your browser:<br><a href="${link}" style="color:#6426ef;word-break:break-all">${link}</a></p>
+<p style="margin:0;color:#55516b;font-size:13px">${escapeHtml(closing)}</p>
+<p style="margin:16px 0 0">— The ${SITE_NAME} team</p>`,
+      `You're receiving this because this address was entered in the digest sign-up form at ${site}.`
+    ),
+    text: `${opening}\n\n${link}\n\n${what} One email a week; unsubscribe from any issue.\n\n${closing}\n\n— The ${SITE_NAME} team`,
+  };
+}
+
+// Reserved test domains (RFC 2606) never get mail; Resend rejects them anyway.
+const TEST_DOMAIN_RE = /@(?:[^@]+\.)?(?:example\.(?:com|net|org)|test|invalid|localhost)$/;
+
+/** One-off reminder to everyone who signed up before `before` and never
+ * confirmed. Each person's confirm_sent_at moves past `before` once their
+ * reminder is sent, so running this again with the same `before` sends
+ * nobody anything twice. */
+export async function sendConfirmationReminders(
+  before: string,
+  dryRun: boolean
+): Promise<{ eligible: number; sent: number; failed: number; skippedTestAddresses: number }> {
+  const db = getAdmin();
+  const { data, error } = await db
+    .from("digest_subscribers")
+    .select("email, token")
+    .is("confirmed_at", null)
+    .is("unsubscribed_at", null)
+    .lt("created_at", before)
+    .or(`confirm_sent_at.is.null,confirm_sent_at.lt.${before}`)
+    .order("created_at");
+  if (error) throw error;
+  const rows = (data ?? []) as { email: string; token: string }[];
+  const real = rows.filter((r) => !TEST_DOMAIN_RE.test(r.email));
+  const result = { eligible: real.length, sent: 0, failed: 0, skippedTestAddresses: rows.length - real.length };
+  if (dryRun) return result;
+
+  for (const row of real) {
+    try {
+      await sendEmail(confirmationEmail(row.email, row.token, "reminder"));
+      result.sent++;
+      const { error: markError } = await db
+        .from("digest_subscribers")
+        .update({ confirm_sent_at: new Date().toISOString() })
+        .eq("email", row.email);
+      if (markError) throw markError;
+    } catch (err) {
+      console.error("[digest] reminder failed:", err);
+      result.failed++;
+    }
+    // Resend allows two requests a second.
+    await new Promise((r) => setTimeout(r, 600));
+  }
+  return result;
 }
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -118,59 +180,10 @@ export async function unsubscribe(token: string): Promise<boolean> {
 
 // ── The weekly send ─────────────────────────────────────────────────────
 
-function digestEmail(groups: NewTalksGroup[], token: string) {
-  const total = groups.reduce((n, g) => n + g.videos.length, 0);
-  const shown = groups.slice(0, MAX_EVENTS);
+function digestEmail(issue: DigestIssue, token: string) {
   const unsubscribeUrl = absolute(`/digest/unsubscribe?token=${token}`);
-  const subject = `${total} new ${total === 1 ? "talk" : "talks"} this week on ${SITE_NAME}`;
-
-  const htmlGroups = shown
-    .map((g) => {
-      const items = g.videos
-        .slice(0, TALKS_PER_EVENT)
-        .map(
-          (v) => `<tr><td style="padding:6px 0">
-<a href="${absolute(videoLink(v))}" style="color:#140f2e;font-weight:600;text-decoration:none">${escapeHtml(v.title)}</a>
-${v.speakers.length ? `<div style="font-size:13px;color:#6426ef">${escapeHtml(v.speakers.join(", "))}</div>` : ""}
-</td></tr>`
-        )
-        .join("");
-      const more = g.videos.length - TALKS_PER_EVENT;
-      return `<div style="padding:16px 0;border-top:1px solid #e6e4ee">
-<a href="${absolute(g.href)}" style="font-size:16px;font-weight:700;color:#140f2e;text-decoration:none">${escapeHtml(g.name)}</a>
-<span style="font-size:13px;color:#827e97"> · ${g.videos.length} new</span>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:6px">${items}</table>
-${more > 0 ? `<a href="${absolute(g.href)}" style="font-size:13px;color:#6426ef;text-decoration:none">+${more} more →</a>` : ""}
-</div>`;
-    })
-    .join("");
-  const otherEvents = groups.length - shown.length;
-
-  const html = emailLayout(
-    `<p style="margin:0 0 8px;font-size:20px;font-weight:700">${total} new ${total === 1 ? "talk" : "talks"} this week</p>
-<p style="margin:0 0 8px;color:#55516b">From ${groups.length} ${groups.length === 1 ? "event" : "events"}. Got a question? <a href="${absolute("/")}" style="color:#6426ef">Ask the archive</a>.</p>
-${htmlGroups}
-${otherEvents > 0 ? `<p style="margin:16px 0 0"><a href="${absolute("/events")}" style="color:#6426ef">And ${otherEvents} more ${otherEvents === 1 ? "event" : "events"} →</a></p>` : ""}`,
-    `You subscribed to the ${SITE_NAME} weekly digest. <a href="${unsubscribeUrl}" style="color:#827e97">Unsubscribe</a>.`
-  );
-
-  const text = [
-    `${total} new ${total === 1 ? "talk" : "talks"} this week on ${SITE_NAME}`,
-    "",
-    ...shown.flatMap((g) => [
-      `${g.name} (${g.videos.length} new) — ${absolute(g.href)}`,
-      ...g.videos
-        .slice(0, TALKS_PER_EVENT)
-        .map((v) => `- ${v.title}${v.speakers.length ? ` — ${v.speakers.join(", ")}` : ""}\n  ${absolute(videoLink(v))}`),
-      "",
-    ]),
-    `Unsubscribe: ${unsubscribeUrl}`,
-  ].join("\n");
-
   return {
-    subject,
-    html,
-    text,
+    ...renderIssue(issue, unsubscribeUrl),
     headers: {
       "List-Unsubscribe": `<${absolute(`/api/digest/unsubscribe?token=${token}`)}>`,
       "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
@@ -178,13 +191,22 @@ ${otherEvents > 0 ? `<p style="margin:16px 0 0"><a href="${absolute("/events")}"
   };
 }
 
-/** Sends this week's digest to every confirmed subscriber who hasn't had
- * one in the past six days (so a retried or doubled cron run doesn't send
- * twice). Skips entirely when nothing new was published. */
-export async function sendWeeklyDigest(now = Date.now()): Promise<{ talks: number; sent: number; failed: number }> {
-  const groups = newTalksSince(now - 7 * DAY);
-  const talks = groups.reduce((n, g) => n + g.videos.length, 0);
-  if (talks === 0) return { talks, sent: 0, failed: 0 };
+/** Sends this week's issue to one address only, marking nothing: for
+ * checking how it renders before the real send. */
+export async function sendTestIssue(to: string, now = Date.now()): Promise<{ subject: string; picks: number; editorPicked: boolean }> {
+  const issue = await buildIssue(now);
+  // A token no subscriber has, so the test's unsubscribe link is inert.
+  const email = digestEmail(issue, "00000000-0000-4000-8000-000000000000");
+  await sendEmail({ to, ...email, subject: `[Test] ${email.subject}` });
+  return { subject: issue.subject, picks: issue.picks.length, editorPicked: issue.editorPicked };
+}
+
+/** Sends this week's issue to every confirmed subscriber who hasn't had
+ * one in the past six days (so a retried or doubled run doesn't send
+ * twice). Skips entirely when there's nothing worth sending. */
+export async function sendWeeklyDigest(now = Date.now()): Promise<{ talks: number; picks: number; sent: number; failed: number }> {
+  const issue = await buildIssue(now);
+  if (!issueHasContent(issue)) return { talks: issue.talks, picks: 0, sent: 0, failed: 0 };
 
   const db = getAdmin();
   const cutoff = new Date(now - 6 * DAY).toISOString();
@@ -207,7 +229,7 @@ export async function sendWeeklyDigest(now = Date.now()): Promise<{ talks: numbe
 
     const ids = recipients.map((r) => r.id as string);
     try {
-      await sendEmailBatch(recipients.map((r) => ({ to: r.email as string, ...digestEmail(groups, r.token as string) })));
+      await sendEmailBatch(recipients.map((r) => ({ to: r.email as string, ...digestEmail(issue, r.token as string) })));
       sent += recipients.length;
     } catch (err) {
       console.error("[digest] batch failed:", err);
@@ -222,5 +244,35 @@ export async function sendWeeklyDigest(now = Date.now()): Promise<{ talks: numbe
     if (markError) throw markError;
   }
 
-  return { talks, sent, failed };
+  return { talks: issue.talks, picks: issue.picks.length, sent, failed };
+}
+
+// ── Numbers ─────────────────────────────────────────────────────────────
+
+export interface SubscriberStats {
+  signups: number;
+  confirmed: number;
+  unsubscribed: number;
+  awaitingConfirmation: number;
+  confirmationNeverSent: number;
+  lastIssueAt: string | null;
+  receivedLastIssue: number;
+}
+
+export async function subscriberStats(): Promise<SubscriberStats> {
+  const { data, error } = await getAdmin()
+    .from("digest_subscribers")
+    .select("confirm_sent_at, confirmed_at, unsubscribed_at, last_sent_at");
+  if (error) throw error;
+  const rows = (data ?? []) as Record<"confirm_sent_at" | "confirmed_at" | "unsubscribed_at" | "last_sent_at", string | null>[];
+  const lastIssueAt = rows.reduce<string | null>((max, r) => (r.last_sent_at && (!max || r.last_sent_at > max) ? r.last_sent_at : max), null);
+  return {
+    signups: rows.length,
+    confirmed: rows.filter((r) => r.confirmed_at && !r.unsubscribed_at).length,
+    unsubscribed: rows.filter((r) => r.unsubscribed_at).length,
+    awaitingConfirmation: rows.filter((r) => !r.confirmed_at && !r.unsubscribed_at).length,
+    confirmationNeverSent: rows.filter((r) => !r.confirmed_at && !r.confirm_sent_at).length,
+    lastIssueAt,
+    receivedLastIssue: lastIssueAt ? rows.filter((r) => r.last_sent_at === lastIssueAt).length : 0,
+  };
 }

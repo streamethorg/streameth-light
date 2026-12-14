@@ -9,8 +9,9 @@ async function confirm(token: string) {
   return confirmSubscription(token);
 }
 
-/** Confirmation is a button, not a side effect of opening the link, so
- * mail scanners that prefetch links can't confirm on someone's behalf. */
+/** Confirms as the page loads in a browser (see DigestTokenAction's
+ * `auto`); the server render alone confirms nothing, so mail scanners that
+ * prefetch links can't confirm on someone's behalf. */
 export default async function ConfirmDigestPage({
   searchParams,
 }: {
@@ -22,9 +23,10 @@ export default async function ConfirmDigestPage({
       token={token}
       action={confirm}
       title="Confirm your weekly digest"
-      body="One email every Monday with the new talks from Ethereum conferences and meetups."
+      body="One email every Monday: the week's best talks from Ethereum conferences, picked by an editor."
       button="Confirm subscription"
       done="You're subscribed. The first digest arrives next Monday."
+      auto
     />
   );
 }
