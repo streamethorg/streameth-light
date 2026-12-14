@@ -183,6 +183,18 @@ export function listCourses(): Course[] {
   return COURSES.map(hydrate).filter((c) => c.talks.length > 0);
 }
 
+/** The courses a talk is part of, hydrated, for its watch page. */
+export function coursesWithVideo(id: string): Course[] {
+  return COURSES.filter((c) => c.talks.some((t) => t.id === id)).flatMap((c) => getCourse(c.slug) ?? []);
+}
+
+/** A talk's watch page, opened as part of a course: the page shows the
+ * course's playlist instead of related videos. The canonical URL stays the
+ * plain /watch/<id>. */
+export function courseWatchPath(videoId: string, slug: string): string {
+  return `/watch/${videoId}?course=${encodeURIComponent(slug)}`;
+}
+
 export function getCourse(slug: string): Course | undefined {
   const entry = COURSES.find((c) => c.slug === slug);
   if (!entry) return undefined;

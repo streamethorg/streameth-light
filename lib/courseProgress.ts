@@ -60,3 +60,17 @@ export function resetProgress(slug: string) {
   }
   window.dispatchEvent(new Event(CHANGE_EVENT));
 }
+
+const ENDED_EVENT = "streameth:talk-ended";
+
+/** Announces that a talk finished playing, in the page's video or the
+ * Listen player, so a course playlist on the page can mark it done. */
+export function announceTalkEnded(videoId: string) {
+  window.dispatchEvent(new CustomEvent<string>(ENDED_EVENT, { detail: videoId }));
+}
+
+export function subscribeTalkEnded(onEnded: (videoId: string) => void) {
+  const listener = (e: Event) => onEnded((e as CustomEvent<string>).detail);
+  window.addEventListener(ENDED_EVENT, listener);
+  return () => window.removeEventListener(ENDED_EVENT, listener);
+}
