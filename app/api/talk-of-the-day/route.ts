@@ -5,7 +5,7 @@ import { secondsUntilTomorrow, talkOfTheDay } from "@/lib/talkOfTheDay";
 export const dynamic = "force-dynamic";
 
 export async function GET() {
-  const talk = await talkOfTheDay();
+  const talk = talkOfTheDay();
   const headers = {
     "Access-Control-Allow-Origin": "*",
     "Cache-Control": `public, max-age=300, s-maxage=${secondsUntilTomorrow()}`,
