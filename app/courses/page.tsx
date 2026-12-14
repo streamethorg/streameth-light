@@ -11,6 +11,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Free Ethereum courses built from the best conference talks: staking, account abstraction, zero-knowledge proofs, layer 2s, MEV and AI agents, in order.",
   path: "/courses",
+  fileImage: true,
 });
 
 export default function CoursesPage() {

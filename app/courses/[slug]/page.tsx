@@ -21,8 +21,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return buildMetadata({
     title: `${course.title} — a StreamETH course`,
     description: truncate(`${courseStats(course)}. ${course.summary}`, 160),
-    image: course.talks[0]?.video.coverImage ?? undefined,
     path: `/courses/${course.slug}`,
+    fileImage: true,
   });
 }
 
