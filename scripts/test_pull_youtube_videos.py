@@ -70,5 +70,27 @@ class MergeTabsTest(unittest.TestCase):
         self.assertEqual(pull.find_gone(["a", "b", "c"], check=lambda v: True, limit=2), set())
 
 
+class PinDatesTest(unittest.TestCase):
+    def test_approximate_date_gives_way_to_exact_upload_date(self):
+        videos = [video("a", "videos", "2025-12-13T00:00:00Z")]
+        self.assertEqual(pull.pin_dates(videos, [], {"a": {"upload_date": "20250317"}}), 1)
+        self.assertEqual(videos[0]["publishedAt"], "2025-03-17T00:00:00Z")
+
+    def test_without_metadata_the_stored_date_stops_the_drift(self):
+        videos = [video("a", "videos", "2025-12-13T00:00:00Z")]
+        pull.pin_dates(videos, [video("a", "videos", "2025-12-12T00:00:00Z")], {})
+        self.assertEqual(videos[0]["publishedAt"], "2025-12-12T00:00:00Z")
+
+    def test_a_real_timestamp_is_kept(self):
+        videos = [video("a", "streams", "2026-11-17T09:30:00Z")]
+        self.assertEqual(pull.pin_dates(videos, [], {"a": {"upload_date": "20261118"}}), 0)
+        self.assertEqual(videos[0]["publishedAt"], "2026-11-17T09:30:00Z")
+
+    def test_undated_short_gets_its_upload_date(self):
+        videos = [video("s", "shorts", None)]
+        pull.pin_dates(videos, [], {"s": {"upload_date": "20261101"}})
+        self.assertEqual(videos[0]["publishedAt"], "2026-11-01T00:00:00Z")
+
+
 if __name__ == "__main__":
     unittest.main()

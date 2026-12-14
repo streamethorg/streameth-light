@@ -567,7 +567,10 @@ for (const [channelSlug, videos] of Object.entries(youtubeVideosBySlug)) {
     seenVideoIds.add(v.videoId);
     const meta = youtubeMetadata[v.videoId];
     const transcript = youtubeTranscripts[v.videoId] ?? "";
-    const publishedAt = v.publishedAt ? new Date(v.publishedAt).getTime() : uploadDateMs(meta);
+    // A midnight-UTC listing date is yt-dlp's "N years ago" approximation
+    // (it moved forward a day on every refresh); the exact upload date wins.
+    const listedAt = v.publishedAt ? new Date(v.publishedAt).getTime() : 0;
+    const publishedAt = (listedAt % 86_400_000 === 0 && uploadDateMs(meta)) || listedAt;
     const id = `yt-${v.videoId}`;
     const description = meta?.description || v.description || "";
     const duration = meta?.duration ?? v.duration ?? null;

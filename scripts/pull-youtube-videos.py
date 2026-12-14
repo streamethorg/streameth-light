@@ -43,6 +43,8 @@ NEW_IDS_PATH = ROOT / "data" / "sources" / "new-video-ids.json"
 # YouTube channel ids by directory slug (UC…), which the live player embed
 # (youtube.com/embed/live_stream?channel=<id>) needs.
 CHANNEL_IDS_PATH = ROOT / "data" / "sources" / "youtube-channel-ids.json"
+# pull-youtube-metadata.py's per-video upload_date (exact, "YYYYMMDD").
+METADATA_PATH = ROOT / "data" / "sources" / "youtube-metadata.json"
 
 # Order matters for de-duplication: a livestream recording is listed under
 # both /streams and (often) /videos, and /streams is the more specific tab.
@@ -168,6 +170,33 @@ def merge_tabs(
     return merged
 
 
+def pin_dates(videos: list[dict], previous: list[dict], metadata: dict[str, dict]) -> int:
+    """Replaces approximate listing dates in place; returns how many changed.
+
+    With approximate_date, a /videos listing only says "2 years ago", which
+    yt-dlp turns into midnight on today's date N years back — so every
+    refresh moved ~21,800 videos forward a day (2026-12-13: a Stable Summit
+    talk uploaded 2025-03-17 said 2025-12-13 in its VideoObject, and archive
+    event pages showed "Dec 13" dates). A day-level date gives way to the
+    exact upload_date from youtube-metadata.json, else to the date already
+    stored for that video, so it at least stops moving."""
+    stored = {v.get("videoId"): v.get("publishedAt") for v in previous}
+    changed = 0
+    for v in videos:
+        current = v.get("publishedAt")
+        if current and not current.endswith("T00:00:00Z"):
+            continue  # a real timestamp (streams), not an approximation
+        upload = (metadata.get(v.get("videoId")) or {}).get("upload_date")
+        if isinstance(upload, str) and len(upload) == 8 and upload.isdigit():
+            pinned = f"{upload[:4]}-{upload[4:6]}-{upload[6:]}T00:00:00Z"
+        else:
+            pinned = stored.get(v.get("videoId")) or current
+        if pinned != current:
+            v["publishedAt"] = pinned
+            changed += 1
+    return changed
+
+
 def unlisted_ids(previous: list[dict], fetched: dict[str, list[dict] | None]) -> list[str]:
     """Stored video ids that no successfully listed tab lists any more (ids
     from a failed tab are left alone; merge_tabs keeps them anyway)."""
@@ -257,6 +286,8 @@ def main() -> None:
     existing = json.loads(OUT_PATH.read_text()) if OUT_PATH.exists() else {}
     existing_ids = {v["videoId"] for vids in existing.values() for v in vids if v.get("videoId")}
     channel_ids = json.loads(CHANNEL_IDS_PATH.read_text()) if CHANNEL_IDS_PATH.exists() else {}
+    metadata = json.loads(METADATA_PATH.read_text()) if METADATA_PATH.exists() else {}
+    pinned_total = 0
     result = dict(existing)
     new_ids: list[str] = []
     failed_tabs = 0
@@ -290,6 +321,8 @@ def main() -> None:
 
     for slug, fetched in pulled.items():
         videos = merge_tabs(existing.get(slug, []), fetched, gone)
+        pinned_total += pin_dates(videos, existing.get(slug, []), metadata)
+        videos.sort(key=lambda v: v.get("publishedAt") or "", reverse=True)
         result[slug] = videos
         retained = sum(1 for vid in unlisted_by_slug[slug] if vid not in gone)
         dropped = len(unlisted_by_slug[slug]) - retained
@@ -312,6 +345,7 @@ def main() -> None:
 
     NEW_IDS_PATH.write_text(json.dumps(new_ids))
     print(f"Wrote {NEW_IDS_PATH} — {len(new_ids)} newly-discovered video IDs this run")
+    print(f"{pinned_total} approximate upload dates replaced by exact or stored ones")
     if failed_tabs:
         print(f"{failed_tabs} channel tabs failed to list (kept their previous entries)")
     print(
