@@ -9,7 +9,7 @@ import { buildMetadata } from "@/lib/social";
 export const metadata: Metadata = buildMetadata({
   title: "Free Ethereum courses from conference talks | StreamETH",
   description:
-    "Free Ethereum courses built from the best conference talks: staking, account abstraction, zero-knowledge proofs, restaking, layer 2s and MEV, in order.",
+    "Free Ethereum courses built from the best conference talks: staking, account abstraction, zero-knowledge proofs, layer 2s, MEV and AI agents, in order.",
   path: "/courses",
 });
 
