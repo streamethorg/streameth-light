@@ -191,6 +191,11 @@ function digestEmail(issue: DigestIssue, token: string) {
   };
 }
 
+/** This week's issue as it would go out, sent to nobody. */
+export async function previewIssue(now = Date.now()) {
+  return digestEmail(await buildIssue(now), "00000000-0000-4000-8000-000000000000");
+}
+
 /** Sends this week's issue to one address only, marking nothing: for
  * checking how it renders before the real send. */
 export async function sendTestIssue(to: string, now = Date.now()): Promise<{ subject: string; picks: number; editorPicked: boolean }> {
