@@ -7,7 +7,7 @@ import { formatTimecode, initials } from "@/lib/format";
 const SKIP_SECONDS = 15;
 
 export default function MiniPlayerBar() {
-  const { track, playing, currentTime, duration, togglePlay, seek, stop } = usePodcastPlayer();
+  const { track, playing, error, currentTime, duration, togglePlay, seek, stop } = usePodcastPlayer();
 
   if (!track) return null;
 
@@ -44,7 +44,9 @@ export default function MiniPlayerBar() {
 
         <Link href={track.watchUrl} className="min-w-0 flex-1 hover:opacity-80 sm:max-w-xs">
           <p className="truncate text-sm font-semibold text-stage-ink">{track.title}</p>
-          <p className="truncate text-xs text-stage-dim">{track.orgName}</p>
+          <p className={`truncate text-xs ${error ? "text-red-300" : "text-stage-dim"}`} role={error ? "alert" : undefined}>
+            {error ?? track.orgName}
+          </p>
         </Link>
 
         <div className="flex flex-1 items-center justify-center gap-1 sm:gap-2">

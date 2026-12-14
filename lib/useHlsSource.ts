@@ -35,9 +35,16 @@ export function useHlsSource(
     // the browser shows the poster and its own controls straight away; the
     // inline player's preload="none" keeps it from fetching until play.
     if (type === "mp4" || video.canPlayType("application/vnd.apple.mpegurl")) {
-      video.src = src;
+      // A caller may already have set it (to start playback inside a tap);
+      // assigning it again would restart loading and drop that play().
+      if (video.src !== src) video.src = src;
+      const onError = () => setError(true);
+      video.addEventListener("error", onError);
       const timer = window.setTimeout(() => setReady(true), 0);
-      return () => window.clearTimeout(timer);
+      return () => {
+        window.clearTimeout(timer);
+        video.removeEventListener("error", onError);
+      };
     }
 
     let cancelled = false;
