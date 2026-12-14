@@ -1,3 +1,4 @@
+import { checkBotId } from "botid/server";
 import { answerQuestion, askConfigured, AskBusyError, MAX_QUESTION_CHARS, type AskEvent } from "@/lib/ask";
 import { consumeAskQuota } from "@/lib/askQuota";
 import { createClient } from "@/lib/supabase/server";
@@ -18,6 +19,7 @@ function jsonError(message: string, status: number) {
  * users only: 401 tells the UI to show its sign-in prompt. */
 export async function POST(request: Request) {
   if (!askConfigured()) return jsonError("Ask isn't set up on this deployment.", 503);
+  if ((await checkBotId()).isBot) return jsonError("Access denied.", 403);
 
   const supabase = await createClient();
   const {
