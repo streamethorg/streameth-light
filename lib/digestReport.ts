@@ -17,6 +17,12 @@ interface ResendEmail {
   last_event: string;
 }
 
+interface ResendDomain {
+  records: { record: string; type: string; name: string; status: string; value: string }[];
+  open_tracking?: boolean;
+  click_tracking?: boolean;
+}
+
 function mask(address: string): string {
   const [user, domain] = address.split("@");
   return `${user.slice(0, 2)}***@${domain ?? ""}`;
@@ -57,8 +63,10 @@ export async function digestReport() {
     bySubject[key][e.last_event] = (bySubject[key][e.last_event] ?? 0) + 1;
   }
 
-  const domains = await resendGet<{ data: { name: string; status: string; region?: string }[] }>("/domains");
+  const domains = await resendGet<{ data: { id: string; name: string; status: string; region?: string }[] }>("/domains");
   const fromDomain = (process.env.DIGEST_FROM ?? "").match(/@([^>\s]+)/)?.[1] ?? null;
+  const fromDomainId = domains.ok ? domains.data.data.find((d) => d.name === fromDomain)?.id : undefined;
+  const detail = fromDomainId ? await resendGet<ResendDomain>(`/domains/${fromDomainId}`) : null;
 
   return {
     subscribers,
@@ -72,6 +80,11 @@ export async function digestReport() {
       fromDomain,
       domains: domains.ok ? domains.data.data.map((d) => ({ name: d.name, status: d.status, region: d.region })) : null,
       domainsError: domains.ok ? null : `${domains.status}: ${domains.error}`,
+      // Which DNS records Resend checks for the sending domain, and their state.
+      fromDomainRecords: detail?.ok
+        ? detail.data.records.map((r) => ({ record: r.record, type: r.type, name: r.name, status: r.status, value: r.value }))
+        : null,
+      tracking: detail?.ok ? { opens: detail.data.open_tracking ?? null, clicks: detail.data.click_tracking ?? null } : null,
     },
   };
 }
