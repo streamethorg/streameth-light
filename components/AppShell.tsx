@@ -31,6 +31,7 @@ const FOOTER_NAV = [
   { href: "/speakers", label: "Speakers" },
   { href: "/topics", label: "Topics" },
   { href: "/connect", label: "Connect with MCP" },
+  { href: "/claude", label: "Use in Claude" },
   { href: "/llms.txt", label: "llms.txt" },
 ];
 
