@@ -19,6 +19,8 @@ export interface CourseTalkEntry {
   event: string;
   /** One line on why it's in the course, shown under the title. */
   note: string;
+  /** Length in seconds, for a talk the database has no duration for. */
+  lengthSeconds?: number;
 }
 
 export interface CourseEntry {
@@ -135,6 +137,23 @@ export const COURSES: CourseEntry[] = [
       { id: "yt-1xWq7gUXL_M", speaker: "Shea Ketsdever", event: "ETHGlobal", note: "Why there's reason to be optimistic about MEV." },
     ],
   },
+  {
+    slug: "ai-agents-ethereum",
+    title: "AI agents on Ethereum",
+    summary: "How AI agents get wallets, pay each other and earn trust onchain, and what AI changes for Ethereum security and builders.",
+    description:
+      "Start with why Ethereum suits AI and what decentralized AI should look like, watch an agent learn Ethereum and start transacting, then learn how agents pay with x402 and prove who they are with ERC-8004. Finish with how to keep agents with money safe, and how AI is changing smart contract security.",
+    talks: [
+      { id: "yt--8sIhzWzdOQ", speaker: "Davide Crapis", event: "ETHDenver", note: "The Ethereum Foundation's AI lead on why Ethereum is built for AI." },
+      { id: "yt-96G6dos5lDE", speaker: "Vitalik Buterin", event: "ETHMumbai", note: "Why AI should be censorship resistant, open source, private and secure." },
+      { id: "yt-0rIdqdWI3fo", speaker: "Austin Griffith", event: "Devcon Mumbai", note: "Teach an agent Ethereum, give it a wallet and watch what it builds.", lengthSeconds: 1543 },
+      { id: "yt-i_0p3lOWbLk", speaker: "Erik Repp, Yuga Cohler", event: "ETHConf", note: "How agents pay for things over HTTP with x402, from Coinbase's developer platform." },
+      { id: "yt-r3kMPuOt7fo", speaker: "Jake Hall", event: "ETHGlobal Lisbon", note: "Workshop: identity and reputation for agents with ERC-8004, plus x402 payments." },
+      { id: "yt-MZ6yULk3reo", speaker: "Lena Hierzi", event: "Devcon Mumbai", note: "A real agent registers, gets paid and is put on trial on mainnet, live." },
+      { id: "yt-_homqQ3JABA", speaker: "Dean Tribble", event: "ETHConf", note: "Enforceable guardrails so agents can hold money without going rogue." },
+      { id: "yt-zQ3BEbvPPEU", speaker: "Krum Pashov", event: "ETHSofia", note: "How AI has reshaped smart contract auditing and Web3 security." },
+    ],
+  },
 ];
 
 export interface CourseTalk extends CourseTalkEntry {
@@ -150,7 +169,8 @@ function hydrate(entry: CourseEntry): Course {
   const byId = new Map(getVideosByIds(entry.talks.map((t) => t.id)).map((v) => [v.id, v]));
   const talks = entry.talks.flatMap((t) => {
     const video = byId.get(t.id);
-    return video ? [{ ...t, video }] : [];
+    if (!video) return [];
+    return [{ ...t, video: video.durationSeconds == null && t.lengthSeconds ? { ...video, durationSeconds: t.lengthSeconds } : video }];
   });
   return {
     ...entry,
