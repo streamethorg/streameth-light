@@ -136,7 +136,7 @@ jobs:
             backfilled for today's new videos only, classified into real
             event editions, speaker names matched, DB rebuilt.
 
-            Merged automatically once the Vercel preview build passes, so new
+            Merged automatically once the site builds with it, so new
             talks reach the site (and the weekly digest) the same day. A scrape
             run can occasionally misclassify an event or channel match; fix
             those with a follow-up PR.
@@ -151,28 +151,27 @@ jobs:
             data/sources/youtube-transcripts/*.json
 
       # Left open, these PRs went unmerged for up to 12 days, so the site's
-      # talk list froze and the weekly digest found nothing new. Merge once
-      # Vercel's preview build of the PR succeeds; a failed build leaves the
-      # PR open for a look.
-      - name: Merge PR once the Vercel preview build passes
+      # talk list froze and the weekly digest found nothing new.
+      # The merge gate, in place of a Vercel preview build: Vercel doesn't
+      # build automated/* branches (vercel.json), so the same `next build`
+      # runs here on GitHub's free runners instead. Those preview builds were
+      # ~40% of the project's Vercel builds. A failed build leaves the PR
+      # open for a look. The anon key is only used in the browser; the build
+      # just has to see one.
+      - name: Check the site still builds
+        if: steps.pr.outputs.pull-request-number != '' && steps.pr.outputs.pull-request-operation != 'closed'
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: build-check
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL }}
+          NEXT_TELEMETRY_DISABLED: "1"
+        run: pnpm exec next build
+
+      - name: Merge PR
         if: steps.pr.outputs.pull-request-number != '' && steps.pr.outputs.pull-request-operation != 'closed'
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ steps.pr.outputs.pull-request-number }}
           SHA: ${{ steps.pr.outputs.pull-request-head-sha }}
-        run: |
-          for _ in $(seq 1 60); do
-            state=$(gh api "repos/$GITHUB_REPOSITORY/commits/$SHA/status" \
-              -q '[.statuses[] | select(.context == "Vercel") | .state][0] // "pending"')
-            case "$state" in
-              success)
-                gh pr merge "$PR" --squash --delete-branch --match-head-commit "$SHA"
-                exit 0 ;;
-              failure|error)
-                echo "::error::Vercel preview build of #$PR ended in '$state'; leaving the PR open."
-                exit 1 ;;
-            esac
-            sleep 20
-          done
-          echo "::error::Vercel preview build of #$PR still pending after 20 minutes; leaving the PR open."
-          exit 1
+        run: gh pr merge "$PR" --squash --delete-branch --match-head-commit "$SHA"
