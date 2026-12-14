@@ -1,9 +1,11 @@
+import { checkBotId } from "botid/server";
 import { digestConfigured, normalizeEmail, requestSubscription } from "@/lib/digest";
 
 export async function POST(request: Request) {
   if (!digestConfigured()) {
     return Response.json({ error: "The email digest isn't set up on this deployment." }, { status: 503 });
   }
+  if ((await checkBotId()).isBot) return Response.json({ error: "Access denied." }, { status: 403 });
 
   let email: string | null = null;
   try {
