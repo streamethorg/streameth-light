@@ -26,6 +26,7 @@ import { getSessionDurationSeconds } from "@/lib/browseParams";
 import { formatDateLong, formatTimecode } from "@/lib/format";
 import { buildMetadata } from "@/lib/social";
 import { findSpeakerSlugForName } from "@/lib/people";
+import { coursesForVideo } from "@/lib/courses";
 import JsonLd from "@/components/JsonLd";
 import {
   breadcrumbJsonLd,
@@ -243,6 +244,26 @@ export default async function WatchPage({
   );
 }
 
+/** "Part of the <course> course (talk 3 of 7)" — links a talk back to every
+ * curated course that includes it. */
+function CourseLinks({ videoId }: { videoId: string }) {
+  const courses = coursesForVideo(videoId);
+  if (courses.length === 0) return null;
+  return (
+    <ul className="flex flex-col gap-1 text-[14px] text-ink-dim">
+      {courses.map((c) => (
+        <li key={c.slug}>
+          Part of the{" "}
+          <Link href={`/courses/${c.slug}`} className="font-medium text-ink hover:text-accent">
+            {c.title}
+          </Link>{" "}
+          course (talk {c.position} of {c.total})
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 async function YoutubeWatchPage({ id }: { id: string }) {
   const video = getVideoById(id);
   if (!video) {
@@ -302,6 +323,7 @@ async function YoutubeWatchPage({ id }: { id: string }) {
             </div>
           )
         }
+        courses={<CourseLinks videoId={video.id} />}
         videoId={video.id}
         relatedLabel={`More from ${video.orgName}`}
         related={related.map((v) => (

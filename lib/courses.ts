@@ -170,6 +170,16 @@ export function getCourse(slug: string): Course | undefined {
   return course.talks.length > 0 ? course : undefined;
 }
 
+/** The courses a talk is part of, with its place in each — for the "Part of
+ * the … course" link on its watch page. Reads the static list, so it costs
+ * nothing per page at build. */
+export function coursesForVideo(id: string): { slug: string; title: string; position: number; total: number }[] {
+  return COURSES.flatMap((c) => {
+    const i = c.talks.findIndex((t) => t.id === id);
+    return i === -1 ? [] : [{ slug: c.slug, title: c.title, position: i + 1, total: c.talks.length }];
+  });
+}
+
 /** "3h 20m" / "45m" — a course's total running time. */
 export function formatCourseLength(seconds: number): string {
   const totalMinutes = Math.round(seconds / 60);

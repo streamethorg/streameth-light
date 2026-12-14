@@ -24,6 +24,7 @@ export default function WatchLayout({
   speakerNames,
   actions,
   metaLine,
+  courses,
   speakers,
   topics,
   description,
@@ -45,6 +46,8 @@ export default function WatchLayout({
   actions?: ReactNode;
   metaLine?: string;
   speakers?: ReactNode;
+  /** "Part of the … course" links, under the speakers. */
+  courses?: ReactNode;
   topics?: ReactNode;
   description?: string;
   transcript?: string | null;
@@ -123,7 +126,7 @@ export default function WatchLayout({
         {/* Session info: who's speaking, what it's about, and asking AI
             about it, under one hairline; the transcript follows. */}
         <div className="mt-5 flex flex-col gap-6 px-4 sm:px-0">
-          {(speakers || hasAbout || videoId) && (
+          {(speakers || courses || hasAbout || videoId) && (
             <section className="flex flex-col gap-6 border-t border-line pt-5">
               {speakers && (
                 <div className="flex flex-col gap-3">
@@ -133,6 +136,7 @@ export default function WatchLayout({
                   {speakers}
                 </div>
               )}
+              {courses}
               {hasAbout && (
                 <div>
                   <DescriptionBox topics={topics} description={description} />
