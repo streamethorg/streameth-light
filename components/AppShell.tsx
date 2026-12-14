@@ -19,11 +19,12 @@ import {
   StoriesIcon,
 } from "@/components/NavIcons";
 
-// The top bar keeps to the two places people go; everything else is in the
+// The top bar keeps to the few places people go; everything else is in the
 // footer.
 const NAV = [
   { href: "/events", label: "Events" },
   { href: "/stories", label: "Stories" },
+  { href: "/courses", label: "Courses" },
 ];
 const FOOTER_NAV = [
   ...NAV,
