@@ -46,7 +46,7 @@ const handler = createMcpHandler(
         annotations: READ_ONLY,
       },
       async () => {
-        const talk = await talkOfTheDay();
+        const talk = talkOfTheDay();
         return talk ? json(talk) : { content: [{ type: "text" as const, text: "No talk today." }], isError: true };
       }
     );

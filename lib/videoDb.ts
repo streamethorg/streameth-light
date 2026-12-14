@@ -259,6 +259,16 @@ export function duplicateTarget(id: string): string | undefined {
   return row?.target;
 }
 
+/** Each talk's best quotable sentence, by video id (scripts/build-db.mjs,
+ * lib/transcriptQuote.mjs); talks without one are absent. */
+export const videoQuotes = lazy(() => {
+  const rows = getDb().prepare("SELECT id, quote FROM video_quotes").all() as unknown as {
+    id: string;
+    quote: string;
+  }[];
+  return new Map(rows.map((r) => [r.id, r.quote]));
+});
+
 export function getVideoById(id: string): UnifiedVideo | undefined {
   const db = getDb();
   const row = db.prepare("SELECT * FROM videos WHERE id = ?").get(id) as
