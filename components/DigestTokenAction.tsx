@@ -1,10 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 /** The confirm / unsubscribe landing pages: explain, then one button that
- * runs the server action with the link's token. */
+ * runs the server action with the link's token. With `auto`, the action
+ * runs as soon as the page loads in a browser (the confirm page: a second
+ * click lost most sign-ups); mail scanners that only fetch the HTML don't
+ * run it. */
 export default function DigestTokenAction({
   token,
   action,
@@ -12,6 +15,7 @@ export default function DigestTokenAction({
   body,
   button,
   done,
+  auto = false,
 }: {
   token: string;
   action: (token: string) => Promise<boolean>;
@@ -19,6 +23,7 @@ export default function DigestTokenAction({
   body: string;
   button: string;
   done: string;
+  auto?: boolean;
 }) {
   const [state, setState] = useState<"idle" | "working" | "done" | "invalid" | "error">(token ? "idle" : "invalid");
 
@@ -30,6 +35,14 @@ export default function DigestTokenAction({
       setState("error");
     }
   }
+
+  const started = useRef(false);
+  useEffect(() => {
+    if (!auto || !token || started.current) return;
+    started.current = true;
+    void run();
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- once, on load
+  }, []);
 
   return (
     <div className="mx-auto flex w-full max-w-md flex-col gap-4 px-4 py-20">
