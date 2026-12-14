@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
+import CourseTalkLink from "@/components/CourseTalkLink";
 import { useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from "react";
 import {
   parseProgress,
@@ -31,10 +32,6 @@ export interface WatchCourse {
 function useActiveCourse(courses: WatchCourse[], videoId: string): WatchCourse | null {
   const slug = useSearchParams().get("course");
   return courses.find((c) => c.slug === slug && c.talks.some((t) => t.id === videoId)) ?? null;
-}
-
-function watchPath(videoId: string, slug: string) {
-  return `/watch/${videoId}?course=${encodeURIComponent(slug)}`;
 }
 
 /** The sidebar: the course playlist when the talk was opened from a course,
@@ -124,13 +121,14 @@ function CoursePlaylist({ course, videoId, scroll = false }: { course: WatchCour
               {ended ? "Finished. Up next" : "Up next"}
             </p>
             <p className="line-clamp-2 font-medium leading-snug text-ink">{next.title}</p>
-            <Link
-              href={watchPath(next.id, course.slug)}
+            <CourseTalkLink
+              videoId={next.id}
+              slug={course.slug}
               className="flex h-9 items-center justify-center gap-1.5 rounded-sm bg-accent px-4 text-sm font-semibold text-accent-ink hover:opacity-90"
             >
               Next talk
               <span aria-hidden="true">→</span>
-            </Link>
+            </CourseTalkLink>
           </div>
         ) : (
           <div className="flex flex-col gap-2">
@@ -150,8 +148,9 @@ function CoursePlaylist({ course, videoId, scroll = false }: { course: WatchCour
           const isDone = done.has(talk.id);
           return (
             <li key={talk.id}>
-              <Link
-                href={watchPath(talk.id, course.slug)}
+              <CourseTalkLink
+                videoId={talk.id}
+                slug={course.slug}
                 aria-current={isCurrent ? "page" : undefined}
                 className={`flex gap-3 rounded-sm p-2 ${isCurrent ? "bg-panel-raised" : "hover:bg-panel-raised"}`}
               >
@@ -177,7 +176,7 @@ function CoursePlaylist({ course, videoId, scroll = false }: { course: WatchCour
                     {isCurrent ? "Now playing" : talk.meta}
                   </span>
                 </span>
-              </Link>
+              </CourseTalkLink>
             </li>
           );
         })}
