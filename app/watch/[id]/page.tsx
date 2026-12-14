@@ -26,6 +26,8 @@ import { getSessionDurationSeconds } from "@/lib/browseParams";
 import { formatDateLong, formatTimecode } from "@/lib/format";
 import { buildMetadata } from "@/lib/social";
 import { findSpeakerSlugForName } from "@/lib/people";
+import { coursesWithVideo } from "@/lib/courses";
+import type { WatchCourse } from "@/components/CourseWatch";
 import JsonLd from "@/components/JsonLd";
 import {
   breadcrumbJsonLd,
@@ -254,6 +256,16 @@ async function YoutubeWatchPage({ id }: { id: string }) {
   const videoId = id.slice("yt-".length);
   const related = relatedVideos(video, 12);
   const transcript = video.hasTranscript ? await getFullTranscript(video.id) : null;
+  const courses: WatchCourse[] = coursesWithVideo(video.id).map((c) => ({
+    slug: c.slug,
+    title: c.title,
+    talks: c.talks.map(({ video: v, speaker }) => ({
+      id: v.id,
+      title: v.title,
+      meta: [speaker, v.durationSeconds ? formatTimecode(v.durationSeconds) : ""].filter(Boolean).join(" · "),
+      coverImage: v.coverImage,
+    })),
+  }));
 
   return (
     <>
@@ -303,6 +315,7 @@ async function YoutubeWatchPage({ id }: { id: string }) {
           )
         }
         videoId={video.id}
+        courses={courses}
         relatedLabel={`More from ${video.orgName}`}
         related={related.map((v) => (
           <UnifiedVideoCard key={v.id} video={v} layout="compact" />

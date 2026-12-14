@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import JsonLd from "@/components/JsonLd";
 import CoursePlayer, { type CoursePlayerTalk } from "@/components/CoursePlayer";
-import { COURSES, courseStats, getCourse } from "@/lib/courses";
+import { COURSES, courseStats, courseWatchPath, getCourse } from "@/lib/courses";
 import { formatTimecode } from "@/lib/format";
 import { absoluteUrl, breadcrumbJsonLd, isoDuration, itemListJsonLd, truncate } from "@/lib/seo";
 import { SITE_NAME, SITE_URL, buildMetadata } from "@/lib/social";
@@ -41,11 +41,13 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
     note: t.note,
     lengthLabel: video.durationSeconds ? formatTimecode(video.durationSeconds) : "",
     coverImage: video.coverImage,
-    // Link straight to the canonical watch page, never a redirecting URL.
-    href: `/watch/${video.id}`,
-    watchUrl: `/watch/${video.id}`,
+    // The watch page (never a redirecting URL), opened as part of the course
+    // so it shows the course playlist; its canonical stays /watch/<id>.
+    href: courseWatchPath(video.id, course.slug),
+    watchUrl: courseWatchPath(video.id, course.slug),
   }));
-  const talkPaths = talks.map((t) => t.href);
+  // Structured data lists the canonical watch pages, without ?course.
+  const talkPaths = talks.map((t) => `/watch/${t.id}`);
 
   return (
     <div className="flex flex-1 flex-col">

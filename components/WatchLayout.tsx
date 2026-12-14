@@ -4,6 +4,7 @@ import DescriptionBox from "@/components/DescriptionBox";
 import TranscriptPanel from "@/components/TranscriptPanel";
 import AskTalk from "@/components/AskTalk";
 import { WATCH_ACTIONS_SLOT_ID } from "@/components/ActionButton";
+import { CourseInline, CourseSidebar, type WatchCourse } from "@/components/CourseWatch";
 import { accentStyle } from "@/lib/format";
 
 /** The one watch-page shell every video-detail page renders through —
@@ -11,7 +12,9 @@ import { accentStyle } from "@/lib/format";
  * browsed inside an inferred event group. Left: the player, the title,
  * where/when and the actions, then the session info card (speakers,
  * description, "Ask AI about this talk") and the searchable transcript.
- * Right, beside the player: more talks from the same event. `player` supplies its own
+ * Right, beside the player: more talks from the same event, or, when the
+ * talk was opened from a course (?course=), that course's playlist (under
+ * the player on phones). `player` supplies its own
  * aspect-video chrome (see SessionPlayer / YoutubeSessionPlayer). */
 export default function WatchLayout({
   accentColor,
@@ -31,6 +34,7 @@ export default function WatchLayout({
   relatedLabel,
   related,
   videoId,
+  courses = [],
   pinPlayer = true,
 }: {
   accentColor?: string;
@@ -52,6 +56,8 @@ export default function WatchLayout({
   related: ReactNode;
   /** Archive id of the talk, for the "Ask AI about this talk" panel. */
   videoId?: string;
+  /** Courses this talk is part of (needs videoId). */
+  courses?: WatchCourse[];
   /** On phones the player stays pinned under the top bar while the page
    * scrolls, so the transcript and Ask panel can be read while it plays.
    * Off for Shorts, whose tall player would cover the screen. */
@@ -65,7 +71,8 @@ export default function WatchLayout({
     transcript && transcript.replace(/\[[^\]]*\]/g, "").trim().length >= 400
   );
 
-  const hasRelated = !(Array.isArray(related) && related.length === 0) && related != null;
+  const inCourses = Boolean(videoId) && courses.length > 0;
+  const hasRelated = inCourses || (!(Array.isArray(related) && related.length === 0) && related != null);
   const hasAbout = Boolean(description?.trim() || topics);
   const speakerCount = speakerNames?.length ?? 0;
   // Without a transcript, answers lean on the description and the rest of
@@ -120,6 +127,12 @@ export default function WatchLayout({
           </div>
         </div>
 
+        {inCourses && videoId && (
+          <Suspense fallback={null}>
+            <CourseInline courses={courses} videoId={videoId} />
+          </Suspense>
+        )}
+
         {/* Session info: who's speaking, what it's about, and asking AI
             about it, under one hairline; the transcript follows. */}
         <div className="mt-5 flex flex-col gap-6 px-4 sm:px-0">
@@ -156,13 +169,52 @@ export default function WatchLayout({
         </div>
       </div>
 
-      {/* The sidebar, beside the player: more talks from the same event. */}
+      {/* The sidebar, beside the player: more talks from the same event, or
+          the course playlist. */}
       {hasRelated && (
         <aside className="flex min-w-0 flex-col gap-3 px-4 sm:px-0">
-          <h2 className="text-[13px] font-semibold uppercase tracking-wide text-ink-dim">{relatedLabel}</h2>
-          <div className="flex flex-col gap-3">{related}</div>
+          {inCourses && videoId ? (
+            <Suspense fallback={<RelatedList courses={courses} label={relatedLabel} related={related} />}>
+              <CourseSidebar courses={courses} videoId={videoId}>
+                <RelatedList courses={courses} label={relatedLabel} related={related} />
+              </CourseSidebar>
+            </Suspense>
+          ) : (
+            <RelatedList courses={courses} label={relatedLabel} related={related} />
+          )}
         </aside>
       )}
     </div>
+  );
+}
+
+/** Related videos, under a "Part of the course: …" link for each course the
+ * talk is in. */
+function RelatedList({ courses, label, related }: { courses: WatchCourse[]; label: string; related: ReactNode }) {
+  const hasRelated = !(Array.isArray(related) && related.length === 0) && related != null;
+  return (
+    <>
+      {courses.map((c) => (
+        <Link
+          key={c.slug}
+          href={`/courses/${c.slug}`}
+          className="mb-2 flex items-center justify-between gap-3 rounded-sm border border-line px-3 py-2.5 text-sm hover:border-accent"
+        >
+          <span className="min-w-0">
+            <span className="text-ink-dim">Part of the course: </span>
+            <span className="font-medium text-ink">{c.title}</span>
+          </span>
+          <span aria-hidden="true" className="text-ink-dim">
+            →
+          </span>
+        </Link>
+      ))}
+      {hasRelated && (
+        <>
+          <h2 className="text-[13px] font-semibold uppercase tracking-wide text-ink-dim">{label}</h2>
+          <div className="flex flex-col gap-3">{related}</div>
+        </>
+      )}
+    </>
   );
 }
