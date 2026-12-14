@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import "plyr/dist/plyr.css";
 import CoverPlaceholder from "@/components/CoverPlaceholder";
 import { usePodcastPlayer, type PodcastTrack } from "@/components/PodcastPlayerProvider";
-import { YOUTUBE_PLYR_OPTIONS, loadPlyr, type PlyrInstance } from "@/lib/plyrYoutube";
+import { YOUTUBE_PLYR_OPTIONS, loadPlyr, playWithSound, type PlyrInstance } from "@/lib/plyrYoutube";
 import { actionButtonClass, WATCH_ACTIONS_SLOT_ID } from "@/components/ActionButton";
 import { createViewTracker, type ViewTracker } from "@/lib/viewTracking";
 
@@ -59,6 +59,17 @@ export default function YoutubeSessionPlayer({
     };
   }, [videoId, track.id, vertical]);
 
+  // Once the page's own player is up, quietly load this video into the
+  // Listen player too, so tapping Listen can start it within the tap.
+  const { prepareYoutube } = player;
+  useEffect(() => {
+    if (!inlineReady) return;
+    const idle = window.requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 1));
+    const cancelIdle = window.cancelIdleCallback ?? window.clearTimeout;
+    const handle = idle(() => prepareYoutube(videoId));
+    return () => cancelIdle(handle);
+  }, [inlineReady, videoId, prepareYoutube]);
+
   function startListening() {
     const startAt = inlinePlayerRef.current?.currentTime ?? 0;
     inlinePlayerRef.current?.pause();
@@ -69,10 +80,7 @@ export default function YoutubeSessionPlayer({
     const resumeAt = player.getCurrentTime();
     player.stop();
     const plyr = inlinePlayerRef.current;
-    if (plyr) {
-      plyr.currentTime = resumeAt;
-      plyr.play();
-    }
+    if (plyr) playWithSound(plyr, resumeAt);
   }
 
   return (

@@ -11,6 +11,8 @@ export interface PlyrInstance {
   pause(): void;
   destroy(): void;
   currentTime: number;
+  muted: boolean;
+  volume: number;
   readonly duration: number;
   source: { type: "video"; sources: { src: string; provider: "youtube" }[] };
   on(event: string, callback: () => void): void;
@@ -22,6 +24,10 @@ export interface PlyrOptions {
   /** "16:9" by default; "9:16" for Shorts. */
   ratio?: string;
   youtube?: Record<string, number | string | boolean>;
+  muted?: boolean;
+  volume?: number;
+  /** Plyr remembers volume/mute in localStorage under one shared key. */
+  storage?: { enabled: boolean };
 }
 
 type PlyrConstructor = new (target: HTMLElement, options?: PlyrOptions) => PlyrInstance;
@@ -65,4 +71,21 @@ export function loadPlyr(): Promise<PlyrConstructor> {
     );
   }
   return plyrCtorPromise;
+}
+
+/** Plays a ready YouTube Plyr from `startAt`, with sound.
+ *
+ * The order matters: Plyr mutes a YouTube player that's seeked before it has
+ * ever played (YouTube starts playback on a seek) and only unmutes it on a
+ * later pause, so seek-then-play leaves it playing silently. play() first
+ * marks it as played, so the seek after it doesn't mute; unmuting at the end
+ * covers a player that was muted some other way.
+ *
+ * Call it synchronously from the tap that asked for playback where possible:
+ * Safari and iOS only allow sound from inside a user gesture. */
+export function playWithSound(plyr: PlyrInstance, startAt?: number) {
+  const started = plyr.play();
+  if (startAt) plyr.currentTime = startAt;
+  plyr.muted = false;
+  return started;
 }
