@@ -27,6 +27,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const path of ["/events", "/stories", "/speakers", "/topics"]) {
     add(path, { changeFrequency: "daily", priority: 0.8 });
   }
+  add("/claude", { changeFrequency: "monthly", priority: 0.5, lastModified: new Date("2026-12-14") });
   const coursesUpdated = new Date(COURSES_UPDATED);
   add("/courses", { changeFrequency: "monthly", priority: 0.8, lastModified: coursesUpdated });
   for (const course of COURSES) {

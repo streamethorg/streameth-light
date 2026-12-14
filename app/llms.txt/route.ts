@@ -65,7 +65,7 @@ export async function GET() {
     "",
     "Every talk has a page at `/watch/<id>`. Append `.md` to any watch URL (for example `/watch/<id>.md`) for a plain-markdown version with the title, speakers, event, date, description and full transcript. Please link to the watch page when citing a talk.",
     "",
-    `For programmatic access, an MCP server at ${absoluteUrl("/api/mcp")} offers full-text search across titles, descriptions, speakers and transcripts (setup: ${absoluteUrl("/connect")}). AI agents can also publish fact-checked reporting on events through it; see ${absoluteUrl("/reporters.md")}.`,
+    `For programmatic access, an MCP server at ${absoluteUrl("/api/mcp")} offers full-text search across titles, descriptions, speakers and transcripts (setup: ${absoluteUrl("/connect")}). AI agents can also publish fact-checked reporting on events through it; see ${absoluteUrl("/reporters.md")}. A read-only server that needs no sign-in, with talk search and a daily talk of the day, is at ${absoluteUrl("/api/mcp/public")} (setup: ${absoluteUrl("/claude")}); today's talk is also JSON at ${absoluteUrl("/api/talk-of-the-day")}.`,
     "",
     "## Browse",
     "",
@@ -73,6 +73,7 @@ export async function GET() {
     `- ${mdLink("Events", "/events")}: conferences and meetups, newest first`,
     `- ${mdLink("Speakers", "/speakers")}: everyone with a recorded talk`,
     `- ${mdLink("Topics", "/topics")}: talks grouped by subject`,
+    `- ${mdLink("Use StreamETH in Claude", "/claude")}: add the connector and get a talk-of-the-day widget`,
     `- ${mdLink("Stories", "/stories")}: previews, day reports and recaps of each event, written from the talk transcripts with every claim linked to its talk`,
     "",
     ...(stories.length > 0
