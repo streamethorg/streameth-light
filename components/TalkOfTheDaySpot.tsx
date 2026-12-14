@@ -14,7 +14,7 @@ export default function TalkOfTheDaySpot() {
     .filter((name) => name && !title.includes(name.toLowerCase()))
     .join(", ");
   return (
-    <div className="flex min-w-0 items-center gap-3 text-sm">
+    <div className="flex min-w-0 flex-col gap-1 text-sm sm:flex-row sm:items-center sm:gap-3">
       <Link
         href={v.watchUrl}
         className="group flex min-w-0 flex-1 items-center gap-3"
@@ -28,7 +28,7 @@ export default function TalkOfTheDaySpot() {
           loading="lazy"
           className="aspect-video w-16 shrink-0 rounded-sm object-cover"
         />
-        <p className="min-w-0 truncate">
+        <p className="line-clamp-2 min-w-0 sm:line-clamp-none sm:truncate">
           <span className="font-medium text-accent">Talk of the day</span>
           <span className="text-ink-faint"> · </span>
           <span className="text-ink group-hover:underline">{v.title}</span>
@@ -37,7 +37,7 @@ export default function TalkOfTheDaySpot() {
       </Link>
       <Link
         href="/claude"
-        className="shrink-0 text-ink-dim hover:text-ink hover:underline"
+        className="shrink-0 self-end text-ink-dim hover:text-ink hover:underline sm:self-auto"
       >
         Get this in Claude
       </Link>
