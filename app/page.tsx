@@ -8,6 +8,7 @@ import EventTile from "@/components/EventTile";
 import LiveBlock from "@/components/LiveBlock";
 import SeasonRail from "@/components/SeasonRail";
 import SectionHeader from "@/components/SectionHeader";
+import TalkOfTheDaySpot from "@/components/TalkOfTheDaySpot";
 import {
   eventCover,
   eventFormatCounts,
@@ -110,6 +111,8 @@ export default async function Home({
     return (
       <div className="flex flex-col gap-14 px-4 pb-20 pt-8 sm:px-8">
         {ask && <AskBox key={ask} initialQuestion={ask} />}
+
+        <TalkOfTheDaySpot />
 
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1.85fr)_minmax(0,1fr)_minmax(0,0.72fr)] lg:gap-0 lg:divide-x lg:divide-line">
           <div className="min-w-0 lg:pr-10">
