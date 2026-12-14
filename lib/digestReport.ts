@@ -1,5 +1,5 @@
 import "server-only";
-import { resendGet } from "./email";
+import { resendGet, resendPatch } from "./email";
 import { subscriberStats } from "./digest";
 
 /** The editor's numbers: subscriber counts, and Resend's last event for
@@ -87,4 +87,16 @@ export async function digestReport() {
       tracking: detail?.ok ? { opens: detail.data.open_tracking ?? null, clicks: detail.data.click_tracking ?? null } : null,
     },
   };
+}
+
+/** Turns Resend's open tracking on for the sending domain, so the report
+ * can count opens. Click tracking stays off: it rewrites every link. */
+export async function enableOpenTracking(): Promise<{ ok: boolean; error: string | null }> {
+  const fromDomain = (process.env.DIGEST_FROM ?? "").match(/@([^>\s]+)/)?.[1];
+  const domains = await resendGet<{ data: { id: string; name: string }[] }>("/domains");
+  if (!domains.ok) return { ok: false, error: `${domains.status}: ${domains.error}` };
+  const id = domains.data.data.find((d) => d.name === fromDomain)?.id;
+  if (!id) return { ok: false, error: `No Resend domain for ${fromDomain ?? "DIGEST_FROM"}` };
+  const res = await resendPatch(`/domains/${id}`, { open_tracking: true });
+  return { ok: res.ok, error: res.error };
 }

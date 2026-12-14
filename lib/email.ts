@@ -73,6 +73,16 @@ export async function resendGet<T>(path: string): Promise<{ ok: true; data: T } 
   return { ok: true, data: (await res.json()) as T };
 }
 
+/** A write to Resend's API (domain settings). */
+export async function resendPatch(path: string, body: unknown): Promise<{ ok: boolean; status: number; error: string | null }> {
+  const res = await fetch(`${RESEND_URL}${path}`, {
+    method: "PATCH",
+    headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
+  return { ok: res.ok, status: res.status, error: res.ok ? null : (await res.text()).slice(0, 300) };
+}
+
 export function emailLayout(body: string, footer: string): string {
   return `<!doctype html><html><body style="margin:0;background:#f2f1f6;font-family:Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#140f2e">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px">
