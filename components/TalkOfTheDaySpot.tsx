@@ -7,10 +7,12 @@ import { talkOfTheDayVideo, talkSpeakers } from "@/lib/talkOfTheDay";
 export default function TalkOfTheDaySpot() {
   const v = talkOfTheDayVideo();
   if (!v?.coverImage) return null;
+  // Skip names the title already says ("… I Kevin Jones — Kevin Jones").
+  const title = v.title.toLowerCase();
   const speakers = talkSpeakers(v);
-  const by = speakers.length
-    ? speakers.slice(0, 2).join(", ")
-    : v.eventName || v.orgName;
+  const by = (speakers.length ? speakers.slice(0, 2) : [v.eventName || v.orgName])
+    .filter((name) => name && !title.includes(name.toLowerCase()))
+    .join(", ");
   return (
     <div className="flex min-w-0 items-center gap-3 text-sm">
       <Link
@@ -30,7 +32,7 @@ export default function TalkOfTheDaySpot() {
           <span className="font-medium text-accent">Talk of the day</span>
           <span className="text-ink-faint"> · </span>
           <span className="text-ink group-hover:underline">{v.title}</span>
-          <span className="text-ink-dim"> — {by}</span>
+          {by && <span className="text-ink-dim"> — {by}</span>}
         </p>
       </Link>
       <Link
