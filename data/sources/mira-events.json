@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-14",
-  "seriesCount": 263,
-  "eventCount": 1902,
+  "seriesCount": 265,
+  "eventCount": 1903,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -1394,6 +1394,16 @@
       "id": "recXWxgX6qSfBWyGt",
       "title": "The Florida Family Office & High Net Worth Conference",
       "slug": "TheFloridaFamilyOffice&HighNetWorthConference2027"
+    },
+    {
+      "id": "rec5WHpmIinbIeVyn",
+      "title": "SuperAI Events",
+      "slug": "SuperAIEvents2027"
+    },
+    {
+      "id": "recj0VsMJb6jOeWWH",
+      "title": "Art Basel Miami Events",
+      "slug": "ArtBaselMiamiEvents2027"
     }
   ],
   "events": [
@@ -37196,31 +37206,6 @@
       "seriesName": "Stockholm Fintech Week"
     },
     {
-      "id": "rec83Lv7Qm6wleY3b",
-      "kind": "main",
-      "name": "Global Family Wealth and Investment Forum",
-      "description": "DC Finance, having built one of the world’s most prominent family office communities over 20 years, is excited to announce the second UAE Family Wealth and Global Investment Forum to be held in Dubai.",
-      "startTime": "2027-03-18",
-      "endTime": "2027-03-18",
-      "location": "Dubai, UAE 🇦🇪",
-      "city": "Dubai",
-      "country": "UAE 🇦🇪",
-      "organizer": "DCfinance",
-      "tags": [
-        "Conference",
-        "Multichain"
-      ],
-      "topics": [
-        "TradFi",
-        "Institutional",
-        "VC"
-      ],
-      "website": "https://uae-wealth.com/",
-      "imageUrl": null,
-      "seriesSlug": "AIBCEurasiaEvents2027",
-      "seriesName": "AIBC Eurasia Events"
-    },
-    {
       "id": "reczxGHSTBmSTHvya",
       "kind": "main",
       "name": "Global Blockchain Congress",
@@ -38356,6 +38341,31 @@
       "seriesName": "NY Fintech Week"
     },
     {
+      "id": "rec83Lv7Qm6wleY3b",
+      "kind": "main",
+      "name": "Global Family Wealth and Investment Forum",
+      "description": "DC Finance, having built one of the world’s most prominent family office communities over 20 years, is excited to announce the second UAE Family Wealth and Global Investment Forum to be held in Dubai.",
+      "startTime": "2027-04-15",
+      "endTime": "2027-04-15",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": "DCfinance",
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "VC"
+      ],
+      "website": "https://uae-wealth.com/",
+      "imageUrl": null,
+      "seriesSlug": "AIBCEurasiaEvents2027",
+      "seriesName": "AIBC Eurasia Events"
+    },
+    {
       "id": "reclW32FWQml4y9tm",
       "kind": "main",
       "name": "Digital Assets Forum Abu Dhabi",
@@ -39111,8 +39121,8 @@
       ],
       "website": "https://bankingtransformationsummit.com/",
       "imageUrl": null,
-      "seriesSlug": "SXSWLondonEvents2027",
-      "seriesName": "SXSW London Events"
+      "seriesSlug": "SuperAIEvents2027",
+      "seriesName": "SuperAI Events"
     },
     {
       "id": "recezPNUdgvcycbkN",
@@ -39135,8 +39145,8 @@
       ],
       "website": "https://www.omfif.org/dms2027/",
       "imageUrl": null,
-      "seriesSlug": "SXSWLondonEvents2027",
-      "seriesName": "SXSW London Events"
+      "seriesSlug": "SuperAIEvents2027",
+      "seriesName": "SuperAI Events"
     },
     {
       "id": "rechxAAc1IfMLb5Wl",
@@ -39234,8 +39244,8 @@
       ],
       "website": "https://www.nexgenbanking.com/uk2027/",
       "imageUrl": null,
-      "seriesSlug": "SXSWLondonEvents2027",
-      "seriesName": "SXSW London Events"
+      "seriesSlug": "SuperAIEvents2027",
+      "seriesName": "SuperAI Events"
     },
     {
       "id": "reczAngVxdnxBGcYZ",
@@ -39380,8 +39390,8 @@
       ],
       "website": "https://www.sxswlondon.com/",
       "imageUrl": "https://images.ctfassets.net/ncjvo7rlyfez/2CY4vYYvLFQGVvR98JvkIR/49cd430bea860e92611d6e9559716204/SXSW_London__3_.png",
-      "seriesSlug": "SXSWLondonEvents2027",
-      "seriesName": "SXSW London Events"
+      "seriesSlug": "SuperAIEvents2027",
+      "seriesName": "SuperAI Events"
     },
     {
       "id": "recCeH0jPMb7kQEN9",
@@ -39545,8 +39555,8 @@
       ],
       "website": "https://www.superai.com/london",
       "imageUrl": null,
-      "seriesSlug": "SXSWLondonEvents2027",
-      "seriesName": "SXSW London Events"
+      "seriesSlug": "SuperAIEvents2027",
+      "seriesName": "SuperAI Events"
     },
     {
       "id": "rec0EGmchsjS4P2yJ",
@@ -41189,7 +41199,7 @@
     {
       "id": "rectzWoJ4Jt5zb3CU",
       "kind": "main",
-      "name": "Money 20/20 USA",
+      "name": "Money 20/20 Middle East",
       "description": "ABOUT MONEY20/20 MIDDLE EAST\nThe future of fintech runs through Riyadh – the gateway to one of the world’s fastest-moving financial markets, where global players and regional decision-makers come together to build what’s next.\n\nWhy attend Money20/20 Middle East?\nThis is where the region’s money ecosystem gets business done. Banks, Big Tech, fintechs, regulators, startups and investors – everyone that matters, all in one place. Strategies are shaped, connections are made and deals happen fast.",
       "startTime": "2027-09-14",
       "endTime": "2027-09-16",
@@ -41932,8 +41942,8 @@
       "kind": "main",
       "name": "MERGE Madrid",
       "description": "MERGE Madrid 2026 (Oct 27-29) — 5,000 attendees, +200 speakers. The conference where banks, regulators and the crypto ecosystem shape the future of finance and the Internet. Buy your ticket.",
-      "startTime": "2027-10-27",
-      "endTime": "2027-10-29",
+      "startTime": "2027-10-26",
+      "endTime": "2027-10-28",
       "location": "Madrid, Spain 🇪🇸",
       "city": "Madrid",
       "country": "Spain 🇪🇸",
@@ -42287,6 +42297,28 @@
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "recoEiMvFELzxNcb3",
+      "kind": "main",
+      "name": "Art Basel Miami",
+      "description": "Art Basel in America at Miami Beach ranks as the premier art show of the Americas offering a premier platform for renowned artists and galleries.",
+      "startTime": "2027-12-03",
+      "endTime": "2027-12-05",
+      "location": "Miami, USA 🇺🇸",
+      "city": "Miami",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other"
+      ],
+      "topics": [
+        "Other"
+      ],
+      "website": "https://www.artbasel.com/miami-beach",
+      "imageUrl": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/cms/A_Hero.jpg",
+      "seriesSlug": "ArtBaselMiamiEvents2027",
+      "seriesName": "Art Basel Miami Events"
     },
     {
       "id": "recDdW7K9VAiY4idG",
