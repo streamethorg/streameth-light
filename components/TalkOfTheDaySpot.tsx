@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { talkOfTheDayVideo } from "@/lib/talkOfTheDay";
+import { talkOfTheDayVideo, talkSpeakers } from "@/lib/talkOfTheDay";
 
 /** The homepage's talk-of-the-day line: a small thumbnail and one line,
  * the same pick as /api/talk-of-the-day, linking to the canonical watch
@@ -7,8 +7,9 @@ import { talkOfTheDayVideo } from "@/lib/talkOfTheDay";
 export default function TalkOfTheDaySpot() {
   const v = talkOfTheDayVideo();
   if (!v?.coverImage) return null;
-  const by = v.speakers.length
-    ? v.speakers.slice(0, 2).join(", ")
+  const speakers = talkSpeakers(v);
+  const by = speakers.length
+    ? speakers.slice(0, 2).join(", ")
     : v.eventName || v.orgName;
   return (
     <div className="flex min-w-0 items-center gap-3 text-sm">

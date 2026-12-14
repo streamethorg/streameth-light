@@ -45,9 +45,26 @@ function candidates(): UnifiedVideo[] {
   );
 }
 
+// Some uploads credit the topics their title lists ("Privacy Onchain: …,
+// Zero-Knowledge Proofs and Financial Privacy") as speakers. A "name" made
+// only of these words is a topic, not a person ("DeFi Dave" still counts).
+const TOPIC_WORDS = new Set(
+  ("privacy onchain on-chain proof proofs zero-knowledge zk financial finance " +
+    "blockchain ethereum crypto defi web3 ai protocol protocols network security " +
+    "data scaling layer governance identity smart contract contracts token tokens " +
+    "infrastructure confidential transactions future summit panel keynote x").split(" ")
+);
+
+/** The talk's speakers, without topic phrases misread as names. */
+export function talkSpeakers(v: UnifiedVideo): string[] {
+  return v.speakers.filter(
+    (name) => !name.split(/\s+/).every((w) => TOPIC_WORDS.has(w.toLowerCase()))
+  );
+}
+
 /** Named speakers and a known length make a better widget. */
 function complete(v: UnifiedVideo): boolean {
-  return v.speakers.length > 0 && v.durationSeconds !== null;
+  return talkSpeakers(v).length > 0 && v.durationSeconds !== null;
 }
 
 /** A day's pool: talks published before it, from the narrowest recent
@@ -153,7 +170,7 @@ export async function talkOfTheDay(now = Date.now()): Promise<TalkOfTheDay | nul
     date: new Date(day * DAY_MS).toISOString().slice(0, 10),
     id: v.id,
     title: v.title,
-    speakers: v.speakers,
+    speakers: talkSpeakers(v),
     event: v.eventName || v.orgName,
     channel: v.orgName,
     publishedAt: v.publishedAt > 0 ? new Date(v.publishedAt).toISOString().slice(0, 10) : null,
