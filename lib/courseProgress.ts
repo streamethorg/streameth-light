@@ -74,3 +74,11 @@ export function subscribeTalkEnded(onEnded: (videoId: string) => void) {
   window.addEventListener(ENDED_EVENT, listener);
   return () => window.removeEventListener(ENDED_EVENT, listener);
 }
+
+/** A talk's watch page, opened as part of a course: the page shows the
+ * course's playlist instead of related videos. Only ever navigated to on
+ * click (CourseTalkLink), never put in a crawlable href, so search engines
+ * see one URL per talk. The canonical stays the plain /watch/<id>. */
+export function courseWatchPath(videoId: string, slug: string): string {
+  return `/watch/${videoId}?course=${encodeURIComponent(slug)}`;
+}

@@ -1,9 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { useCallback, useEffect, useMemo, useSyncExternalStore } from "react";
+import CourseTalkLink from "@/components/CourseTalkLink";
 import { usePodcastPlayer, type PodcastTrack } from "@/components/PodcastPlayerProvider";
 import {
+  courseWatchPath,
   parseProgress,
   readProgressRaw,
   resetProgress,
@@ -21,13 +22,11 @@ export interface CoursePlayerTalk {
   note: string;
   lengthLabel: string;
   coverImage: string | null;
-  href: string;
-  watchUrl: string;
 }
 
 type YoutubeTrack = Extract<PodcastTrack, { source: "youtube" }>;
 
-function toTrack(talk: CoursePlayerTalk): YoutubeTrack | null {
+function toTrack(talk: CoursePlayerTalk, slug: string): YoutubeTrack | null {
   if (!talk.youtubeId) return null;
   return {
     source: "youtube",
@@ -35,7 +34,9 @@ function toTrack(talk: CoursePlayerTalk): YoutubeTrack | null {
     title: talk.title,
     orgName: [talk.speaker, talk.event].filter(Boolean).join(" · "),
     coverImage: talk.coverImage,
-    watchUrl: talk.watchUrl,
+    // The Listen player links back to the video inside the course. Only
+    // rendered after a click, so it never puts a ?course= URL in the HTML.
+    watchUrl: courseWatchPath(talk.id, slug),
     videoId: talk.youtubeId,
   };
 }
@@ -49,7 +50,7 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
   const raw = useSyncExternalStore(subscribeProgress, () => readProgressRaw(slug), () => "[]");
   const done = useMemo(() => parseProgress(raw), [raw]);
 
-  const tracks = useMemo(() => talks.map(toTrack).filter((t): t is YoutubeTrack => t !== null), [talks]);
+  const tracks = useMemo(() => talks.map((t) => toTrack(t, slug)).filter((t): t is YoutubeTrack => t !== null), [talks, slug]);
   const nextTalk = talks.find((t) => !done.has(t.id) && t.youtubeId) ?? null;
   const doneCount = talks.filter((t) => done.has(t.id)).length;
   const allDone = doneCount === talks.length;
@@ -72,7 +73,7 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
 
   const play = useCallback(
     (talk: CoursePlayerTalk) => {
-      const track = toTrack(talk);
+      const track = toTrack(talk, slug);
       if (!track) return;
       player.playTrack(track, 0, {
         tracks,
@@ -148,7 +149,7 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
               >
                 {isDone ? "✓" : i + 1}
               </span>
-              <Link href={talk.href} className="hidden shrink-0 sm:block">
+              <CourseTalkLink videoId={talk.id} slug={slug} className="hidden shrink-0 sm:block">
                 {talk.coverImage ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
@@ -160,14 +161,15 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
                 ) : (
                   <div className="aspect-video w-40 rounded-sm bg-panel-raised" />
                 )}
-              </Link>
+              </CourseTalkLink>
               <div className="flex min-w-0 flex-1 flex-col gap-1">
-                <Link
-                  href={talk.href}
+                <CourseTalkLink
+                  videoId={talk.id}
+                  slug={slug}
                   className={`font-semibold leading-snug hover:text-accent ${isCurrent ? "text-accent" : "text-ink"}`}
                 >
                   {talk.title}
-                </Link>
+                </CourseTalkLink>
                 <p className="text-sm text-ink-dim">
                   {[talk.speaker, talk.event, talk.lengthLabel].filter(Boolean).join(" · ")}
                 </p>
@@ -183,12 +185,13 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
                       {isPlaying ? "Pause" : isCurrent ? "Resume" : "Listen"}
                     </button>
                   )}
-                  <Link
-                    href={talk.href}
+                  <CourseTalkLink
+                    videoId={talk.id}
+                    slug={slug}
                     className="flex h-8 items-center rounded-sm px-3 text-sm font-medium text-ink-dim hover:text-ink"
                   >
                     Watch
-                  </Link>
+                  </CourseTalkLink>
                   <button
                     type="button"
                     onClick={() => setTalkDone(slug, talk.id, !isDone)}
