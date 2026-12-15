@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-12-14",
-  "seriesCount": 265,
-  "eventCount": 1903,
+  "importedAt": "2026-12-15",
+  "seriesCount": 266,
+  "eventCount": 1909,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -1404,6 +1404,11 @@
       "id": "recj0VsMJb6jOeWWH",
       "title": "Art Basel Miami Events",
       "slug": "ArtBaselMiamiEvents2027"
+    },
+    {
+      "id": "reczAvwT77ReEWPQG",
+      "title": "UK FinTech Week",
+      "slug": "UKFinTechWeek2027"
     }
   ],
   "events": [
@@ -34890,6 +34895,31 @@
       "seriesName": "Blockchain Life Week"
     },
     {
+      "id": "recdHgjUk3C8WBF5V",
+      "kind": "main",
+      "name": "Next Block Expo",
+      "description": "Next Block Expo 2027 – Finance Special Edition\nMay 18–19, 2027 · 📍 Multikino Złote Tarasy, Warsaw\n\nPoland's leading Web3 event goes beyond blockchain. Two days of fintech, trading, digital assets, AI and capital, with three stages, 1:1 networking and an after-party.\n\n",
+      "startTime": "2026-12-14",
+      "endTime": "2026-12-14",
+      "location": "Warsaw, Poland 🇵🇱",
+      "city": "Warsaw",
+      "country": "Poland 🇵🇱",
+      "organizer": "Next Block Expo",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "DeFi",
+        "TradFi",
+        "Markets"
+      ],
+      "website": "https://nextblockexpo.com/",
+      "imageUrl": "https://sbcbnzaajijsbkrjsmec.supabase.co/storage/v1/object/public/event_submission_banners/NextBlockExpo_2026-12-14T08-49.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec3HURNk7kgrtQfU",
       "kind": "main",
       "name": "Family Office Super Summit",
@@ -36354,6 +36384,26 @@
       ],
       "website": "https://za27.adoptingbitcoin.org/",
       "imageUrl": "https://cdn.prod.website-files.com/6a048dadc189bf2603d2ee72/6a0d00186853e55e2edd77c3_web-opengraph.webp",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recVYtch3Onv77XY9",
+      "kind": "main",
+      "name": "Governmental Affairs Conference",
+      "description": "Governmental Affairs Conference (GAC) 2027 is the credit union industry's premier advocacy event. Thousands of credit union leaders and advocates come together with policymakers to shape public policy through powerful general sessions and Capitol Hill meetings, all anchored by the largest exhibit hall in the credit union industry.",
+      "startTime": "2027-02-28",
+      "endTime": "2027-03-04",
+      "location": "Washington DC, USA 🇺🇸",
+      "city": "Washington DC",
+      "country": "USA 🇺🇸",
+      "organizer": "Americas Credit Unions",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.americascreditunions.org/events-training/conference/governmental-affairs-conference",
+      "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -38170,8 +38220,8 @@
       "topics": [],
       "website": "https://www.conv3rgence.com/",
       "imageUrl": null,
-      "seriesSlug": "LondonAprilEvents2027",
-      "seriesName": "London April Events"
+      "seriesSlug": "UKFinTechWeek2027",
+      "seriesName": "UK FinTech Week"
     },
     {
       "id": "recgWLNJ9ZBvA8sZC",
@@ -38391,6 +38441,30 @@
       "seriesName": "DAF Abu Dhabi Events"
     },
     {
+      "id": "rec68uIUcggLqm1nt",
+      "kind": "main",
+      "name": "UK FinTech Week",
+      "description": "UK FinTech Week returns on 19th April – 23rd April, 2027 with its flagship event, IFGS, kick-starting the week long programme of events that will deliver world class content, thought leadership and ample networking opportunities for the entire UK FinTech ecosystem.",
+      "startTime": "2027-04-17",
+      "endTime": "2027-04-25",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "Innovate Finance",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "VC",
+        "Other"
+      ],
+      "website": "https://www.innovatefinance.com/ukfintechweek/",
+      "imageUrl": null,
+      "seriesSlug": "UKFinTechWeek2027",
+      "seriesName": "UK FinTech Week"
+    },
+    {
       "id": "rec6SfxnY2u21gaMp",
       "kind": "main",
       "name": "GAIM Ops",
@@ -38508,6 +38582,28 @@
       "seriesName": "TOKEN2049 Dubai Events"
     },
     {
+      "id": "recVA34GVH9EFFvZd",
+      "kind": "main",
+      "name": "IFGS",
+      "description": "Where Decision Makers Meet",
+      "startTime": "2027-04-20",
+      "endTime": "2027-04-20",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "Innovate Finance",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://www.innovatefinance.com/ifgs2027/",
+      "imageUrl": null,
+      "seriesSlug": "UKFinTechWeek2027",
+      "seriesName": "UK FinTech Week"
+    },
+    {
       "id": "recwcYSDCBH1Am2dU",
       "kind": "main",
       "name": "TOKEN2049 Dubai",
@@ -38548,8 +38644,8 @@
       "topics": [],
       "website": "https://pay360event.com/",
       "imageUrl": "https://cdn.asp.events/CLIENT_Nineteen_F7A1E73F_5056_B725_6BE81DEAAC036B43/sites/pay360-2027/media/PAY360-Global-Open-Graph-Image.png/fit-in/1200x630/filters:no_upscale()",
-      "seriesSlug": "LondonAprilEvents2027",
-      "seriesName": "London April Events"
+      "seriesSlug": "UKFinTechWeek2027",
+      "seriesName": "UK FinTech Week"
     },
     {
       "id": "recCOCOXLrB1QEseq",
@@ -38572,8 +38668,8 @@
       ],
       "website": "https://www.marcusevans.com/conferences/mlquantitativefinance",
       "imageUrl": null,
-      "seriesSlug": "LondonAprilEvents2027",
-      "seriesName": "London April Events"
+      "seriesSlug": "UKFinTechWeek2027",
+      "seriesName": "UK FinTech Week"
     },
     {
       "id": "recWe7VeFKkfkYaUw",
@@ -40015,6 +40111,30 @@
       "seriesName": "WAIB Summit Events"
     },
     {
+      "id": "recGLDlMewEM91lZl",
+      "kind": "main",
+      "name": "EDGE",
+      "description": "Sharpen your strategy.\nAccelerate your growth.",
+      "startTime": "2027-06-08",
+      "endTime": "2027-06-10",
+      "location": "Florida, USA 🇺🇸",
+      "city": "Florida",
+      "country": "USA 🇺🇸",
+      "organizer": "SuperReturn",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "VC",
+        "AI"
+      ],
+      "website": "https://informaconnect.com/edge/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec59bkY8JcFklo9X",
       "kind": "main",
       "name": "The AI Summit London",
@@ -40198,6 +40318,30 @@
         "AI"
       ],
       "website": "https://www.acceleratetomorrow.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recV5hWlP5dvc5tAx",
+      "kind": "main",
+      "name": "EBAday",
+      "description": "Europe's Leading Annual Summit for Payments and Transaction Banking Executives",
+      "startTime": "2027-06-15",
+      "endTime": "2027-06-16",
+      "location": "Rome, Italy 🇮🇹",
+      "city": "Rome",
+      "country": "Italy 🇮🇹",
+      "organizer": "finextra",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "Other"
+      ],
+      "website": "https://www.ebaday.com/",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
