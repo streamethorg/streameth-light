@@ -6,6 +6,7 @@ import { SITE_NAME } from "@/lib/social";
 import { absoluteUrl } from "@/lib/seo";
 import { eventFormatCounts, getSeasonEvent, getSeasonEventByPath } from "@/lib/season";
 import { listRecentStories } from "@/lib/stories";
+import { courseStats, listCourses } from "@/lib/courses";
 
 // The archive data only changes with a deploy, but stories are published
 // while the site runs, so the file is rebuilt hourly (as the sitemap is).
@@ -56,6 +57,7 @@ export async function GET() {
   const channels = listChannelSummaries();
   const speakers = listSpeakers().slice(0, MAX_SPEAKERS);
   const topics = listTopics().slice(0, MAX_TOPICS);
+  const courses = listCourses();
   const stories = await listRecentStories(MAX_STORIES).catch(() => []);
 
   const lines = [
@@ -74,8 +76,17 @@ export async function GET() {
     `- ${mdLink("Speakers", "/speakers")}: everyone with a recorded talk`,
     `- ${mdLink("Topics", "/topics")}: talks grouped by subject`,
     `- ${mdLink("Use StreamETH in Claude", "/claude")}: add the connector and get a talk-of-the-day widget`,
+    `- ${mdLink("Courses", "/courses")}: free Ethereum courses, each an ordered list of the best talks on one subject`,
     `- ${mdLink("Stories", "/stories")}: previews, day reports and recaps of each event, written from the talk transcripts with every claim linked to its talk`,
     "",
+    ...(courses.length > 0
+      ? [
+          "## Courses",
+          "",
+          ...courses.map((c) => `- ${mdLink(c.title, `/courses/${c.slug}`)}: ${courseStats(c)}. ${c.summary}`),
+          "",
+        ]
+      : []),
     ...(stories.length > 0
       ? [
           "## Stories",
