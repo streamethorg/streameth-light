@@ -3,13 +3,13 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import CourseTalkLink from "@/components/CourseTalkLink";
-import { useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import {
-  parseProgress,
-  readProgressRaw,
+  courseSignInPath,
+  courseWatchPath,
   setTalkDone,
-  subscribeProgress,
   subscribeTalkEnded,
+  useCourseProgress,
 } from "@/lib/courseProgress";
 
 export interface WatchCourseTalk {
@@ -68,8 +68,9 @@ export function CourseInline({ courses, videoId }: { courses: WatchCourse[]; vid
 }
 
 function CoursePlaylist({ course, videoId, scroll = false }: { course: WatchCourse; videoId: string; scroll?: boolean }) {
-  const raw = useSyncExternalStore(subscribeProgress, () => readProgressRaw(course.slug), () => "[]");
-  const done = useMemo(() => parseProgress(raw), [raw]);
+  const progress = useCourseProgress(course.slug);
+  const { done } = progress;
+  const signedIn = progress.status === "ready";
   const [endedId, setEndedId] = useState<string | null>(null);
   const ended = endedId === videoId;
 
@@ -78,10 +79,10 @@ function CoursePlaylist({ course, videoId, scroll = false }: { course: WatchCour
   useEffect(() => {
     return subscribeTalkEnded((id) => {
       if (id !== videoId) return;
-      setTalkDone(course.slug, id, true);
+      setTalkDone(course.slug, id, true, course.talks.length);
       setEndedId(id);
     });
-  }, [course.slug, videoId]);
+  }, [course.slug, course.talks.length, videoId]);
 
   const index = course.talks.findIndex((t) => t.id === videoId);
   const next = course.talks[index + 1] ?? null;
@@ -98,20 +99,37 @@ function CoursePlaylist({ course, videoId, scroll = false }: { course: WatchCour
         </Link>
         <div className="flex items-center justify-between gap-3 text-sm text-ink-dim">
           <span className="tabular-nums">
-            Talk {index + 1} of {total} · {doneCount} of {total} done
+            Talk {index + 1} of {total}
+            {signedIn && ` · ${doneCount} of ${total} done`}
           </span>
-          <button
-            type="button"
-            onClick={() => setTalkDone(course.slug, videoId, !currentDone)}
-            aria-pressed={currentDone}
-            className="shrink-0 font-medium hover:text-ink"
-          >
-            {currentDone ? "Mark as not done" : "Mark as done"}
-          </button>
+          {signedIn && (
+            <button
+              type="button"
+              onClick={() => setTalkDone(course.slug, videoId, !currentDone, total)}
+              aria-pressed={currentDone}
+              className="shrink-0 font-medium hover:text-ink"
+            >
+              {currentDone ? "Mark as not done" : "Mark as done"}
+            </button>
+          )}
         </div>
-        <div className="h-1 w-full overflow-hidden rounded-full bg-panel-raised" aria-hidden="true">
-          <div className="h-full bg-accent transition-[width]" style={{ width: `${(doneCount / total) * 100}%` }} />
-        </div>
+        {signedIn ? (
+          <div className="h-1 w-full overflow-hidden rounded-full bg-panel-raised" aria-hidden="true">
+            <div className="h-full bg-accent transition-[width]" style={{ width: `${(doneCount / total) * 100}%` }} />
+          </div>
+        ) : (
+          progress.status === "signed-out" && (
+            <p className="text-sm text-ink-dim">
+              <Link
+                href={courseSignInPath(courseWatchPath(videoId, course.slug))}
+                className="font-medium text-accent hover:underline"
+              >
+                Sign in
+              </Link>{" "}
+              to start this course and save your progress.
+            </p>
+          )
+        )}
       </div>
 
       <div className={`rounded-sm border p-3 ${ended ? "border-accent" : "border-line"}`}>
