@@ -8,6 +8,7 @@ import { usePodcastPlayer, type PodcastTrack } from "@/components/PodcastPlayerP
 import { YOUTUBE_PLYR_OPTIONS, loadPlyr, playWithSound, type PlyrInstance } from "@/lib/plyrYoutube";
 import { actionButtonClass, WATCH_ACTIONS_SLOT_ID } from "@/components/ActionButton";
 import { createViewTracker, type ViewTracker } from "@/lib/viewTracking";
+import { announceTalkEnded } from "@/lib/courseProgress";
 
 export default function YoutubeSessionPlayer({
   videoId,
@@ -46,7 +47,10 @@ export default function YoutubeSessionPlayer({
       const views = createViewTracker({ videoId: track.id, source: "youtube", mode: "video" });
       plyr.on("playing", () => views.playing());
       plyr.on("pause", () => views.paused());
-      plyr.on("ended", () => views.paused());
+      plyr.on("ended", () => {
+        views.paused();
+        announceTalkEnded(track.id);
+      });
       plyr.on("timeupdate", () => views.progress(plyr.currentTime, plyr.duration));
       tracker = views;
       inlinePlayerRef.current = plyr;

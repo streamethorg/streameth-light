@@ -21,8 +21,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return buildMetadata({
     title: `${course.title} — a StreamETH course`,
     description: truncate(`${courseStats(course)}. ${course.summary}`, 160),
-    image: course.talks[0]?.video.coverImage ?? undefined,
     path: `/courses/${course.slug}`,
+    fileImage: true,
   });
 }
 
@@ -41,11 +41,9 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
     note: t.note,
     lengthLabel: video.durationSeconds ? formatTimecode(video.durationSeconds) : "",
     coverImage: video.coverImage,
-    // Link straight to the canonical watch page, never a redirecting URL.
-    href: `/watch/${video.id}`,
-    watchUrl: `/watch/${video.id}`,
   }));
-  const talkPaths = talks.map((t) => t.href);
+  // Structured data lists the canonical watch pages, without ?course.
+  const talkPaths = talks.map((t) => `/watch/${t.id}`);
 
   return (
     <div className="flex flex-1 flex-col">

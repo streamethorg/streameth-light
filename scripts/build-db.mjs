@@ -11,6 +11,7 @@ import { cleanAutoLabels } from "../lib/autoLabels.mjs";
 import { videoFormat } from "../lib/videoFormat.mjs";
 import { speakersFromDescription } from "../lib/descriptionSpeakers.mjs";
 import { inCoverage } from "../lib/seasonCore.mjs";
+import { bestQuote } from "../lib/transcriptQuote.mjs";
 import { loadSeasonEvents } from "./seasonData.mjs";
 
 const DATA_DIR = join(process.cwd(), "data");
@@ -335,6 +336,16 @@ db.exec(`
   );
 `);
 
+// Each talk's best quotable sentence (lib/transcriptQuote.mjs), for the
+// talk-of-the-day widget: picked here, where the transcripts are, so the
+// daily pick needs no transcript fetch. Talks with no good sentence have no row.
+db.exec(`CREATE TABLE video_quotes (id TEXT PRIMARY KEY, quote TEXT NOT NULL)`);
+const insertQuote = db.prepare("INSERT OR IGNORE INTO video_quotes (id, quote) VALUES (?, ?)");
+function storeQuote(id, transcript) {
+  const quote = bestQuote(transcript);
+  if (quote) insertQuote.run(id, quote);
+}
+
 for (const o of organizationsRaw) {
   db.prepare(
     "INSERT INTO organizations (id, slug, name, logo) VALUES (?, ?, ?, ?)"
@@ -456,6 +467,7 @@ for (const s of sessions) {
     org?.name ?? "",
     event?.name ?? ""
   );
+  storeQuote(s._id, transcript);
   streamethCount++;
 }
 
@@ -612,6 +624,7 @@ for (const [channelSlug, videos] of Object.entries(youtubeVideosBySlug)) {
       v.liveStatus ?? null
     );
     insertFts.run(youtubeRowid, v.title ?? "", descriptionSearchText, speakerNames, topics, orgName, "");
+    storeQuote(id, transcript);
     youtubeCount++;
   }
 }

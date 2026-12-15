@@ -18,6 +18,7 @@ import {
   type PlyrOptions,
 } from "@/lib/plyrYoutube";
 import { createViewTracker, type ViewTracker } from "@/lib/viewTracking";
+import { announceTalkEnded } from "@/lib/courseProgress";
 
 interface StreamethTrack {
   source: "streameth";
@@ -251,6 +252,7 @@ export default function PodcastPlayerProvider({ children }: { children: React.Re
     endedRef.current = () => {
       const queue = queueRef.current;
       const finished = trackRef.current;
+      if (finished) announceTalkEnded(finished.id);
       if (!queue || !finished) return;
       queue.onFinished?.(finished);
       const i = queue.tracks.findIndex((t) => t.id === finished.id);

@@ -10,11 +10,16 @@ export const SITE_URL =
       ? `https://${process.env.VERCEL_URL}`
       : "http://localhost:3000");
 
+/** The site-wide share card, app/opengraph-image.tsx (1200x630). */
+const DEFAULT_IMAGE = "/opengraph-image";
+
 // Builds a page's `openGraph`/`twitter` metadata. Next.js doesn't deep-merge
 // `openGraph`/`twitter` objects between a layout and a page — a page that
 // sets either one replaces the parent's wholesale — so every generateMetadata
 // that wants social cards needs to set title/description/images itself
-// rather than relying on inheriting them from app/layout.tsx.
+// rather than relying on inheriting them from app/layout.tsx. A page with no
+// image of its own gets the site card (app/opengraph-image.tsx), so every
+// share shows a large image.
 export function buildMetadata({
   title,
   description,
@@ -22,6 +27,7 @@ export function buildMetadata({
   path,
   type = "website",
   alternateMarkdown,
+  fileImage = false,
 }: {
   title: string;
   description?: string;
@@ -32,7 +38,11 @@ export function buildMetadata({
   type?: "website" | "video.other" | "profile" | "article";
   /** A plain-markdown copy of the page for AI crawlers (see /watch/[id].md). */
   alternateMarkdown?: string;
+  /** The route has its own opengraph-image and twitter-image files, which
+   * Next adds to the page itself. */
+  fileImage?: boolean;
 }): Metadata {
+  const shareImage = fileImage ? undefined : (image ?? DEFAULT_IMAGE);
   return {
     title,
     description,
@@ -50,13 +60,15 @@ export function buildMetadata({
       siteName: SITE_NAME,
       type,
       ...(path ? { url: path } : {}),
-      ...(image ? { images: [{ url: image }] } : {}),
+      ...(shareImage
+        ? { images: [shareImage === DEFAULT_IMAGE ? { url: shareImage, width: 1200, height: 630 } : { url: shareImage }] }
+        : {}),
     },
     twitter: {
-      card: image ? "summary_large_image" : "summary",
+      card: "summary_large_image",
       title,
       description,
-      ...(image ? { images: [image] } : {}),
+      ...(shareImage ? { images: [shareImage] } : {}),
     },
   };
 }

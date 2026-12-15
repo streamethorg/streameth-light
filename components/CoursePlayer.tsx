@@ -1,14 +1,16 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useMemo } from "react";
+import CourseTalkLink from "@/components/CourseTalkLink";
 import { usePodcastPlayer, type PodcastTrack } from "@/components/PodcastPlayerProvider";
 import {
-  parseProgress,
-  readProgressRaw,
+  courseSignInPath,
+  courseWatchPath,
+  recordCourseStart,
   resetProgress,
   setTalkDone,
-  subscribeProgress,
+  useCourseProgress,
 } from "@/lib/courseProgress";
 
 export interface CoursePlayerTalk {
@@ -21,13 +23,11 @@ export interface CoursePlayerTalk {
   note: string;
   lengthLabel: string;
   coverImage: string | null;
-  href: string;
-  watchUrl: string;
 }
 
 type YoutubeTrack = Extract<PodcastTrack, { source: "youtube" }>;
 
-function toTrack(talk: CoursePlayerTalk): YoutubeTrack | null {
+function toTrack(talk: CoursePlayerTalk, slug: string): YoutubeTrack | null {
   if (!talk.youtubeId) return null;
   return {
     source: "youtube",
@@ -35,21 +35,25 @@ function toTrack(talk: CoursePlayerTalk): YoutubeTrack | null {
     title: talk.title,
     orgName: [talk.speaker, talk.event].filter(Boolean).join(" · "),
     coverImage: talk.coverImage,
-    watchUrl: talk.watchUrl,
+    // The Listen player links back to the video inside the course. Only
+    // rendered after a click, so it never puts a ?course= URL in the HTML.
+    watchUrl: courseWatchPath(talk.id, slug),
     videoId: talk.youtubeId,
   };
 }
 
 /** A course's talks in order, with listen buttons that play the whole course
  * as a queue in the audio player (each talk starts the next when it ends),
- * and per-talk progress saved in this browser. */
+ * and per-talk progress saved to the viewer's account (signing in is needed
+ * to start the course and keep progress; the talks stay open to everyone). */
 export default function CoursePlayer({ slug, talks }: { slug: string; talks: CoursePlayerTalk[] }) {
   const player = usePodcastPlayer();
   const { prepareYoutube } = player;
-  const raw = useSyncExternalStore(subscribeProgress, () => readProgressRaw(slug), () => "[]");
-  const done = useMemo(() => parseProgress(raw), [raw]);
+  const progress = useCourseProgress(slug);
+  const { done } = progress;
+  const signedIn = progress.status === "ready";
 
-  const tracks = useMemo(() => talks.map(toTrack).filter((t): t is YoutubeTrack => t !== null), [talks]);
+  const tracks = useMemo(() => talks.map((t) => toTrack(t, slug)).filter((t): t is YoutubeTrack => t !== null), [talks, slug]);
   const nextTalk = talks.find((t) => !done.has(t.id) && t.youtubeId) ?? null;
   const doneCount = talks.filter((t) => done.has(t.id)).length;
   const allDone = doneCount === talks.length;
@@ -72,14 +76,14 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
 
   const play = useCallback(
     (talk: CoursePlayerTalk) => {
-      const track = toTrack(talk);
+      const track = toTrack(talk, slug);
       if (!track) return;
       player.playTrack(track, 0, {
         tracks,
-        onFinished: (finished) => setTalkDone(slug, finished.id, true),
+        onFinished: (finished) => setTalkDone(slug, finished.id, true, talks.length),
       });
     },
-    [player, slug, tracks]
+    [player, slug, tracks, talks.length]
   );
 
   const mainTalk = nextTalk ?? talks.find((t) => t.youtubeId);
@@ -87,51 +91,67 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="flex flex-col gap-3 rounded-sm border border-line p-4 sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex min-w-0 flex-1 flex-col gap-2">
-          <p className="text-sm font-medium text-ink">
-            {allDone
-              ? "You've finished this course."
-              : doneCount === 0
-                ? `${talks.length} talks, in order.`
-                : `${doneCount} of ${talks.length} talks done.`}
-            {nextTalk && doneCount > 0 && (
-              <span className="text-ink-dim"> Up next: {nextTalk.title}</span>
-            )}
-          </p>
-          <div
-            className="h-1.5 w-full max-w-md overflow-hidden rounded-full bg-line"
-            role="progressbar"
-            aria-label="Course progress"
-            aria-valuemin={0}
-            aria-valuemax={talks.length}
-            aria-valuenow={doneCount}
+      {progress.status === "signed-out" ? (
+        <div className="flex flex-col gap-3 rounded-sm border border-line p-4 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-sm font-medium text-ink">Sign in to start this course and save your progress.</p>
+          <Link
+            href={courseSignInPath(`/courses/${slug}`)}
+            className="flex h-10 shrink-0 items-center justify-center rounded-sm bg-accent px-4 text-sm font-semibold text-accent-ink hover:opacity-90"
           >
-            <div className="h-full bg-accent" style={{ width: `${(doneCount / talks.length) * 100}%` }} />
+            Sign in
+          </Link>
+        </div>
+      ) : (
+        <div className="flex flex-col gap-3 rounded-sm border border-line p-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex min-w-0 flex-1 flex-col gap-2">
+            <p className="text-sm font-medium text-ink">
+              {allDone
+                ? "You've finished this course."
+                : doneCount === 0
+                  ? `${talks.length} talks, in order.`
+                  : `${doneCount} of ${talks.length} talks done.`}
+              {nextTalk && doneCount > 0 && (
+                <span className="text-ink-dim"> Up next: {nextTalk.title}</span>
+              )}
+            </p>
+            <div
+              className="h-1.5 w-full max-w-md overflow-hidden rounded-full bg-line"
+              role="progressbar"
+              aria-label="Course progress"
+              aria-valuemin={0}
+              aria-valuemax={talks.length}
+              aria-valuenow={doneCount}
+            >
+              <div className="h-full bg-accent" style={{ width: `${(doneCount / talks.length) * 100}%` }} />
+            </div>
+          </div>
+          <div className="flex items-center gap-3">
+            {signedIn && doneCount > 0 && (
+              <button
+                type="button"
+                onClick={() => resetProgress(slug)}
+                className="text-sm text-ink-dim underline-offset-2 hover:text-ink hover:underline"
+              >
+                Reset progress
+              </button>
+            )}
+            {mainTalk && (
+              <button
+                type="button"
+                disabled={!signedIn}
+                onClick={() => {
+                  recordCourseStart(slug);
+                  play(allDone ? talks[0] : mainTalk);
+                }}
+                className="flex h-10 items-center gap-2 rounded-sm bg-accent px-4 text-sm font-semibold text-accent-ink hover:opacity-90 disabled:opacity-50"
+              >
+                <PlayGlyph />
+                {mainLabel}
+              </button>
+            )}
           </div>
         </div>
-        <div className="flex items-center gap-3">
-          {doneCount > 0 && (
-            <button
-              type="button"
-              onClick={() => resetProgress(slug)}
-              className="text-sm text-ink-dim underline-offset-2 hover:text-ink hover:underline"
-            >
-              Reset progress
-            </button>
-          )}
-          {mainTalk && (
-            <button
-              type="button"
-              onClick={() => (allDone ? play(talks[0]) : play(mainTalk))}
-              className="flex h-10 items-center gap-2 rounded-sm bg-accent px-4 text-sm font-semibold text-accent-ink hover:opacity-90"
-            >
-              <PlayGlyph />
-              {mainLabel}
-            </button>
-          )}
-        </div>
-      </div>
+      )}
 
       <ol className="flex flex-col divide-y divide-line border-y border-line">
         {talks.map((talk, i) => {
@@ -148,7 +168,7 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
               >
                 {isDone ? "✓" : i + 1}
               </span>
-              <Link href={talk.href} className="hidden shrink-0 sm:block">
+              <CourseTalkLink videoId={talk.id} slug={slug} className="hidden shrink-0 sm:block">
                 {talk.coverImage ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
@@ -160,14 +180,15 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
                 ) : (
                   <div className="aspect-video w-40 rounded-sm bg-panel-raised" />
                 )}
-              </Link>
+              </CourseTalkLink>
               <div className="flex min-w-0 flex-1 flex-col gap-1">
-                <Link
-                  href={talk.href}
+                <CourseTalkLink
+                  videoId={talk.id}
+                  slug={slug}
                   className={`font-semibold leading-snug hover:text-accent ${isCurrent ? "text-accent" : "text-ink"}`}
                 >
                   {talk.title}
-                </Link>
+                </CourseTalkLink>
                 <p className="text-sm text-ink-dim">
                   {[talk.speaker, talk.event, talk.lengthLabel].filter(Boolean).join(" · ")}
                 </p>
@@ -183,20 +204,23 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
                       {isPlaying ? "Pause" : isCurrent ? "Resume" : "Listen"}
                     </button>
                   )}
-                  <Link
-                    href={talk.href}
+                  <CourseTalkLink
+                    videoId={talk.id}
+                    slug={slug}
                     className="flex h-8 items-center rounded-sm px-3 text-sm font-medium text-ink-dim hover:text-ink"
                   >
                     Watch
-                  </Link>
-                  <button
-                    type="button"
-                    onClick={() => setTalkDone(slug, talk.id, !isDone)}
-                    aria-pressed={isDone}
-                    className="flex h-8 items-center rounded-sm px-3 text-sm font-medium text-ink-dim hover:text-ink"
-                  >
-                    {isDone ? "Mark as not done" : "Mark as done"}
-                  </button>
+                  </CourseTalkLink>
+                  {signedIn && (
+                    <button
+                      type="button"
+                      onClick={() => setTalkDone(slug, talk.id, !isDone, talks.length)}
+                      aria-pressed={isDone}
+                      className="flex h-8 items-center rounded-sm px-3 text-sm font-medium text-ink-dim hover:text-ink"
+                    >
+                      {isDone ? "Mark as not done" : "Mark as done"}
+                    </button>
+                  )}
                 </div>
               </div>
             </li>
