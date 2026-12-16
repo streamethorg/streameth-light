@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-12-15",
+  "importedAt": "2026-12-16",
   "seriesCount": 266,
-  "eventCount": 1909,
+  "eventCount": 1915,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -35063,6 +35063,28 @@
       "seriesName": "Switzerland Jan Events"
     },
     {
+      "id": "recB5kmiMMoFS0KMl",
+      "kind": "main",
+      "name": "House of Collaboration",
+      "description": "Where the Davos week turns into deals",
+      "startTime": "2027-01-17",
+      "endTime": "2027-01-21",
+      "location": "Davos, Switzerland 🇨🇭",
+      "city": "Davos",
+      "country": "Switzerland 🇨🇭",
+      "organizer": "J3D.AI Labs ",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "Other"
+      ],
+      "website": "https://j3d.ai/hoc/",
+      "imageUrl": null,
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
+    },
+    {
       "id": "rec6YwmxxVmQdWuLE",
       "kind": "main",
       "name": "Digital Asset Yield Summit Zurich",
@@ -35226,6 +35248,30 @@
       "seriesName": ""
     },
     {
+      "id": "recwJAPmRK5Y32KEY",
+      "kind": "main",
+      "name": "Davos Superintelligence Summit",
+      "description": "Davos Superintelligence Summit 2027AI is moving from tools we use to agents that act on our behalf, and from screens into the physical world. The Davos Superintelligence Summit brings together the people building that future and those responsible for shaping it.Hosted at the Grandhotel Belvédère over four hours, this invite-only evening will welcome more than 500 global leaders, frontier AI researchers, founders, investors and policymakers, with up to 200 in the Ballroom at any one time. The focus is on turning AI’s promise into human progress, with human agency at the heart of the conversation.‼️YOU MUST HAVE EITHER A HOTEL BADGE OR AN OFFICIAL FORUM BADGE TO ENTER THE BELVEDERE HOTEL. IF YOU REQUIRE A HOTEL BADGE, PLEASE PURCHASE A VIP TICKET, WHICH INCLUDES HOTEL BADGE REGISTRATION ‼️The programFour keynote-led panel conversations:🧠 The Future of AGI & Agentic AI: from answering questions to doing the work. What’s really coming, and what it means for organizations.🔐 AI & Cybers...",
+      "startTime": "2027-01-19",
+      "endTime": "2027-01-19",
+      "location": "Davos, Switzerland 🇨🇭",
+      "city": "Davos",
+      "country": "Switzerland 🇨🇭",
+      "organizer": "Alexa Karpova, Davos Premier",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "AI",
+        "Infrastructure",
+        "Security"
+      ],
+      "website": "https://lu.ma/davossummit.ai",
+      "imageUrl": "https://images.lumacdn.com/uploads/uy/19df75e5-453c-401d-9ba7-de91151befc3.jpg",
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
+    },
+    {
       "id": "recxpN06s52OZDqjV",
       "kind": "main",
       "name": "Pyth at Davos: Finance, Elevated",
@@ -35271,6 +35317,27 @@
         "VC"
       ],
       "website": "https://www.carmocompanies.com/monterrey-private-markets-meeting",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec8yWvojqRwfDJWp",
+      "kind": "main",
+      "name": "Nashville Energy & Mining Summit",
+      "description": "A summit catered towards investors, policymakers, energy producers, and full-spectrum mining operators and service providers.",
+      "startTime": "2027-01-21",
+      "endTime": "2027-01-22",
+      "location": "Nashville, USA 🇺🇸",
+      "city": "Nashville",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Bitcoin",
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://bitcoinpark.com/nems/index_2027.html",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -35655,6 +35722,29 @@
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "recsET3lYqEs4UIt0",
+      "kind": "main",
+      "name": "HSC Asset Management VIP HK",
+      "description": "An invitation-only conference for the people shaping capital in APAC",
+      "startTime": "2027-02-01",
+      "endTime": "2027-02-01",
+      "location": "Hong Kong, Hong Kong 🇭🇰",
+      "city": "Hong Kong",
+      "country": "Hong Kong 🇭🇰",
+      "organizer": "Metaverse Post",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets"
+      ],
+      "website": "https://lu.ma/HSC_Hong_Kong_2027",
+      "imageUrl": "https://images.lumacdn.com/uploads/wv/168cf1b0-a6a8-42d1-9b83-ba163774b2df.png",
+      "seriesSlug": "ConsensusHKEvents2027",
+      "seriesName": "Consensus HK Events"
     },
     {
       "id": "recmNsycVlidSv3e8",
@@ -36899,6 +36989,30 @@
       "seriesName": "NVIDIA GTC Events "
     },
     {
+      "id": "rec9JNr1jb96YLuzu",
+      "kind": "main",
+      "name": "Onchain Leaders Gathering II",
+      "description": "Exclusive, invitation-only event bringing together 200 senior decision-makers from traditional finance and institutional investment at Decentral House in Geneva.",
+      "startTime": "2027-03-09",
+      "endTime": "2027-03-09",
+      "location": "Geneva, Switzerland 🇨🇭",
+      "city": "Geneva",
+      "country": "Switzerland 🇨🇭",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Multichain"
+      ],
+      "topics": [
+        "Institutional",
+        "TradFi"
+      ],
+      "website": "https://luma.com/psk4uisg",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recKUr6pNvqm4kxhs",
       "kind": "main",
       "name": "Dallas Family Office & High Net Worth Conference",
@@ -37395,6 +37509,29 @@
       "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wc/e4788afb-798a-4e4f-8f5a-650b27022149.png",
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "recJEmMYzAG0yKmDH",
+      "kind": "main",
+      "name": "Intelligence Disrupt",
+      "description": "The AI and HPC stage of Mining Disrupt, gathering people who own energy, land and cooling.",
+      "startTime": "2027-03-22",
+      "endTime": "2027-03-24",
+      "location": "Dallas, USA 🇺🇸",
+      "city": "Dallas",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://intelligencedisrupt.com",
+      "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec6jotRLNFn5W5HR",
@@ -38441,30 +38578,6 @@
       "seriesName": "DAF Abu Dhabi Events"
     },
     {
-      "id": "rec68uIUcggLqm1nt",
-      "kind": "main",
-      "name": "UK FinTech Week",
-      "description": "UK FinTech Week returns on 19th April – 23rd April, 2027 with its flagship event, IFGS, kick-starting the week long programme of events that will deliver world class content, thought leadership and ample networking opportunities for the entire UK FinTech ecosystem.",
-      "startTime": "2027-04-17",
-      "endTime": "2027-04-25",
-      "location": "London, UK 🇬🇧",
-      "city": "London",
-      "country": "UK 🇬🇧",
-      "organizer": "Innovate Finance",
-      "tags": [
-        "Conference"
-      ],
-      "topics": [
-        "TradFi",
-        "VC",
-        "Other"
-      ],
-      "website": "https://www.innovatefinance.com/ukfintechweek/",
-      "imageUrl": null,
-      "seriesSlug": "UKFinTechWeek2027",
-      "seriesName": "UK FinTech Week"
-    },
-    {
       "id": "rec6SfxnY2u21gaMp",
       "kind": "main",
       "name": "GAIM Ops",
@@ -38487,6 +38600,30 @@
       "imageUrl": null,
       "seriesSlug": "GAIMOpsCayman2027",
       "seriesName": "GAIM Ops Cayman 2027"
+    },
+    {
+      "id": "rec68uIUcggLqm1nt",
+      "kind": "main",
+      "name": "UK FinTech Week",
+      "description": "UK FinTech Week returns on 19th April – 23rd April, 2027 with its flagship event, IFGS, kick-starting the week long programme of events that will deliver world class content, thought leadership and ample networking opportunities for the entire UK FinTech ecosystem.",
+      "startTime": "2027-04-19",
+      "endTime": "2027-04-23",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "Innovate Finance",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "VC",
+        "Other"
+      ],
+      "website": "https://www.innovatefinance.com/ukfintechweek/",
+      "imageUrl": null,
+      "seriesSlug": "UKFinTechWeek2027",
+      "seriesName": "UK FinTech Week"
     },
     {
       "id": "reckTHd18uPTvfhnh",
