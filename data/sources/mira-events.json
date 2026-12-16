@@ -2,7 +2,7 @@
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-16",
   "seriesCount": 266,
-  "eventCount": 1915,
+  "eventCount": 1918,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -34920,6 +34920,26 @@
       "seriesName": ""
     },
     {
+      "id": "reciBUe4PvDJO3aek",
+      "kind": "main",
+      "name": "G20 Miami",
+      "description": "As America celebrates its 250th anniversary, we are proud to host the 2026 G20, in the beautiful city of Miami. Under President Trump’s leadership, the United States is returning the G20 to its core mission: driving economic growth, unleashing innovation, and strengthening partnerships that benefit American workers, businesses, and allies.\n\nThis presidency is about practical solutions, real outcomes, and American leadership that delivers prosperity, security, and strength at home and around the globe.",
+      "startTime": "2026-12-14",
+      "endTime": "2026-12-15",
+      "location": "Miami, USA 🇺🇸",
+      "city": "Miami",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://g20.org/",
+      "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
       "id": "rec3HURNk7kgrtQfU",
       "kind": "main",
       "name": "Family Office Super Summit",
@@ -35401,7 +35421,8 @@
       "country": "Puerto Rico 🇵🇷",
       "organizer": null,
       "tags": [
-        "Conference"
+        "Conference",
+        "Bitcoin"
       ],
       "topics": [
         "VC",
@@ -38928,6 +38949,30 @@
       ],
       "website": "https://www.luganosummit.org/",
       "imageUrl": "https://sbcbnzaajijsbkrjsmec.supabase.co/storage/v1/object/public/event_submission_banners/LuganoSummit2027_2026-10-21T07-28.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recGH7VAPUiwZQfcb",
+      "kind": "main",
+      "name": "Bermuda Digital Finance Forum",
+      "description": "Join us in exploring the latest breakthroughs in digital finance and artificial intelligence in sunny Hamilton Bermuda, April 28-30, 2027. Hosted by Penrose Partners.",
+      "startTime": "2027-04-28",
+      "endTime": "2027-04-30",
+      "location": "Hamilton, Bermuda 🇧🇲",
+      "city": "Hamilton",
+      "country": "Bermuda 🇧🇲",
+      "organizer": null,
+      "tags": [
+        "Multichain",
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://www.digitalfinanceforum.com/",
+      "imageUrl": "https://cdn.prod.website-files.com/63e4296a31279456ff27b0d6/6ae4cd225b26f9f1ecbb1281_92ba715081300dd7a7c31f628c33dddd_2027%20preview.png",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -42600,6 +42645,26 @@
       "imageUrl": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/cms/A_Hero.jpg",
       "seriesSlug": "ArtBaselMiamiEvents2027",
       "seriesName": "Art Basel Miami Events"
+    },
+    {
+      "id": "rec5MAN2S8DsRBfAl",
+      "kind": "main",
+      "name": "GRI GLOBAL SUMMIT",
+      "description": "Where global capital and the leaders who set direction in real assets sit at the same table.",
+      "startTime": "2027-12-08",
+      "endTime": "2027-12-08",
+      "location": "Abu Dhabi, UAE 🇦🇪",
+      "city": "Abu Dhabi",
+      "country": "UAE 🇦🇪",
+      "organizer": "griinstitute",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.griinstitute.org/realestate/event/gri-global-summit-2027_5697",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recDdW7K9VAiY4idG",
