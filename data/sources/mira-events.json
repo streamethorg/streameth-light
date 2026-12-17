@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-17",
-  "seriesCount": 266,
-  "eventCount": 1918,
+  "seriesCount": 271,
+  "eventCount": 1983,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -771,8 +771,8 @@
       "slug": "SEZDubai2027"
     },
     {
-      "id": "recRnsk2oxLgOBpDQ",
-      "title": "Stablecon EMEA",
+      "id": "recV5diJjt3MOkcfr",
+      "title": "Stablecon EMEA 2027",
       "slug": "StableconEMEA2027"
     },
     {
@@ -1409,6 +1409,31 @@
       "id": "reczAvwT77ReEWPQG",
       "title": "UK FinTech Week",
       "slug": "UKFinTechWeek2027"
+    },
+    {
+      "id": "recJGG182gupEWrPL",
+      "title": "mtndao Side Events",
+      "slug": "mtndaoSideEvents2027"
+    },
+    {
+      "id": "recSMyM08qJXGuZNJ",
+      "title": "IslandDAO Japan",
+      "slug": "IslandDAOJapan2027"
+    },
+    {
+      "id": "rec0MK42ARw3573pN",
+      "title": "AIBC Americas 2027",
+      "slug": "AIBCAmericas2027"
+    },
+    {
+      "id": "rec3CC5GfDd8KQ3wC",
+      "title": "Swell Side Events",
+      "slug": "SwellSideEvents2027"
+    },
+    {
+      "id": "rec6u7kdAz1JXRuDP",
+      "title": "AIMA Global Investor Forum 2027",
+      "slug": "AIMAGlobalInvestorForum2027"
     }
   ],
   "events": [
@@ -34963,6 +34988,31 @@
       "seriesName": ""
     },
     {
+      "id": "recr88vSeBVFy9KuF",
+      "kind": "main",
+      "name": "PokeDAO Dubai",
+      "description": "While crypto markets go through cycles, Pokémon cards have steadily appreciated in value over the past 30 years, outperforming Bitcoin as an asset class.\n\nYet Pokémon cards are rarely discussed as a serious investment category, even within the growing RWA sector.The latest Pokémon craze has fueled a new wave of speculation, bringing gacha (mystery packs containing Pokémon cards) into the mainstream.\n\nThis presents a paradox: an asset class with a decades-long history of appreciation is still largely perceived as a vehicle for short-term speculation.\n\nJoin the Deadstock in Dubai to explore these questions, open some packs and meet fellow collectors.\n\nDeadstock is a collectibles platform that lets collectors acquire, hold, trade and redeem graded trading cards backed by professionally vaulted physical assets.Learn more at deadstock.gg.",
+      "startTime": "2026-12-23",
+      "endTime": "2026-12-23",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": "Deadstock",
+      "tags": [
+        "Other",
+        "Ethereum/EVM"
+      ],
+      "topics": [
+        "RWA",
+        "NFTs",
+        "Community"
+      ],
+      "website": "https://lu.ma/pokedao_dxb",
+      "imageUrl": "https://images.lumacdn.com/uploads/44/6ca2d26d-a8e9-4c9d-a2d0-ee2a4424c070.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec9Qyd8eWdgjS5BQ",
       "kind": "main",
       "name": "ETHChiangmai & Longevity Hackathon",
@@ -35033,6 +35083,26 @@
       ],
       "website": "https://www.peersummit.co/",
       "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recnsB3QXWRfEt5TX",
+      "kind": "main",
+      "name": "DeFy'27",
+      "description": "DeFy'27 is a free 24-hour Web3 and blockchain hackathon at VIT Chennai, 9–10 January 2027. Teams of 4–6 build a product and its business model, and the top 10 pitch for a winner and runner-up in each track. Registrations open on Unstop.",
+      "startTime": "2027-01-09",
+      "endTime": "2027-01-10",
+      "location": "Chennai, India 🇮🇳",
+      "city": "Chennai",
+      "country": "India 🇮🇳",
+      "organizer": null,
+      "tags": [
+        "Hack"
+      ],
+      "topics": [],
+      "website": "https://defy.daocommunity.in/",
+      "imageUrl": "https://defy27.vercel.app/og.png",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -35578,31 +35648,6 @@
       "seriesName": "BlockDown Events"
     },
     {
-      "id": "recAVQZvTuci7I1XF",
-      "kind": "main",
-      "name": "Blockstories Horizon 2027: Paris Summit 🇫🇷",
-      "description": "Blockstories Horizon: Paris Summit – 28 January 2027Invitation-only.Horizon Summits are unlike most other conferences:You can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.Paris SummitThe Paris Summit brings together around 100 senior leaders responsible for digital asset strategies and products at banks, asset managers and market infrastructures. In a series of seven-minute keynotes, the companies closest to the market share the trends financial institutions need to prepare for over the next 12 to 18 months. Keynote partners, co-host and venue will be announced in the coming weeks.Themes we'll coverProgramWho should attendSenior leaders responsible for digital asset strategy, products or infrastructure at a financial institution. If you received a personal invitation, please register as an invited guest. Everyone else is welcome to apply; we rev...",
-      "startTime": "2027-01-28",
-      "endTime": "2027-01-28",
-      "location": "Paris, France 🇫🇷",
-      "city": "Paris",
-      "country": "France 🇫🇷",
-      "organizer": "Blockstories, Maximilian Vargas",
-      "tags": [
-        "Conference",
-        "Other"
-      ],
-      "topics": [
-        "Institutional",
-        "Markets",
-        "RWA"
-      ],
-      "website": "https://lu.ma/blocks-jjan",
-      "imageUrl": "https://images.lumacdn.com/api-uploads/8n/ecbeea3e-959a-4b11-bf66-a0c9bd8bd4ec.png",
-      "seriesSlug": "",
-      "seriesName": ""
-    },
-    {
       "id": "reccMRbXftSM680l7",
       "kind": "main",
       "name": "Plan ₿ Forum El Salvador",
@@ -35768,6 +35813,27 @@
       "seriesName": "Consensus HK Events"
     },
     {
+      "id": "recbvEBwh4gazwqg2",
+      "kind": "main",
+      "name": "mtndao XI",
+      "description": "The world-class, action packed startup experience. mtndao XI: Feb 1-28, 2027. Salt Lake City, UT, USA 📍🇺🇸. Applications open December 1",
+      "startTime": "2027-02-01",
+      "endTime": "2027-02-28",
+      "location": "Salt Lake City, USA 🇺🇸",
+      "city": "Salt Lake City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Coliving",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://lnk.bio/mtndao",
+      "imageUrl": null,
+      "seriesSlug": "mtndaoSideEvents2027",
+      "seriesName": "mtndao Side Events"
+    },
+    {
       "id": "recmNsycVlidSv3e8",
       "kind": "main",
       "name": "IPEM Wealth Cannes",
@@ -35786,6 +35852,27 @@
         "TradFi"
       ],
       "website": "https://www.ipem-market.com/ipem-wealth/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec92YMqgloR1rUwN",
+      "kind": "main",
+      "name": "FIA Forums: Brussels",
+      "description": "FIA invites you to the FIA Brussels Forum on Tuesday 2 February 2027, where policymakers and market participants will discuss regulatory and industry developments impacting the use of listed and cleared derivatives, and capital markets integration in Europe.",
+      "startTime": "2027-02-02",
+      "endTime": "2027-02-02",
+      "location": "Brussels, Belgium 🇧🇪",
+      "city": "Brussels",
+      "country": "Belgium 🇧🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.fia.org/fia/events/fia-forums-brussels-2027",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -35969,6 +36056,30 @@
       "organizer": null,
       "tags": [
         "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://financialclub.com/retreats",
+      "imageUrl": "https://financialclub.com/images/logo_text.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recmPin4ScTfkRJoC",
+      "kind": "main",
+      "name": "The Financial Club Retreat",
+      "description": "FKA Fintech Retreat & DeFi Retreat. \nThe Financial Club Retreat is an annual, curated gathering for senior leaders across fintech, banking, digital assets, AI, financial infrastructure, capital, policy, risk, and compliance.",
+      "startTime": "2027-02-05",
+      "endTime": "2027-02-05",
+      "location": "San Francisco, USA 🇺🇸",
+      "city": "San Francisco",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
       ],
       "topics": [
         "TradFi",
@@ -36450,6 +36561,31 @@
       "seriesName": ""
     },
     {
+      "id": "recAVQZvTuci7I1XF",
+      "kind": "main",
+      "name": "Blockstories Horizon 2027: Paris Summit 🇫🇷",
+      "description": "Blockstories Horizon: Paris Summit – 28 January 2027Invitation-only.Horizon Summits are unlike most other conferences:You can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.Paris SummitThe Paris Summit brings together around 100 senior leaders responsible for digital asset strategies and products at banks, asset managers and market infrastructures. In a series of seven-minute keynotes, the companies closest to the market share the trends financial institutions need to prepare for over the next 12 to 18 months. Keynote partners, co-host and venue will be announced in the coming weeks.Themes we'll coverProgramWho should attendSenior leaders responsible for digital asset strategy, products or infrastructure at a financial institution. If you received a personal invitation, please register as an invited guest. Everyone else is welcome to apply; we rev...",
+      "startTime": "2027-02-25",
+      "endTime": "2027-02-25",
+      "location": "Paris, France 🇫🇷",
+      "city": "Paris",
+      "country": "France 🇫🇷",
+      "organizer": "Blockstories, Maximilian Vargas",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets",
+        "RWA"
+      ],
+      "website": "https://lu.ma/blocks-jjan",
+      "imageUrl": "https://images.lumacdn.com/api-uploads/8n/ecbeea3e-959a-4b11-bf66-a0c9bd8bd4ec.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "reclX6pb8fVU2jfUQ",
       "kind": "main",
       "name": "Digital Assets Night",
@@ -36723,6 +36859,51 @@
       "seriesName": ""
     },
     {
+      "id": "rectQYYvsdNHfY0UQ",
+      "kind": "main",
+      "name": "PKC",
+      "description": "30th annual conference on public key cryptography",
+      "startTime": "2027-03-01",
+      "endTime": "2027-03-04",
+      "location": "Taipei, Taiwan 🇹🇼",
+      "city": "Taipei",
+      "country": "Taiwan 🇹🇼",
+      "organizer": null,
+      "tags": [
+        "Other"
+      ],
+      "topics": [
+        "Privacy"
+      ],
+      "website": "https://pkc.iacr.org/2027/",
+      "imageUrl": "https://iacr.org/img/logo/iacrlogo_small_og.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recSc550OeYVQ0AtD",
+      "kind": "main",
+      "name": "IslandDAO Japan",
+      "description": "IslandDAO events are month-long retreats, focused weeks, and hackathons for Solana builders. Next up: IslandDAO Japan, 1 to 19 Mar 2027.",
+      "startTime": "2027-03-01",
+      "endTime": "2027-03-19",
+      "location": "Tokyo, Japan 🇯🇵",
+      "city": "Tokyo",
+      "country": "Japan 🇯🇵",
+      "organizer": null,
+      "tags": [
+        "Coliving",
+        "Solana"
+      ],
+      "topics": [
+        "Community"
+      ],
+      "website": "https://islanddao.org/events",
+      "imageUrl": "https://islanddao.org/events/opengraph-image-fqq5u3?4ffd0d6891bbb846",
+      "seriesSlug": "IslandDAOJapan2027",
+      "seriesName": "IslandDAO Japan"
+    },
+    {
       "id": "rectzt7RK2cboTrxF",
       "kind": "main",
       "name": "RIA Edge Nashville",
@@ -36841,6 +37022,54 @@
       "seriesName": ""
     },
     {
+      "id": "recoKEujpplShy1OP",
+      "kind": "main",
+      "name": "Monolithic Tech Summit",
+      "description": "The 6th MONOLITHIC TECH SUMMIT takes place March 3-7, 2027 at the base of Jackson Hole Mountain Resort at the Four Seasons in Teton Village, Wyoming. Optional skiing at JHMR. Egos are checked at the door + Chatham House Rule for a trusted environment. ",
+      "startTime": "2027-03-03",
+      "endTime": "2027-03-07",
+      "location": "Jackson Hole, USA 🇺🇸",
+      "city": "Jackson Hole",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [
+        "Community"
+      ],
+      "website": "https://www.monolithic.tech/summit2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recTQNDeSR9vv2wpw",
+      "kind": "main",
+      "name": "Beverly Hills Super Summit",
+      "description": "Family Offices control $14 trillion, which is more than the combined total of the entire private equity and venture capital industries. Family Office Club helps you connect with and learn directly from them. After closing $1 billion in deals while hosting 300 events over 19 years, we know that nothing beats shaking hands with capital partners face-to-face; it is 16x as effective for closing deals compared to an email, a Zoom pitch, or a LinkedIn pitch.",
+      "startTime": "2027-03-03",
+      "endTime": "2027-03-05",
+      "location": "California, USA 🇺🇸",
+      "city": "California",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI",
+        "Institutional",
+        "VC"
+      ],
+      "website": "https://familyoffices.com/",
+      "imageUrl": "https://familyoffices.com/wp-content/uploads/2026/12/image-11.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec2S776O0W17dWLw",
       "kind": "main",
       "name": "CBC Summit Europe",
@@ -36911,6 +37140,49 @@
       "imageUrl": null,
       "seriesSlug": "W3N2027",
       "seriesName": "W3N 2027"
+    },
+    {
+      "id": "rec1akZRpSx7v4wwN",
+      "kind": "main",
+      "name": "FOSSASIA Summit",
+      "description": "Schedule, talks and talk submissions for FOSSASIA Summit 2027",
+      "startTime": "2027-03-07",
+      "endTime": "2027-03-09",
+      "location": "Bangkok, Thailand 🇹🇭",
+      "city": "Bangkok",
+      "country": "Thailand 🇹🇭",
+      "organizer": null,
+      "tags": [
+        "Other"
+      ],
+      "topics": [
+        "Infrastructure"
+      ],
+      "website": "https://eventyay.com/fossasia/summit2027/",
+      "imageUrl": "https://eventyay.com/media/pub/fossasia/summit2027/seeyou2027-1.jpg.gGyQWblR.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recbRxVYJ0VIOQzSS",
+      "kind": "main",
+      "name": "FIA’s International Futures Industry Conference",
+      "description": "Join us in Boca Raton, 7-10 March, for Boca 2027 - FIA’s International Futures Industry Conference, the premier global gathering for the cleared derivatives industry.",
+      "startTime": "2027-03-07",
+      "endTime": "2027-03-10",
+      "location": "Florida, USA 🇺🇸",
+      "city": "Florida",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.fia.org/fia/events/fia-global-cleared-markets-conference",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recNdnl0rQDnzdrbx",
@@ -37942,6 +38214,27 @@
       "seriesName": "Ipê Village 2027"
     },
     {
+      "id": "recvKFE8h6L5TFwy0",
+      "kind": "main",
+      "name": "USC VanEck Digital Assets Conference",
+      "description": "Hosted by the USC Marshall VanEck Digital Assets Initiative (VEDA) with the Blockchain@USC student club, it’s two days to learn, connect, and meet the people shaping how finance, technology, and AI are moving on chain.",
+      "startTime": "2027-04-01",
+      "endTime": "2027-04-02",
+      "location": "Los Angeles, USA 🇺🇸",
+      "city": "Los Angeles",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://lu.ma/yevjsdgd",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recXZnhD9xQ3ZiHLe",
       "kind": "main",
       "name": "Sovereignty Summit",
@@ -38083,6 +38376,30 @@
       "seriesName": "TEAMZ Side Events"
     },
     {
+      "id": "rec62AjIdiY5KPgbt",
+      "kind": "main",
+      "name": "East Coast Family Office & High Net Worth Conference – Spring",
+      "description": "EAST COAST FAMILY OFFICE & HIGH NET WORTH CONFERENCE — New York, April 6, 2027, Sky Loft ",
+      "startTime": "2027-04-06",
+      "endTime": "2027-04-06",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://nyc-wealth.com/",
+      "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/d60fecfd-4c6c-4a37-82c4-4e373126795d.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec5uELwCkioNiykR",
       "kind": "main",
       "name": "UN:BLOCK",
@@ -38212,6 +38529,27 @@
       ],
       "topics": [],
       "website": "https://bitcoinevents.co.za/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec4A67BEIM0YC1ya",
+      "kind": "main",
+      "name": "bitcoin++ europe",
+      "description": "bitcoin\n+\n+\n's flagship European event for 2027 is coming to The Netherlands. With a particularly strong focus on cryptography, we'll be bringing together all of the brightest minds in the space to discuss what's next for bitcoin: post-quantum, witness encryption, garbled circuits.",
+      "startTime": "2027-04-08",
+      "endTime": "2027-04-10",
+      "location": "Eindhoven, Netherlands 🇳🇱",
+      "city": "Eindhoven",
+      "country": "Netherlands 🇳🇱",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [],
+      "website": "https://btcpp.dev/euro27",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -38453,6 +38791,31 @@
       "seriesName": ""
     },
     {
+      "id": "recAWdT41YGnrYohj",
+      "kind": "main",
+      "name": "The Fintech Summit",
+      "description": "600+ fintech leaders from companies like Mastercard, Bank of America, and PayPal are coming to FTW: NYC.\nThe official New York Fintech Week conference. Three…",
+      "startTime": "2027-04-13",
+      "endTime": "2027-04-13",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Stablecoins",
+        "AI"
+      ],
+      "website": "https://lu.ma/FTW_NYC27",
+      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/66/729b26d0-989b-407b-b001-be79027b18b6.png",
+      "seriesSlug": "NYFintechWeek2027",
+      "seriesName": "NY Fintech Week"
+    },
+    {
       "id": "recHg38HueN9FxGg0",
       "kind": "main",
       "name": "Fintech Fest",
@@ -38547,6 +38910,30 @@
       "imageUrl": null,
       "seriesSlug": "NYFintechWeek2027",
       "seriesName": "NY Fintech Week"
+    },
+    {
+      "id": "recscNJVTmqLYw4pz",
+      "kind": "main",
+      "name": "Stablecon EMEA",
+      "description": "No information at this moment",
+      "startTime": "2027-04-14",
+      "endTime": "2027-04-15",
+      "location": "Lisbon, Portugal 🇵🇹",
+      "city": "Lisbon",
+      "country": "Portugal 🇵🇹",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Stablecoins",
+        "DeFi"
+      ],
+      "website": "https://register.stablecon.com/emea-2027",
+      "imageUrl": null,
+      "seriesSlug": "StableconEMEA2027",
+      "seriesName": "Stablecon EMEA 2027"
     },
     {
       "id": "rec83Lv7Qm6wleY3b",
@@ -38762,6 +39149,29 @@
       "seriesName": "UK FinTech Week"
     },
     {
+      "id": "recsR7W3BUOE4fKS2",
+      "kind": "main",
+      "name": "Institutional Investor Saudi Arabia Summit",
+      "description": "Join us for the 14th Annual Saudi Arabia Summit!This exclusive one-day event convenes senior investors from a range of institutions including sovereign wealth funds, pension funds, endowments, foundations, insurers and family offices who are actively shaping the future of public and private market investments.Expect high-level dialogue, strategic insights, and powerful networking opportunities - all set against the dynamic backdrop of the Middle East.",
+      "startTime": "2027-04-20",
+      "endTime": "2027-04-20",
+      "location": "Riyadh, Saudi Arabia 🇸🇦",
+      "city": "Riyadh",
+      "country": "Saudi Arabia 🇸🇦",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://register.institutionalinvestor.com/saudi-arabia-institutional-investor-forum-2027",
+      "imageUrl": "https://register.institutionalinvestor.com/sites/iie/files/styles/social_share/public/2026-06/Institutional%20Investor%20Web%20Quality%20Still-8.jpg?itok=-3rmTmZA",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recwcYSDCBH1Am2dU",
       "kind": "main",
       "name": "TOKEN2049 Dubai",
@@ -38828,6 +39238,74 @@
       "imageUrl": null,
       "seriesSlug": "UKFinTechWeek2027",
       "seriesName": "UK FinTech Week"
+    },
+    {
+      "id": "recXFEZ22qKxJJiLa",
+      "kind": "main",
+      "name": "Money Expo Abu Dhabi",
+      "description": "Join Money Expo Abu Dhabi 2027 for unparalleled networking opportunities, educational sessions and industry insights across forex, trading, fintech and investment.",
+      "startTime": "2027-04-21",
+      "endTime": "2027-04-22",
+      "location": "Abu Dhabi, UAE 🇦🇪",
+      "city": "Abu Dhabi",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://moneyexpoglobal.com/abudhabi/en",
+      "imageUrl": "https://moneyexpoglobal.com/abudhabi_assets/assets/image/Logo/abudhabi-fav.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec740FFOJrjbP1XI",
+      "kind": "main",
+      "name": "Vibe Marketing Tech Fest Dubai",
+      "description": "Join Vibe Marketing Tech Fest in Dubai bringing together CMOs, marketing, product, CRM, revenue and CX leaders to explore martech and AI innovation. VMF Dubai 2027 highlights digital strategy, customer experience and technology trends shaping the future of marketing.",
+      "startTime": "2027-04-21",
+      "endTime": "2027-04-21",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Markets",
+        "Infrastructure",
+        "TradFi"
+      ],
+      "website": "https://vibemartechfest.com/dubai/",
+      "imageUrl": "https://vibemartechfest.com/wp-content/uploads/2026/11/VMF_Dubai.webp",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec4kUzLnrnnOITmN",
+      "kind": "main",
+      "name": "RegTech Conference",
+      "description": "Join us for a landmark event as we proudly host our 10th RegTech Conference. Returning to the City of London, this milestone edition continues our commitment to practical, peer-led discussions that move beyond theory and focus on operational reality",
+      "startTime": "2027-04-21",
+      "endTime": "2027-04-21",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.regtechconference.co.uk/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recWe7VeFKkfkYaUw",
@@ -38958,7 +39436,7 @@
       "name": "Bermuda Digital Finance Forum",
       "description": "Join us in exploring the latest breakthroughs in digital finance and artificial intelligence in sunny Hamilton Bermuda, April 28-30, 2027. Hosted by Penrose Partners.",
       "startTime": "2027-04-28",
-      "endTime": "2027-04-30",
+      "endTime": "2027-05-02",
       "location": "Hamilton, Bermuda 🇧🇲",
       "city": "Hamilton",
       "country": "Bermuda 🇧🇲",
@@ -39837,6 +40315,29 @@
       "seriesName": "SuperAI Events"
     },
     {
+      "id": "recospWqUa8CSnPV2",
+      "kind": "main",
+      "name": "Sohn Hong Kong",
+      "description": "Welcome to the 2027 Sohn Hong Kong Conference—marking a milestone of market-moving insights and philanthropic excellence.",
+      "startTime": "2027-05-26",
+      "endTime": "2027-05-26",
+      "location": "Hong Kong, Hong Kong 🇭🇰",
+      "city": "Hong Kong",
+      "country": "Hong Kong 🇭🇰",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://karenleungfoundation.org/psyem-events/sohn-hong-kong-celebrating-15-years/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec0EGmchsjS4P2yJ",
       "kind": "main",
       "name": "NFC Summit",
@@ -40123,6 +40624,50 @@
       "seriesName": ""
     },
     {
+      "id": "rec8uYpKq4CYCxPLh",
+      "kind": "main",
+      "name": "FIA Forums: Sydney",
+      "description": "FIA invites you to the FIA Brussels Forum on Tuesday 2 February 2027, where policymakers and market participants will discuss regulatory and industry developments impacting the use of listed and cleared derivatives, and capital markets integration in Europe.",
+      "startTime": "2027-06-03",
+      "endTime": "2027-06-03",
+      "location": "Sydney, Australia 🇦🇺",
+      "city": "Sydney",
+      "country": "Australia 🇦🇺",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.fia.org/fia/events/fia-forums-sydney-2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rectYrUMlmXGhyOsT",
+      "kind": "main",
+      "name": "Modern Investor Summit NYC",
+      "description": "Modern Investor Summit returns to New York on June 5th, 2027 at Pier 36. Tickets are on sale now. Hear first about speakers and schedule as they land.",
+      "startTime": "2027-06-05",
+      "endTime": "2027-06-05",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "VC"
+      ],
+      "website": "https://www.moderninvestorsummit.com/2027/newyork",
+      "imageUrl": "https://cdn.prod.website-files.com/6390259cc2a6074bc61e1b16/6b194ec4c8939b6415142371_MIS-NY-2027.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec2Z2TE3zhHjzgMf",
       "kind": "main",
       "name": "London Tech Week",
@@ -40340,6 +40885,53 @@
       "seriesName": "London Tech Week"
     },
     {
+      "id": "recUH1iJNGG4SpqEx",
+      "kind": "main",
+      "name": "Fintech + Insurtech Generations",
+      "description": "The premier fintech & insurtech innovation event in the Southeast. Fintech + Insurtech Generations brings together senior leaders within enterprise financial institutions and insurance carriers with top emerging fintech and insurtech founders in this exclusive 2-day event.",
+      "startTime": "2027-06-09",
+      "endTime": "2027-06-09",
+      "location": "Other, USA, USA 🇺🇸",
+      "city": "Other, USA",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://www.generations.global/",
+      "imageUrl": "https://static.wixstatic.com/media/776fbd_a2f5fb87b72a48b883a5bfdeb4d4e48a%7Emv2.png/v1/fit/w_2500,h_1330,al_c/776fbd_a2f5fb87b72a48b883a5bfdeb4d4e48a%7Emv2.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec0128wHbcDv05Wm",
+      "kind": "main",
+      "name": "Africa Payments and Stablecoin Summit",
+      "description": "Africa Payments and Stablecoin Summit. Lagos, 9 and 10 June 2027. The continent's senior banking, payments and finance leadership, in one room.",
+      "startTime": "2027-06-09",
+      "endTime": "2027-06-10",
+      "location": "Lagos, Nigeria 🇳🇬",
+      "city": "Lagos",
+      "country": "Nigeria 🇳🇬",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Stablecoins"
+      ],
+      "website": "https://summit.afristablecoin.org/",
+      "imageUrl": "https://summit.afristablecoin.org/summit-og.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recJfLqv6v3OZvMeM",
       "kind": "main",
       "name": "Chicago Family Office & High Net Worth Conference",
@@ -40457,6 +41049,27 @@
       "imageUrl": null,
       "seriesSlug": "TOKEN2049NYCEvents2027",
       "seriesName": "TOKEN2049 NYC Events"
+    },
+    {
+      "id": "rectozZeXgJ8wFXR9",
+      "kind": "main",
+      "name": "FIA IDX",
+      "description": "Join us in London, 14–16 June, for IDX 2027 — FIA’s International Derivatives Expo, the leading European forum for the cleared derivatives industry.",
+      "startTime": "2027-06-14",
+      "endTime": "2027-06-16",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.fia.org/fia/events/fia-forums-sydney-2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recYK6Tp1MQyVkTJP",
@@ -40692,6 +41305,29 @@
       "seriesName": ""
     },
     {
+      "id": "rechhBS0E5Q0S7FYW",
+      "kind": "main",
+      "name": "AI World Congress",
+      "description": "AI Conference in London UK is the AI World Congress 2027 on June 22nd-23rd. Join the premier AI Conference for professionals from across the AI Events 2027 AI ecosystem. Leading Artificial Intelligence Conference on AI technology, business, and innovation in UK Europe.",
+      "startTime": "2027-06-22",
+      "endTime": "2027-06-23",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://aiconference.london/",
+      "imageUrl": "https://aiconference.london/__l5e/assets-v1/e15a32fb-39c1-4ef2-b086-d95eaa9811d5/social-preview-2027.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recusrvvi05YXsv7G",
       "kind": "main",
       "name": "Impact Madrid",
@@ -40833,6 +41469,27 @@
         "Institutional"
       ],
       "website": "https://prestelandpartner.com/familyofficeforumlondon.html",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recAYtK4VvlIUfX3s",
+      "kind": "main",
+      "name": "Valley of the Commons",
+      "description": "The ultimate, hidden truth of the world is that it is something that we make, and could just as easily make differently.\"",
+      "startTime": "2027-07-04",
+      "endTime": "2027-09-05",
+      "location": "Vienna, Austria 🇦🇹",
+      "city": "Vienna",
+      "country": "Austria 🇦🇹",
+      "organizer": null,
+      "tags": [
+        "Ethereum/EVM",
+        "Coliving"
+      ],
+      "topics": [],
+      "website": "https://valley.commons-hub.at/",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -41093,6 +41750,29 @@
       "seriesName": ""
     },
     {
+      "id": "recYXOYWV8eEngiKL",
+      "kind": "main",
+      "name": "Blockchain.RIO",
+      "description": "Uma plataforma de encontro para reguladores, instituições financeiras, governos e líderes de infraestrutura de ativos digitais.",
+      "startTime": "2027-08-10",
+      "endTime": "2027-08-12",
+      "location": "Rio De Janeiro, Brazil 🇧🇷",
+      "city": "Rio De Janeiro",
+      "country": "Brazil 🇧🇷",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Infrastructure"
+      ],
+      "website": "https://blockchain.rio/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec0TyHHaZTw8XQUV",
       "kind": "main",
       "name": "Money Expo India",
@@ -41116,6 +41796,30 @@
       "imageUrl": null,
       "seriesSlug": "MoneyExpoIndia2027",
       "seriesName": "Money Expo India"
+    },
+    {
+      "id": "rec8Hqw9G9LT7j0MW",
+      "kind": "main",
+      "name": "Crypto 2027",
+      "description": "47th Annual International Cryptography Conference",
+      "startTime": "2027-08-16",
+      "endTime": "2027-08-19",
+      "location": "Santa Barbara, USA 🇺🇸",
+      "city": "Santa Barbara",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "Privacy",
+        "Security"
+      ],
+      "website": "https://crypto.iacr.org/2027/",
+      "imageUrl": "https://iacr.org/img/logo/iacrlogo_small_og.png",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec5Qvm3kWXDM7HvH",
@@ -41215,6 +41919,27 @@
       "seriesName": "ETHTokyo Week"
     },
     {
+      "id": "rechIxc3DHXIhkFdZ",
+      "kind": "main",
+      "name": "Stablecoin Conference",
+      "description": "Latin America's B2B event where traditional finance and blockchain come together. Put your brand in front of 2,000+ decision-makers, over two days, on one floor built for real business conversations.",
+      "startTime": "2027-08-25",
+      "endTime": "2027-08-26",
+      "location": "Mexico City, Mexico 🇲🇽",
+      "city": "Mexico City",
+      "country": "Mexico 🇲🇽",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "http://stablecoinconferencelatam.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recAPAaXfvgAgwI8Z",
       "kind": "main",
       "name": "Bitcoin Asia",
@@ -41238,6 +41963,27 @@
       "seriesName": "Bitcoin Asia Events"
     },
     {
+      "id": "reco6qOAAmPfWV82y",
+      "kind": "main",
+      "name": "FIA Forums: Taipei",
+      "description": "On Thursday, 26 August, FIA will be hosting a forum in Taipei. Join us in reconnecting with industry peers and stay informed about the latest developments in the derivatives marketplace. Stay tuned for more details coming soon!  ",
+      "startTime": "2027-08-26",
+      "endTime": "2027-08-26",
+      "location": "Taipei, Taiwan 🇹🇼",
+      "city": "Taipei",
+      "country": "Taiwan 🇹🇼",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.fia.org/fia/events/fia-forums-taipei-2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recQg2H8dpl9Hf7oF",
       "kind": "main",
       "name": "AI Infra Summit",
@@ -41257,6 +42003,77 @@
       ],
       "website": "https://www.ai-infra-summit.com/",
       "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recSp4nbqCDzZJn9X",
+      "kind": "main",
+      "name": "Momentum AI Austin",
+      "description": "No information at this moment",
+      "startTime": "2027-08-30",
+      "endTime": "2027-08-31",
+      "location": "Austin, USA 🇺🇸",
+      "city": "Austin",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://events.reutersevents.com/momentum",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recbaRjaJnQTRLJ08",
+      "kind": "main",
+      "name": "Datacloud USA",
+      "description": "Join Datacloud USA & Metro Connect Fall in Austin, 31 Aug - 2 Sept 2027. Network with C-level leaders in data centers, cloud & edge.",
+      "startTime": "2027-08-31",
+      "endTime": "2027-09-02",
+      "location": "Austin, USA 🇺🇸",
+      "city": "Austin",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Markets",
+        "Stablecoins"
+      ],
+      "website": "https://www.datacloud-usa.com",
+      "imageUrl": "https://cdn.asp.events/CLIENT_Delinian_88510B86_A1E4_E5AE_E5572932A0001A1B/sites/datacloud-usa-2026/media/logos/Datacloud-ICON.png/fit-in/1200x630/filters:no_upscale()",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recUHXIFIyRz3sfOZ",
+      "kind": "main",
+      "name": "Global Fintech Fest",
+      "description": "Join fintech leaders worldwide at GFF 2027 in Mumbai, India, 31 Aug – 3 Sep. Secure, AI-Ready Financial Systems for a Turbulent World.",
+      "startTime": "2027-08-31",
+      "endTime": "2027-09-03",
+      "location": "Mumbai, India 🇮🇳",
+      "city": "Mumbai",
+      "country": "India 🇮🇳",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://www.globalfintechfest.com/",
+      "imageUrl": "https://www.globalfintechfest.com/images/gff-og.webp",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -41283,6 +42100,27 @@
       "imageUrl": null,
       "seriesSlug": "TaipeiBlockchainWeek2027",
       "seriesName": "Taipei Blockchain Week"
+    },
+    {
+      "id": "recN0OI4IkGKlQ865",
+      "kind": "main",
+      "name": "ORIGINSEOUL",
+      "description": "August 31 - September 2, 2026 in Seoul",
+      "startTime": "2027-09-01",
+      "endTime": "2027-09-03",
+      "location": "Seoul, Korea 🇰🇷",
+      "city": "Seoul",
+      "country": "Korea 🇰🇷",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [],
+      "website": "https://originseoulbtc.com",
+      "imageUrl": "https://framerusercontent.com/assets/WohF41A9b4ETG2WE6fu5gY8.png",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec5BeRGCFmHCs6Lt",
@@ -41353,6 +42191,104 @@
       "imageUrl": null,
       "seriesSlug": "Breakpoint2027Events2027",
       "seriesName": "Breakpoint 2027 Events"
+    },
+    {
+      "id": "recTsFXzlHtgbkhmO",
+      "kind": "main",
+      "name": "PBC Conference",
+      "description": "PBC Conference is the B2B conference for payments, banking, and compliance in the cannabis industry.",
+      "startTime": "2027-09-08",
+      "endTime": "2027-09-09",
+      "location": "Washington DC, USA 🇺🇸",
+      "city": "Washington DC",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Stablecoins",
+        "Other"
+      ],
+      "website": "https://www.pbcconference.com/",
+      "imageUrl": "http://static1.squarespace.com/static/5fb42282c4da381e4133b081/t/65d7631deb99e74387d18761/1706286164284/PBC+Conference+Logo+BASE+ORIGINAL+HORIZONAL+white+font+black+background+social+image.jpg?format=1500w",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recr81FZTnerNDstL",
+      "kind": "main",
+      "name": "Astana Finance Days",
+      "description": "The 10th Astana Finance Days takes place on 8–10 September 2027. Express your interest to receive updates or explore sponsorship and exhibition opportunities.",
+      "startTime": "2027-09-08",
+      "endTime": "2027-09-10",
+      "location": "Astana, Kazakhstan 🇰🇿",
+      "city": "Astana",
+      "country": "Kazakhstan 🇰🇿",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://astanafindays.org/en",
+      "imageUrl": "https://astanafindays.org/img/afd-2027-hero-en.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recKwDZE3glZrtEpg",
+      "kind": "main",
+      "name": "AIBC Americas",
+      "description": "No information at this moment",
+      "startTime": "2027-09-08",
+      "endTime": "2027-09-10",
+      "location": "Sao Paulo, Brazil 🇧🇷",
+      "city": "Sao Paulo",
+      "country": "Brazil 🇧🇷",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "AI",
+        "Gaming"
+      ],
+      "website": "https://aibc.world/americas/",
+      "imageUrl": null,
+      "seriesSlug": "AIBCAmericas2027",
+      "seriesName": "AIBC Americas 2027"
+    },
+    {
+      "id": "recaNCU5Fx2A20ibU",
+      "kind": "main",
+      "name": "BTCHEL",
+      "description": "No information at this moment",
+      "startTime": "2027-09-10",
+      "endTime": "2027-09-11",
+      "location": "Helsinki, Finland 🇫🇮 ",
+      "city": "Helsinki",
+      "country": "Finland 🇫🇮 ",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [
+        "AI",
+        "DeFi",
+        "Community"
+      ],
+      "website": "https://btchel.com/event/btchel-2027/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recPCgHaz4h9O3Cf2",
@@ -41595,6 +42531,31 @@
       "seriesName": "Nrth Side Events"
     },
     {
+      "id": "recJE89tFhh5rujLd",
+      "kind": "main",
+      "name": "TradeTech FX",
+      "description": "Join the only meeting place for Europe's leading buy side heads of FX trading & portfolio management.",
+      "startTime": "2027-09-14",
+      "endTime": "2027-09-16",
+      "location": "Amsterdam, Netherlands 🇳🇱",
+      "city": "Amsterdam",
+      "country": "Netherlands 🇳🇱",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Markets",
+        "AI"
+      ],
+      "website": "https://tradetechfx.wbresearch.com/",
+      "imageUrl": "https://eco-cdn.iqpc.com/eco/images/logos/kFNh5FwwcNNR8YGZ1rSnakCQT9Qh8Jg0RKAU1TVZ_9BAy39Nyanl7HOQYJl7LFYAcdG0lGJ4wd6NFGCnM.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rectDRy3E0my2a612",
       "kind": "main",
       "name": "CBC Summit USA",
@@ -41712,6 +42673,30 @@
       "seriesName": ""
     },
     {
+      "id": "reckhO9tfIrgnOqyZ",
+      "kind": "main",
+      "name": "The Singapore Private Wealth & Investment Forum",
+      "description": "The Singapore Private Wealth & Investment Forum - \"Growth Beyond Borders\" — September 21, 2027",
+      "startTime": "2027-09-21",
+      "endTime": "2027-09-21",
+      "location": "Singapore, Singapore 🇸🇬",
+      "city": "Singapore",
+      "country": "Singapore 🇸🇬",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "VC"
+      ],
+      "website": "https://wealth-singapore.com/",
+      "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/ecc78bb4-a2dd-4df7-945d-c000870bc14d.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recBoEnscWZ1SZ2f9",
       "kind": "main",
       "name": "ALL IN",
@@ -41786,6 +42771,31 @@
       "seriesName": "Wiki Finance Expo Hong Kong 2027"
     },
     {
+      "id": "rec0aLzyOvo2Uql8c",
+      "kind": "main",
+      "name": "The Hong Kong Family Office & High Net Worth Conference",
+      "description": "The Hong Kong Family Office & High Net Worth Conference — September 23, 2027",
+      "startTime": "2027-09-23",
+      "endTime": "2027-09-23",
+      "location": "Hong Kong, Hong Kong 🇭🇰",
+      "city": "Hong Kong",
+      "country": "Hong Kong 🇭🇰",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "VC"
+      ],
+      "website": "https://wealth-hongkong.com/",
+      "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/89522df0-d613-4cd6-be44-f3c68058f577.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec3acrgsNApnpcYi",
       "kind": "main",
       "name": "SuperReturn Asia",
@@ -41807,6 +42817,74 @@
       "imageUrl": null,
       "seriesSlug": "TOKEN2049SGEvents2027",
       "seriesName": "TOKEN2049 SG Events"
+    },
+    {
+      "id": "rec3zp5qaeFVmTzrE",
+      "kind": "main",
+      "name": "GBA Global",
+      "description": "Join us September September 27 to October 1 for the 2027 edition of the Future of Money, Governance & the Law.",
+      "startTime": "2027-09-27",
+      "endTime": "2027-10-01",
+      "location": "Washington DC, USA 🇺🇸",
+      "city": "Washington DC",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://gbaglobal.org/FoMGL/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recnlPRyEdzEP42Fd",
+      "kind": "main",
+      "name": "Bitcoin Treasuries Conference",
+      "description": "Where Wall Street meets the world's largest digital asset balance sheets, Bitcoin Treasuries Conference is the leading Bitcoin financial conference in New York…",
+      "startTime": "2027-09-28",
+      "endTime": "2027-09-28",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [
+        "DeFi",
+        "Institutional"
+      ],
+      "website": "https://lu.ma/btcnyc27",
+      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/98/8f08305b-5125-4779-8bdb-ba9a3a632d8c.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recZSuxfHe7JwrfT1",
+      "kind": "main",
+      "name": "Swell 2027",
+      "description": "Traditional finance meets\nthe onchain economy",
+      "startTime": "2027-09-28",
+      "endTime": "2027-09-30",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://swell.ripple.com",
+      "imageUrl": null,
+      "seriesSlug": "SwellSideEvents2027",
+      "seriesName": "Swell Side Events"
     },
     {
       "id": "recaQvhimsqdSqM9v",
@@ -41831,6 +42909,29 @@
       "imageUrl": "https://stablecon.com/wp-content/uploads/2026/05/HENR2831.jpg",
       "seriesSlug": "StableconUSEvents2027",
       "seriesName": "Stablecon US Events"
+    },
+    {
+      "id": "recI7Jurm7uhd12ag",
+      "kind": "main",
+      "name": "European Family Office Symposium",
+      "description": "Discover the future of wealth management at the Family Office Symposium! Join industry leaders, innovative entrepreneurs, and top advisors for insightful panels, networking opportunities, and expert-led discussions. Whether you're managing a private estate or exploring new investment strategies, this event offers invaluable knowledge to elevate your family office. Don't miss out on this exclusive gathering—reserve your spot today and shape the next chapter of your family's financial legacy!",
+      "startTime": "2027-09-29",
+      "endTime": "2027-09-29",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://register.institutionalinvestor.com/european-family-office-symposium",
+      "imageUrl": "https://register.institutionalinvestor.com/sites/iie/files/styles/social_share/public/2026-10/II%20SFO%20GVA%202025-0476.jpg?itok=0BiY909N",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recasAUxWmivTQFzu",
@@ -41882,6 +42983,30 @@
       "seriesName": ""
     },
     {
+      "id": "reclKNryxwMa6sPVU",
+      "kind": "main",
+      "name": "CoinFerenceX SG",
+      "description": "CoinFerenceX is the world’s first decentralized Web3 summit, bringing together 5,000+ founders, investors, exchanges, and builders across Dubai and Singapore. Experience high-impact networking, startup pitches, and real ecosystem collaboration.",
+      "startTime": "2027-10-04",
+      "endTime": "2027-10-05",
+      "location": "Singapore, Singapore 🇸🇬",
+      "city": "Singapore",
+      "country": "Singapore 🇸🇬",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Community",
+        "VC"
+      ],
+      "website": "https://coinferencex.com/",
+      "imageUrl": "https://coinferencex.com/og/main-og-v2.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rectwD36CPisfMnhS",
       "kind": "main",
       "name": "Digital Asset Yield Summit Singapore",
@@ -41905,6 +43030,56 @@
       "imageUrl": null,
       "seriesSlug": "TOKEN2049SGEvents2027",
       "seriesName": "TOKEN2049 SG Events"
+    },
+    {
+      "id": "reciz9KpdiwVDzbwD",
+      "kind": "main",
+      "name": "Private Assets for Wealth",
+      "description": "Thank you for joining us at KKL Luzern for three days at the Heart of Wealth. Whether you were on stage, in the audience or in the corridors between sessions...",
+      "startTime": "2027-10-05",
+      "endTime": "2027-10-07",
+      "location": "Lucerne, Switzerland 🇨🇭",
+      "city": "Lucerne",
+      "country": "Switzerland 🇨🇭",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "VC",
+        "Institutional"
+      ],
+      "website": "https://site.citywire.com/paw-2026",
+      "imageUrl": "https://site.citywire.com/hubfs/paw26-share-stage-2x.jpeg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recybkTkBOQf1iGR8",
+      "kind": "main",
+      "name": "Gamma Prime Investing Summit",
+      "description": "Gamma Prime Investing Summit is a global event series that brings together institutional investors, fund managers and financial institutions to explore the future of capital markets.",
+      "startTime": "2027-10-05",
+      "endTime": "2027-10-05",
+      "location": "Singapore, Singapore 🇸🇬",
+      "city": "Singapore",
+      "country": "Singapore 🇸🇬",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets",
+        "TradFi"
+      ],
+      "website": "https://gammaprime.com/investing-summits",
+      "imageUrl": "https://cdn.prod.website-files.com/685e72cb13475f403aa89fa4/68711ee965008a5e1c8c517b_OG.png",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recJNsSZFbldTJgIV",
@@ -41948,6 +43123,27 @@
         "AI"
       ],
       "website": "https://worldsummit.ai/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recyfg8nXV7u38ezP",
+      "kind": "main",
+      "name": "Hong Kong Investors Forum",
+      "description": "Experience the 8th Hong Kong Investors Forum 2027 on October 7, 2027, a high-level gathering of institutional investors, asset allocators, and private wealth leaders shaping Asia’s financial future.  ",
+      "startTime": "2027-10-07",
+      "endTime": "2027-10-07",
+      "location": "Hong Kong, Hong Kong 🇭🇰",
+      "city": "Hong Kong",
+      "country": "Hong Kong 🇭🇰",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.marketsgroup.org/forums/hong-kong-investors-forum",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -42069,6 +43265,56 @@
       "imageUrl": null,
       "seriesSlug": "TOKEN2049SGEvents2027",
       "seriesName": "TOKEN2049 SG Events"
+    },
+    {
+      "id": "recj05hU6IjNzVArr",
+      "kind": "main",
+      "name": "AIMA Global Investor Forum",
+      "description": "No information at this moment",
+      "startTime": "2027-10-13",
+      "endTime": "2027-10-14",
+      "location": "Toronto, Canada 🇨🇦",
+      "city": "Toronto",
+      "country": "Canada 🇨🇦",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "TradFi",
+        "VC"
+      ],
+      "website": "https://www.aima.org/article/key-takeaways-from-aima-global-investor-forum-2026.html",
+      "imageUrl": null,
+      "seriesSlug": "AIMAGlobalInvestorForum2027",
+      "seriesName": "AIMA Global Investor Forum 2027"
+    },
+    {
+      "id": "recXY8E3pteG7NNo5",
+      "kind": "main",
+      "name": "ALTSSG",
+      "description": "No information at this moment",
+      "startTime": "2027-10-13",
+      "endTime": "2027-10-13",
+      "location": "Singapore, Singapore 🇸🇬",
+      "city": "Singapore",
+      "country": "Singapore 🇸🇬",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "VC"
+      ],
+      "website": "https://www.marketsgroup.org/forums/altssg",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recvUV3l6UzifkvKo",
@@ -42216,6 +43462,27 @@
       "seriesName": "Money 20/20 US Events"
     },
     {
+      "id": "recVlHr9r6EPUnlpp",
+      "kind": "main",
+      "name": "Sohn SF",
+      "description": "The Bay Area financial community is proud to come together to make a difference.",
+      "startTime": "2027-10-19",
+      "endTime": "2027-10-19",
+      "location": "San Francisco, USA 🇺🇸",
+      "city": "San Francisco",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://sohnsf.org/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recQs4B8ZyVShJLhn",
       "kind": "main",
       "name": "FII10",
@@ -42286,6 +43553,72 @@
       "imageUrl": "https://www.mmerge.io/img/social_2026.jpg",
       "seriesSlug": "MERGEMadrid2027",
       "seriesName": "MERGE Madrid"
+    },
+    {
+      "id": "rec4gpS8HAY5BAa8k",
+      "kind": "main",
+      "name": "The Boston Wealth Family Office & High Net Worth Conference",
+      "description": "The Boston Wealth Family Office & High Net Worth Conference — Boston, October 26, 2026, W Hotel",
+      "startTime": "2027-10-26",
+      "endTime": "2027-10-26",
+      "location": "Boston, USA 🇺🇸",
+      "city": "Boston",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://boston-wealth.com",
+      "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/6b27082c-a6c7-41b4-a679-d74f15235d1a.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec2obcXwc9qcqhzs",
+      "kind": "main",
+      "name": "Private Wealth Retreat",
+      "description": "No information at this moment",
+      "startTime": "2027-10-26",
+      "endTime": "2027-10-28",
+      "location": "Miami, USA 🇺🇸",
+      "city": "Miami",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.marketsgroup.org/forums/private-wealth-latin-america-caribbean-retreat",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recRDxlxQFBGFY3GG",
+      "kind": "main",
+      "name": "Tel Aviv Family Office & High Net Worth Conference",
+      "description": "THE TEL AVIV ANNUAL FAMILY OFFICE & HIGH NET WORTH CONFERENCE",
+      "startTime": "2027-10-27",
+      "endTime": "2027-10-27",
+      "location": "Tel Aviv, Israel 🇮🇱",
+      "city": "Tel Aviv",
+      "country": "Israel 🇮🇱",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://dc-finance.com/dc-conferences",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rechSamP3gX60yFlA",
@@ -42362,6 +43695,31 @@
       "seriesName": "FTT Fintech Events"
     },
     {
+      "id": "recawvoJLUfbSr33a",
+      "kind": "main",
+      "name": "Private Wealth Middle East Forum",
+      "description": "No information at this moment",
+      "startTime": "2027-11-04",
+      "endTime": "2027-11-04",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "RWA"
+      ],
+      "website": "https://www.marketsgroup.org/forums/private-wealth-middle-east-forum",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recO60fdNOe4dv2Qe",
       "kind": "main",
       "name": "Portugal Tech Week",
@@ -42431,6 +43789,27 @@
       "imageUrl": "https://websummit.com/wp-media/2026/10/54915213913_14e6de5f96_c-1.jpg",
       "seriesSlug": "DevconSideEvents2027",
       "seriesName": "Devcon Side Events"
+    },
+    {
+      "id": "recihVUdgxksuJjXc",
+      "kind": "main",
+      "name": "CAASA Conference",
+      "description": "The CAASA Annual Conference brings together speakers and participants from private and public pension plans, sovereign wealth funds, single and multi-family offices, consulting firms, investment dealers, Canadian and global investment management houses, and affiliated service providers.",
+      "startTime": "2027-11-09",
+      "endTime": "2027-11-10",
+      "location": "Montreal, Canada 🇨🇦",
+      "city": "Montreal",
+      "country": "Canada 🇨🇦",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://caasa.ca/archives/events/caasa-annual-conference-2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recd7vmXTgzdTEvIP",
@@ -42555,6 +43934,77 @@
       "seriesName": "BTC Amsterdam Events"
     },
     {
+      "id": "recmUQTEsCzdn9j5E",
+      "kind": "main",
+      "name": "The Los Angeles Family Office & High Net Worth Conference",
+      "description": "The Los Angeles Family Office & High Net Worth Conference — November 18, 2027, The Maybourne Beverly Hills",
+      "startTime": "2027-11-18",
+      "endTime": "2027-11-18",
+      "location": "Los Angeles, USA 🇺🇸",
+      "city": "Los Angeles",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "VC"
+      ],
+      "website": "https://westcoast-wealth.com/",
+      "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/b81f37c7-34b5-44bf-bd10-c19023ff3f3d.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recZAW9ZledEdEKrV",
+      "kind": "main",
+      "name": "AI Summit Europe",
+      "description": "AI Summit Europe brings together leaders and practitioners shaping how AI is built, adopted and governed. Discover how leading organisations move AI from strategy to real-world implementation and measurable impact.",
+      "startTime": "2027-11-23",
+      "endTime": "2027-11-26",
+      "location": "Brussels, Belgium 🇧🇪",
+      "city": "Brussels",
+      "country": "Belgium 🇧🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://aisummiteurope.eu/",
+      "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
+      "id": "rec1whf0VYHrQvYUv",
+      "kind": "main",
+      "name": "AWS re:Invent",
+      "description": "AWS holds events, both online and in-person, bringing the cloud computing community together to connect, collaborate, and learn from AWS experts.",
+      "startTime": "2027-11-29",
+      "endTime": "2027-12-03",
+      "location": "Las Vegas, USA 🇺🇸",
+      "city": "Las Vegas",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI",
+        "Infrastructure",
+        "Privacy"
+      ],
+      "website": "https://aws.amazon.com/events/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recHuzRMQOvvuM8G2",
       "kind": "main",
       "name": "The Florida Family Office & High Net Worth Conference",
@@ -42647,6 +44097,30 @@
       "seriesName": "Art Basel Miami Events"
     },
     {
+      "id": "recHOneL33YqFuVU0",
+      "kind": "main",
+      "name": "RIA Edge Austin",
+      "description": "RIA Edge Austin is an event that helps leaders of RIA firms learn how to create intentional, scalable and repeatable growth – while also understanding how to build a firm that is designed to thrive over the next decade and beyond.",
+      "startTime": "2027-12-07",
+      "endTime": "2027-12-08",
+      "location": "Austin, USA 🇺🇸",
+      "city": "Austin",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "VC"
+      ],
+      "website": "https://informaconnect.com/ria-edge-austin/",
+      "imageUrl": "https://knect365.imgix.net/uploads/rsz-1adobestock-550406684-dc45a8098e35dab7f2d178a3ce56cd8e.jpg?auto=format&fit=max&w=400",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec5MAN2S8DsRBfAl",
       "kind": "main",
       "name": "GRI GLOBAL SUMMIT",
@@ -42717,6 +44191,30 @@
       "seriesName": "Money20/20 AU"
     },
     {
+      "id": "recCl8usIcoKLBEND",
+      "kind": "main",
+      "name": "Bitcoin Japan",
+      "description": "Bitcoin Japan 2028, presented by Metaplanet. February 2028 at Tokyo International Forum, Tokyo.",
+      "startTime": "2028-02-23",
+      "endTime": "2028-02-24",
+      "location": "Tokyo, Japan 🇯🇵",
+      "city": "Tokyo",
+      "country": "Japan 🇯🇵",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [
+        "DeFi",
+        "Institutional"
+      ],
+      "website": "https://japan.b.tc/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recMA1iqSYDelmgPI",
       "kind": "main",
       "name": "EthCC [11]",
@@ -42739,6 +44237,29 @@
       "imageUrl": null,
       "seriesSlug": "EthCC[11]2028",
       "seriesName": "EthCC [11]"
+    },
+    {
+      "id": "recwwTdZeJfZFk5Wm",
+      "kind": "main",
+      "name": "Fiserv Forum",
+      "description": "Fiserv Forum offers a three-day immersion in Las Vegas. Fiserv Forum is the premier client conference where financial institutions and payments leaders gather to explore what’s next in finance, commerce, and innovation.\n\n ",
+      "startTime": "2028-05-23",
+      "endTime": "2028-05-25",
+      "location": "Las Vegas, USA 🇺🇸",
+      "city": "Las Vegas",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://www.fiserv.com/en/forum.html",
+      "imageUrl": "https://fiserv.scene7.com/is/image/fiserv/Fiserv OG",
+      "seriesSlug": "",
+      "seriesName": ""
     }
   ]
 }
