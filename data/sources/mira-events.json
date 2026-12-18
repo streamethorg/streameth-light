@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-12-17",
-  "seriesCount": 271,
-  "eventCount": 1983,
+  "importedAt": "2026-12-18",
+  "seriesCount": 278,
+  "eventCount": 2029,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -907,7 +907,7 @@
     },
     {
       "id": "reczEeqcYx0XH5iyO",
-      "title": "Bitcoin 2027 Events",
+      "title": "Bitcoin2027 Events",
       "slug": "Bitcoin2027Events2027"
     },
     {
@@ -1434,6 +1434,41 @@
       "id": "rec6u7kdAz1JXRuDP",
       "title": "AIMA Global Investor Forum 2027",
       "slug": "AIMAGlobalInvestorForum2027"
+    },
+    {
+      "id": "recWiPo7ZDyV3L5rF",
+      "title": "AIBC World + SiGMA World",
+      "slug": "AIBCWorld+SiGMAWorld2027"
+    },
+    {
+      "id": "recBCzx65xXxm58ig",
+      "title": "Birmingham Tech Week",
+      "slug": "BirminghamTechWeek2027"
+    },
+    {
+      "id": "recUMtxquHh0hRhjL",
+      "title": "HK FinTech Week",
+      "slug": "HKFinTechWeek2027"
+    },
+    {
+      "id": "rectCgf2pnmLMqmEw",
+      "title": "SG Fintech Fest",
+      "slug": "SGFintechFest2027"
+    },
+    {
+      "id": "reccunbQiP1i7hXpm",
+      "title": "Dubai Future Week",
+      "slug": "DubaiFutureWeek2027"
+    },
+    {
+      "id": "recL0KLxj4we700Bq",
+      "title": "GITEX Side Events",
+      "slug": "GITEXSideEvents2027"
+    },
+    {
+      "id": "recFjPjcviSzb8z5B",
+      "title": "Abu Dhabi Finance Week",
+      "slug": "AbuDhabiFinanceWeek2027"
     }
   ],
   "events": [
@@ -35153,6 +35188,30 @@
       "seriesName": "Switzerland Jan Events"
     },
     {
+      "id": "recylR9e7aUPlnmis",
+      "kind": "main",
+      "name": "Industry Days",
+      "description": "From foundation to frontier technology, with the people shaping the industry.",
+      "startTime": "2027-01-14",
+      "endTime": "2027-01-16",
+      "location": "St. Moritz, Switzerland 🇨🇭",
+      "city": "St. Moritz",
+      "country": "Switzerland 🇨🇭",
+      "organizer": "cfcstmoritz",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "Markets",
+        "AI",
+        "Institutional"
+      ],
+      "website": "https://industry-days.com/",
+      "imageUrl": null,
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
+    },
+    {
       "id": "recB5kmiMMoFS0KMl",
       "kind": "main",
       "name": "House of Collaboration",
@@ -35600,6 +35659,54 @@
       "seriesName": "DAF London Events"
     },
     {
+      "id": "recQBauPPLEH1mjuK",
+      "kind": "main",
+      "name": "Benelux Private Markets Meeting",
+      "description": "No information at this moment",
+      "startTime": "2027-01-26",
+      "endTime": "2027-01-27",
+      "location": "Brussels, Belgium 🇧🇪",
+      "city": "Brussels",
+      "country": "Belgium 🇧🇪",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Ethereum/EVM"
+      ],
+      "topics": [
+        "Institutional",
+        "TradFi",
+        "VC"
+      ],
+      "website": "https://www.carmocompanies.com/benelux-private-markets-meeting",
+      "imageUrl": "http://static1.squarespace.com/static/6392336fedab3f514d290603/t/6b09b811b3848c5fd87839c6/1795799057935/unsplash-image-O_kBIK-BAw0.jpg?format=1500w",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recHkJjPXkACaugMO",
+      "kind": "main",
+      "name": "The Banking Scene Luxembourg",
+      "description": "On January 26, 2027, we meet in Luxembourg for our eighth meetup in the utter south of Benelux, bringing together +150 attendees for engaging discussions and lively debates in the networking.",
+      "startTime": "2027-01-26",
+      "endTime": "2027-01-26",
+      "location": "Luxembourg, Luxembourg 🇱🇺",
+      "city": "Luxembourg",
+      "country": "Luxembourg 🇱🇺",
+      "organizer": "The Banking Scene",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "AI"
+      ],
+      "website": "https://thebankingscene.com/events/tbsconflux/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recgPVNFYNJxBsLhG",
       "kind": "main",
       "name": "Global Family Office Investment Summit",
@@ -35971,6 +36078,31 @@
       "imageUrl": null,
       "seriesSlug": "DAFLondonEvents2027",
       "seriesName": "DAF London Events"
+    },
+    {
+      "id": "rec3IaZ152x4aiDDk",
+      "kind": "main",
+      "name": "Spark",
+      "description": "Discover the future of immersive experiences through live showcases, industry insights, networking and emerging creative technologies.",
+      "startTime": "2027-02-03",
+      "endTime": "2027-02-04",
+      "location": "Barcelona, Spain 🇪🇸",
+      "city": "Barcelona",
+      "country": "Spain 🇪🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Infrastructure",
+        "Institutional",
+        "DeFi"
+      ],
+      "website": "https://spark-expo.com/",
+      "imageUrl": "https://cdn.asp.events/CLIENT_Integrat_169E7B04_E6F3_39F6_8BE4DB27C54F731E/sites/ise-spark-2027/media/branding/spark26-Symbol-color.png/fit-in/1200x630/filters:no_upscale()",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec9HNdjBiF0UZ3dd",
@@ -36348,6 +36480,53 @@
       ],
       "website": "https://lu.ma/blocks-9a6h",
       "imageUrl": "https://images.lumacdn.com/api-uploads/96/8ee61486-282d-4397-bfac-8f32cb52d277.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec4rshQeoSLI42yk",
+      "kind": "main",
+      "name": "Ondo Summit",
+      "description": "The premier summit on real-world asset tokenization.",
+      "startTime": "2027-02-18",
+      "endTime": "2027-02-18",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "RWA",
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://summit.ondo.finance/2027",
+      "imageUrl": "https://summit.ondo.finance/images/ondo-summit-2027-opengraph.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec7E79j5oIKPYyKs",
+      "kind": "main",
+      "name": "MIT FinTech Conference",
+      "description": "The 11th annual MIT FinTech Conference, February 19, 2027 at the MIT Samberg Center. When Agents Move Money.",
+      "startTime": "2027-02-19",
+      "endTime": "2027-02-19",
+      "location": "Cambridge US, USA 🇺🇸",
+      "city": "Cambridge US",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://mitfintech.com/",
+      "imageUrl": "https://mitfintech.com/img/og.jpg",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -37918,6 +38097,52 @@
       "seriesName": ""
     },
     {
+      "id": "recWdvrV8lWxP6lsk",
+      "kind": "main",
+      "name": "Edge City Bhutan",
+      "description": "A seven-night journey through Bhutan with Edge City and Abroad, including the Bhutan Innovation Festival, cultural immersion, guided excursions, and a curated intergenerational community.",
+      "startTime": "2027-03-23",
+      "endTime": "2027-03-30",
+      "location": "Paro, Bhutan 🇧🇹",
+      "city": "Paro",
+      "country": "Bhutan 🇧🇹",
+      "organizer": null,
+      "tags": [
+        "Coliving",
+        "Other"
+      ],
+      "topics": [
+        "Community"
+      ],
+      "website": "https://www.edgecity.live/bhutan2026",
+      "imageUrl": "https://cdn.prod.website-files.com/65b2cb5abdecf7cd7747e170/682773b291cc07beecfe8e1e_edge-city-bhutan.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recRHA2j6p1uqFYUf",
+      "kind": "main",
+      "name": "The Banking Scene Amsterdam",
+      "description": "On March 23, 2027, we meet again in Amsterdam for our sixth Dutch meetup, bringing together around 150 attendees for engaging discussions and lively debates in the networking.",
+      "startTime": "2027-03-23",
+      "endTime": "2027-03-23",
+      "location": "Amsterdam, Netherlands 🇳🇱",
+      "city": "Amsterdam",
+      "country": "Netherlands 🇳🇱",
+      "organizer": "The Banking Scene",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "AI"
+      ],
+      "website": "https://thebankingscene.com/events/tbsconfams/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recgPY7qSs86qmE6r",
       "kind": "main",
       "name": "PE4KS",
@@ -38718,6 +38943,29 @@
       "imageUrl": null,
       "seriesSlug": "UKFinTechWeek2027",
       "seriesName": "UK FinTech Week"
+    },
+    {
+      "id": "rec6lsqYmOwjvC619",
+      "kind": "main",
+      "name": "NYC Fintech Week",
+      "description": "NY Fintech Week is the largest decentralized gathering of fintech operators, investors, and founders in New York. April 12 – 16, 2027.",
+      "startTime": "2027-04-12",
+      "endTime": "2027-04-17",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://www.newyorkfintechweek.org/",
+      "imageUrl": "https://www.newyorkfintechweek.org/social-preview-nyftw27.jpg",
+      "seriesSlug": "NYFintechWeek2027",
+      "seriesName": "NY Fintech Week"
     },
     {
       "id": "recgWLNJ9ZBvA8sZC",
@@ -39737,6 +39985,31 @@
       "seriesName": "Vienna Blockchain Week"
     },
     {
+      "id": "recDm9C6nDOjrRiW9",
+      "kind": "main",
+      "name": "Ai Everything Abu Dhabi",
+      "description": "No information at this moment",
+      "startTime": "2027-05-11",
+      "endTime": "2027-05-12",
+      "location": "Abu Dhabi, UAE 🇦🇪",
+      "city": "Abu Dhabi",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "AI",
+        "Infrastructure",
+        "Community"
+      ],
+      "website": "https://www.aieverythingabudhabi.com",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recWoufgEYYvYukja",
       "kind": "main",
       "name": "Digital Assets Summit",
@@ -39809,6 +40082,51 @@
       "imageUrl": null,
       "seriesSlug": "ViennaBlockchainWeek2027",
       "seriesName": "Vienna Blockchain Week"
+    },
+    {
+      "id": "recJKySPIlZn8tY7v",
+      "kind": "main",
+      "name": "EVE Fanfest",
+      "description": "No information at this moment",
+      "startTime": "2027-05-13",
+      "endTime": "2027-05-15",
+      "location": "Reykjavik, Iceland 🇮🇸",
+      "city": "Reykjavik",
+      "country": "Iceland 🇮🇸",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "Gaming"
+      ],
+      "website": "https://www.eveonline.com/fanfest",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "reclm8y4hYowAohbO",
+      "kind": "main",
+      "name": "Agent Conference",
+      "description": "Agent Conference is the AI agent conference for enterprise leaders — the definitive gathering for autonomous AI. May 17–18, 2027, Midtown, New York City.",
+      "startTime": "2027-05-17",
+      "endTime": "2027-05-18",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://www.agentconference.com/",
+      "imageUrl": "https://www.agentconference.com/og-agent-conference-2027.png",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec4CVmUNhIQWBhRS",
@@ -40173,6 +40491,29 @@
       "seriesName": "ETHPrague Events"
     },
     {
+      "id": "recotoV0Q3a6ZiHBU",
+      "kind": "main",
+      "name": "AIBC World + SiGMA World",
+      "description": "No information at this moment",
+      "startTime": "2027-05-24",
+      "endTime": "2027-05-27",
+      "location": "Rome, Italy 🇮🇹",
+      "city": "Rome",
+      "country": "Italy 🇮🇹",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://aibc.world/",
+      "imageUrl": null,
+      "seriesSlug": "AIBCWorld+SiGMAWorld2027",
+      "seriesName": "AIBC World + SiGMA World"
+    },
+    {
       "id": "recAmGVX5P7wwW3Lh",
       "kind": "main",
       "name": "European Family Office Investment Summit",
@@ -40266,6 +40607,52 @@
       "imageUrl": "https://images.lumacdn.com/api-uploads/i0/564c69f2-5d2d-45f5-b7d1-6f7f67719c74.png",
       "seriesSlug": "NordicBlockchainEvents2027",
       "seriesName": "Nordic Blockchain Events"
+    },
+    {
+      "id": "recpBiH39L2sP8qxz",
+      "kind": "main",
+      "name": "Ibiza Tech Forum V",
+      "description": "Ibiza Tech Forum 2027, V Edition: tech summit in Ibiza, 25-29 May. Southern Europe’s number one business gathering, limited to 500 founders and investors.",
+      "startTime": "2027-05-25",
+      "endTime": "2027-05-29",
+      "location": "Ibiza, Spain 🇪🇸",
+      "city": "Ibiza",
+      "country": "Spain 🇪🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Other"
+      ],
+      "website": "https://ibizatechforum.com/",
+      "imageUrl": "https://ibizatechforum.com/img/og.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "reciGZm5AvSNUtC1H",
+      "kind": "main",
+      "name": "The Banking Scene Brussels",
+      "description": "On May 25, 2027, our flagship event — and Belgium’s largest banking conference — moves to our new venue at SILO, Brussels, for our special 10-year anniversary edition, bringing together more than 450 senior professionals for a full day of strategic dialogue, insight and high-level networking.",
+      "startTime": "2027-05-25",
+      "endTime": "2027-05-25",
+      "location": "Brussels, Belgium 🇧🇪",
+      "city": "Brussels",
+      "country": "Belgium 🇧🇪",
+      "organizer": "The Banking Scene",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "AI"
+      ],
+      "website": "https://thebankingscene.com/events/tbsconfams/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recSnr76TBcV1iA7I",
@@ -40430,6 +40817,30 @@
       "seriesName": "Dutch Blockchain Week"
     },
     {
+      "id": "recpCtWerarCJ5P36",
+      "kind": "main",
+      "name": "Unchained Summit Vietnam",
+      "description": "Web3 Conference in Vietnam for Builders, Investors & Institutions\n\nUnchained Summit isn’t about hype or headlines. It’s where serious voices in Crypto, Blockchain, DeFi, and Web3 meet - face to face.\n\nIn our previous Dubai edition, builders, fund managers, protocol teams joined from around the world. Fewer panels. More conversations, more Networking that mattered.\n\n",
+      "startTime": "2027-05-28",
+      "endTime": "2027-05-29",
+      "location": "Da Nang, Vietnam 🇻🇳",
+      "city": "Da Nang",
+      "country": "Vietnam 🇻🇳",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "DeFi",
+        "Infrastructure"
+      ],
+      "website": "https://unchainedsummit.com/vietnam/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recS8sxxU5ijggmUY",
       "kind": "main",
       "name": "Black Hat MEA",
@@ -40525,6 +40936,30 @@
       "imageUrl": "https://sbcbnzaajijsbkrjsmec.supabase.co/storage/v1/object/public/event_submission_banners/PE4KS_2026-12-02T12-02.png",
       "seriesSlug": "ProofofTalkEvents2027",
       "seriesName": "Proof of Talk Events"
+    },
+    {
+      "id": "recNUTjIBt9iTu4KC",
+      "kind": "main",
+      "name": "IEEE ICBC 2027",
+      "description": "IEEE ICBC 2027 — Toronto, Canada",
+      "startTime": "2027-05-31",
+      "endTime": "2027-06-04",
+      "location": "Toronto, Canada 🇨🇦",
+      "city": "Toronto",
+      "country": "Canada 🇨🇦",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "Infrastructure",
+        "Security"
+      ],
+      "website": "https://icbc2027.ieee-icbc.org/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recf2gciEOc8VDLi6",
@@ -40790,6 +41225,30 @@
       "imageUrl": "https://images.lumacdn.com/api-uploads/1g/c73e0d75-0628-43d5-bf0d-6dabdd08614a.png",
       "seriesSlug": "Money2020Europe2027",
       "seriesName": "Money20/20 Europe"
+    },
+    {
+      "id": "rec5M5TaZn8MRYhrx",
+      "kind": "main",
+      "name": "Crypto Convergence",
+      "description": "DACFP's Crypto Convergence, formerly known as VISION, is the longest-running digital assets investment conference specifically for financial professionals and accredited investors.",
+      "startTime": "2027-06-07",
+      "endTime": "2027-06-09",
+      "location": "Dallas, USA 🇺🇸",
+      "city": "Dallas",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "Institutional",
+        "VC"
+      ],
+      "website": "https://dacfp.com/events/dacfp-crypto-convergence/",
+      "imageUrl": "https://dacfp.com/wp-content/uploads/2025/09/social-logo-crypto-convergence-new.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "reclS2eR4Hxu4vY3Y",
@@ -41353,6 +41812,29 @@
       "seriesName": ""
     },
     {
+      "id": "recPsdq7v8YPuke2X",
+      "kind": "main",
+      "name": "FinTech Summit Africa",
+      "description": "No information at this moment",
+      "startTime": "2027-06-24",
+      "endTime": "2027-06-25",
+      "location": "Johannesburg, South Africa 🇿🇦",
+      "city": "Johannesburg",
+      "country": "South Africa 🇿🇦",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://fintechsummit.co.za/event/fintech-summit-africa-2027/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recQ6BC3ebB8AHUTF",
       "kind": "main",
       "name": "Le Paradigme Bitcoin",
@@ -41422,6 +41904,30 @@
         "TradFi"
       ],
       "website": "https://tokenizethis.redstone.finance/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recUpovV7MYmUReeF",
+      "kind": "main",
+      "name": "Point Zero Forum",
+      "description": "Point Zero Forum is a Policy-Technology dialogue convening central banks, regulators, and industry leaders, held in Zurich, Switzerland. ",
+      "startTime": "2027-06-28",
+      "endTime": "2027-06-30",
+      "location": "Zurich, Switzerland 🇨🇭",
+      "city": "Zurich",
+      "country": "Switzerland 🇨🇭",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://www.pointzeroforum.com/",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -41541,6 +42047,30 @@
       "seriesName": "Signal Week Events"
     },
     {
+      "id": "recNBlrqrw2spKxQY",
+      "kind": "main",
+      "name": "Signal Week",
+      "description": "Paris Blockchain Week has evolved into Signal Week, the Institutional Summit for Digital Assets. Meet institutional leaders in Paris, 6-7 July 2027.",
+      "startTime": "2027-07-06",
+      "endTime": "2027-07-07",
+      "location": "Paris, France 🇫🇷",
+      "city": "Paris",
+      "country": "France 🇫🇷",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Infrastructure",
+        "Institutional"
+      ],
+      "website": "https://www.parisblockchainweek.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recqmzVIIrmVazDF3",
       "kind": "main",
       "name": "MoneroKon",
@@ -41586,7 +42116,7 @@
       "website": "https://b.tc/conference/2026",
       "imageUrl": "https://conference.b.tc/og-image.jpg",
       "seriesSlug": "Bitcoin2027Events2027",
-      "seriesName": "Bitcoin 2027 Events"
+      "seriesName": "Bitcoin2027 Events"
     },
     {
       "id": "recgjQLt0XFThMVwk",
@@ -41685,6 +42215,29 @@
       "seriesName": "Las Vegas Events"
     },
     {
+      "id": "rec3LYPtgbaPvobbB",
+      "kind": "main",
+      "name": "ACM KDD",
+      "description": "No information at this moment",
+      "startTime": "2027-08-01",
+      "endTime": "2027-08-05",
+      "location": "San Jose, USA 🇺🇸",
+      "city": "San Jose",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://kdd2027.kdd.org/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recv98QFxHF2DmYNb",
       "kind": "main",
       "name": "Ai4",
@@ -41705,6 +42258,29 @@
       "imageUrl": null,
       "seriesSlug": "LasVegasEvents2027",
       "seriesName": "Las Vegas Events"
+    },
+    {
+      "id": "rec7Xq8c4MIvyOTem",
+      "kind": "main",
+      "name": "fintech_devcon",
+      "description": "The premier conference for fintech developers",
+      "startTime": "2027-08-02",
+      "endTime": "2027-08-04",
+      "location": "Boulder, USA 🇺🇸",
+      "city": "Boulder",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://fintechdevcon.io/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recNK7NgUIfWs8Pru",
@@ -41818,6 +42394,29 @@
       ],
       "website": "https://crypto.iacr.org/2027/",
       "imageUrl": "https://iacr.org/img/logo/iacrlogo_small_og.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recGuoLT6ej2cffer",
+      "kind": "main",
+      "name": "Coinfest Asia",
+      "description": "Your end-to-end crypto growth partner. The world's crypto festival returns to Bali, 19-20 August 2027 ☀️",
+      "startTime": "2027-08-19",
+      "endTime": "2027-08-20",
+      "location": "Bali, Indonesia 🇮🇩",
+      "city": "Bali",
+      "country": "Indonesia 🇮🇩",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "Community"
+      ],
+      "website": "https://coinfest.asia/",
+      "imageUrl": "https://coinfest.asia/opengraph-image.jpg?d86b77bd8f4fc0cf",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -42119,6 +42718,29 @@
       "topics": [],
       "website": "https://originseoulbtc.com",
       "imageUrl": "https://framerusercontent.com/assets/WohF41A9b4ETG2WE6fu5gY8.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recBeYLlRugpDqiKy",
+      "kind": "main",
+      "name": "Real-World Asset Summit Brooklyn",
+      "description": "The Real-World Asset Summit returns home to Brooklyn, New York, September 1–2, 2027.",
+      "startTime": "2027-09-01",
+      "endTime": "2027-09-02",
+      "location": "Brooklyn, USA 🇺🇸",
+      "city": "Brooklyn",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "RWA"
+      ],
+      "website": "https://www.rwasummit.io/brooklyn-2027",
+      "imageUrl": "https://cdn.prod.website-files.com/69fcc4f33b2e79edeb219c00/6afe159fd57cd256907214c0_brooklyn27-hero-poster.jpg",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -42697,6 +43319,29 @@
       "seriesName": ""
     },
     {
+      "id": "recmLgl32OVEYlYJM",
+      "kind": "main",
+      "name": "Affiliate Leaders Summit",
+      "description": "No information at this moment",
+      "startTime": "2027-09-21",
+      "endTime": "2027-09-23",
+      "location": "Lisbon, Portugal 🇵🇹",
+      "city": "Lisbon",
+      "country": "Portugal 🇵🇹",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Media"
+      ],
+      "website": "https://sbcevents.com/affiliate-leaders-summit/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recBoEnscWZ1SZ2f9",
       "kind": "main",
       "name": "ALL IN",
@@ -43007,6 +43652,48 @@
       "seriesName": ""
     },
     {
+      "id": "recka69kIhZdH9b1H",
+      "kind": "main",
+      "name": ".conf27",
+      "description": "No information at this moment",
+      "startTime": "2027-10-04",
+      "endTime": "2027-10-07",
+      "location": "Chicago, USA 🇺🇸",
+      "city": "Chicago",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://conf.splunk.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recI9iTyOApRP0hpk",
+      "kind": "main",
+      "name": "LEND360",
+      "description": "LEND360 is an annual summit for the leaders in online lending that explores fintech industry trends and new technologies.",
+      "startTime": "2027-10-04",
+      "endTime": "2027-10-06",
+      "location": "Chicago, USA 🇺🇸",
+      "city": "Chicago",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.lend360.org/",
+      "imageUrl": "https://lend360.org/wp-content/uploads/2021/06/Lend360Meta.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rectwD36CPisfMnhS",
       "kind": "main",
       "name": "Digital Asset Yield Summit Singapore",
@@ -43123,6 +43810,29 @@
         "AI"
       ],
       "website": "https://worldsummit.ai/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recHir0oAGHn5FU3K",
+      "kind": "main",
+      "name": "Sifted Summit",
+      "description": "No information at this moment",
+      "startTime": "2027-10-06",
+      "endTime": "2027-10-07",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "VC"
+      ],
+      "website": "https://sifted.eu/summit",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -43267,31 +43977,6 @@
       "seriesName": "TOKEN2049 SG Events"
     },
     {
-      "id": "recj05hU6IjNzVArr",
-      "kind": "main",
-      "name": "AIMA Global Investor Forum",
-      "description": "No information at this moment",
-      "startTime": "2027-10-13",
-      "endTime": "2027-10-14",
-      "location": "Toronto, Canada 🇨🇦",
-      "city": "Toronto",
-      "country": "Canada 🇨🇦",
-      "organizer": null,
-      "tags": [
-        "Conference",
-        "Other"
-      ],
-      "topics": [
-        "Institutional",
-        "TradFi",
-        "VC"
-      ],
-      "website": "https://www.aima.org/article/key-takeaways-from-aima-global-investor-forum-2026.html",
-      "imageUrl": null,
-      "seriesSlug": "AIMAGlobalInvestorForum2027",
-      "seriesName": "AIMA Global Investor Forum 2027"
-    },
-    {
       "id": "recXY8E3pteG7NNo5",
       "kind": "main",
       "name": "ALTSSG",
@@ -43312,6 +43997,31 @@
         "VC"
       ],
       "website": "https://www.marketsgroup.org/forums/altssg",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recj05hU6IjNzVArr",
+      "kind": "main",
+      "name": "AIMA Global Investor Forum",
+      "description": "No information at this moment",
+      "startTime": "2027-10-14",
+      "endTime": "2027-10-15",
+      "location": "Toronto, Canada 🇨🇦",
+      "city": "Toronto",
+      "country": "Canada 🇨🇦",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "TradFi",
+        "VC"
+      ],
+      "website": "https://www.aima.org/article/key-takeaways-from-aima-global-investor-forum-2026.html",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -43365,6 +44075,53 @@
       "seriesName": ""
     },
     {
+      "id": "rechwxZHaS1lXb4J6",
+      "kind": "main",
+      "name": "AI Summit Barcelona",
+      "description": "AI Summit Barcelona returns on 14–15 October 2027 at the CCIB, at the heart of AI Week. Join the waitlist for tickets, speakers and programme news.",
+      "startTime": "2027-10-14",
+      "endTime": "2027-10-15",
+      "location": "Barcelona, Spain 🇪🇸",
+      "city": "Barcelona",
+      "country": "Spain 🇪🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://aisummitbarcelona.com",
+      "imageUrl": "https://aisummitbarcelona.com/api/og/en/home",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recuiLrn98fBEqY2h",
+      "kind": "main",
+      "name": "ABS East",
+      "description": "ABS East unites 6970+ of the most engaged, active, and highly regarded structured finance professionals",
+      "startTime": "2027-10-17",
+      "endTime": "2027-10-19",
+      "location": "Miami, USA 🇺🇸",
+      "city": "Miami",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "RWA"
+      ],
+      "website": "https://abseast.com/",
+      "imageUrl": "https://cdn.asp.events/CLIENT_Delinian_0D72C47E_C305_24CF_26E72D09F6F8806D/sites/abs-east-2024/media/FT-Logo-Live.png/fit-in/1200x630/filters:no_upscale()",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recLZoV44isQ1E5ee",
       "kind": "main",
       "name": "Oracle AI World",
@@ -43387,6 +44144,30 @@
       "imageUrl": null,
       "seriesSlug": "Money2020USEvents2027",
       "seriesName": "Money 20/20 US Events"
+    },
+    {
+      "id": "recz7h69jPbDhSH2C",
+      "kind": "main",
+      "name": "Birmingham Tech Week",
+      "description": "Birmingham Tech Week 2027 runs from 18 to 22 October and is convened by TechWM. See how to sponsor or host a fringe event.",
+      "startTime": "2027-10-18",
+      "endTime": "2027-10-22",
+      "location": "Birmingham, UK 🇬🇧",
+      "city": "Birmingham",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI",
+        "VC"
+      ],
+      "website": "https://birminghamtechweek.com/",
+      "imageUrl": "https://birminghamtechweek.com/wp-content/uploads/2026/12/BTW-WORDPESS.jpg",
+      "seriesSlug": "BirminghamTechWeek2027",
+      "seriesName": "Birmingham Tech Week"
     },
     {
       "id": "recrOFkc0BsIUsxmq",
@@ -43483,6 +44264,52 @@
       "seriesName": ""
     },
     {
+      "id": "recYj8D9MeD2H3mEB",
+      "kind": "main",
+      "name": "Blockchain Life",
+      "description": "The 18th International Forum/Conference on Web3, Cryptocurrencies and Mining in Dubai, UAE. Join 15,000 attendees from 130 countries. The world's largest crypto event, featuring an exhibition, networking and startup competitions. Presale has started!",
+      "startTime": "2027-10-20",
+      "endTime": "2027-10-21",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "Other"
+      ],
+      "website": "https://blockchain-life.com/",
+      "imageUrl": "https://blockchain-life.com/images/2026/BL_sharing_logo1.png",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recpt3MpaVGIQsAD0",
+      "kind": "main",
+      "name": "Bitcoin Poland Conference",
+      "description": "Bitcoin Poland 2027: Digital Assets Day, Poland’s first executive business forum dedicated to digital assets (Kraków, 8 April), the Community Side Event (9 April) and the Bitcoin Poland Conference in Poznań (22–23 October).",
+      "startTime": "2027-10-22",
+      "endTime": "2027-10-23",
+      "location": "Poznań, Poland 🇵🇱",
+      "city": "Poznań",
+      "country": "Poland 🇵🇱",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [
+        "Community"
+      ],
+      "website": "https://www.bitcoin-poland.com/",
+      "imageUrl": "https://www.bitcoin-poland.com/assets/img/og-bitcoin-poland-2027.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recQs4B8ZyVShJLhn",
       "kind": "main",
       "name": "FII10",
@@ -43503,6 +44330,50 @@
       ],
       "website": "https://fii-institute.org/",
       "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recEwt6SBa2zlZUVR",
+      "kind": "main",
+      "name": "CV Summit",
+      "description": "Switzerland's largest institutional digital assets & AI conference is back! Join us for CV Summit 2027 in Zürich.",
+      "startTime": "2027-10-25",
+      "endTime": "2027-10-26",
+      "location": "Zurich, Switzerland 🇨🇭",
+      "city": "Zurich",
+      "country": "Switzerland 🇨🇭",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.cvsummit.ch/",
+      "imageUrl": "https://www.cvsummit.ch/wp-content/uploads/2026/10/cv-summit-2027-landscape-socials.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recWiqBDKFE5nxhdL",
+      "kind": "main",
+      "name": "Oslo Innovation Week",
+      "description": "Oslo Innovation Week brings our ecosystem together and connects it to the world. It is where you experience Oslo at its most innovative. Join us in Oslo from 19-22 October 2026.",
+      "startTime": "2027-10-25",
+      "endTime": "2027-10-28",
+      "location": "Oslo, Norway 🇳🇴",
+      "city": "Oslo",
+      "country": "Norway 🇳🇴",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "VC",
+        "Community"
+      ],
+      "website": "https://www.oiw.no/",
+      "imageUrl": "https://cdn.prod.website-files.com/6794ba1a35ed5f90e9655b7d/6a1e8926ffbed1e80bbfbeaa_og-img.jpg",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -43600,6 +44471,30 @@
       "seriesName": ""
     },
     {
+      "id": "recYT4vBa9JAoqTKr",
+      "kind": "main",
+      "name": "RIA Edge Orange County",
+      "description": "RIA Edge Orange County is an event that helps leaders of RIA firms learn how to create intentional, scalable and repeatable growth – while also understanding how to build a firm that is designed to thrive over the next decade and beyond.",
+      "startTime": "2027-10-26",
+      "endTime": "2027-10-28",
+      "location": "California, USA 🇺🇸",
+      "city": "California",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "VC"
+      ],
+      "website": "https://informaconnect.com/ria-edge-orange-county/",
+      "imageUrl": "https://knect365.imgix.net/uploads/GettyImages-623759066-1--8d8460bd42adaee0184eb586b9f84189.jpg?auto=format&fit=max&w=400",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recRDxlxQFBGFY3GG",
       "kind": "main",
       "name": "Tel Aviv Family Office & High Net Worth Conference",
@@ -43646,6 +44541,51 @@
       "seriesName": "NEXTPredict - New York 2027"
     },
     {
+      "id": "rec7LO6PTL6XTfF2p",
+      "kind": "main",
+      "name": "AI Expo Europe",
+      "description": "AI Expo Europe 2027: AI conference and B2B expo in Bucharest, 31 October–1 November, Radisson Blu. 100+ speakers from NVIDIA, IBM, Oracle. Get tickets from €89 + VAT.",
+      "startTime": "2027-10-31",
+      "endTime": "2027-11-01",
+      "location": "Bucharest, Romania 🇷🇴",
+      "city": "Bucharest",
+      "country": "Romania 🇷🇴",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://aiexpoeurope.com/",
+      "imageUrl": "https://aiexpoeurope.com/images/share-aie-2027-01.jpeg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rectTrb1cf0EQAbc0",
+      "kind": "main",
+      "name": "HK FinTech Week x StartmeupHK",
+      "description": "Register now for Asia's flagship conference and join 45,000+ global leaders, C-suite executives, and regulators to explore fintech, AI, Web3, and more.",
+      "startTime": "2027-11-01",
+      "endTime": "2027-11-05",
+      "location": "Hong Kong, Hong Kong 🇭🇰",
+      "city": "Hong Kong",
+      "country": "Hong Kong 🇭🇰",
+      "organizer": null,
+      "tags": [
+        "Other"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://www.fintechweek.hk/",
+      "imageUrl": "https://cdn.prod.website-files.com/660eae4bcbb1b344fa24b619/69aa5ae79f95910f53678e41_hkftw-2026-eng-1200x630.png",
+      "seriesSlug": "HKFinTechWeek2027",
+      "seriesName": "HK FinTech Week"
+    },
+    {
       "id": "recWwfZofdQqe6j6j",
       "kind": "main",
       "name": "The Bridge",
@@ -43667,6 +44607,26 @@
       ],
       "website": "https://bridge.thetie.io/",
       "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "rec6x6S80uPIAn1LQ",
+      "kind": "main",
+      "name": "SWITCH",
+      "description": "The Singapore Week of Innovation and Technology (SWITCH) brings together leaders, entrepreneurs, creators, accelerators and investors from the Global-Asia innovation ecosystem. Through the open exchange of new ideas, vibrant networks and a line-up of innovation-centric activities, SWITCH provides a global platform to catalyse meaningful collaboration between different fields and markets. The focus industries include healthcare & biomedical sciences, smart cities & urban solutions, trade & connectivity, and emerging sustainable technologies.",
+      "startTime": "2027-11-02",
+      "endTime": "2027-11-04",
+      "location": "Singapore, Singapore 🇸🇬",
+      "city": "Singapore",
+      "country": "Singapore 🇸🇬",
+      "organizer": null,
+      "tags": [
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.switchsg.org/",
+      "imageUrl": "https://isomer-user-content.by.gov.sg/306/dab84849-2be0-4a37-9d18-53ffe9701b6b/switch_highlight_1.jpg",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -43789,6 +44749,30 @@
       "imageUrl": "https://websummit.com/wp-media/2026/10/54915213913_14e6de5f96_c-1.jpg",
       "seriesSlug": "DevconSideEvents2027",
       "seriesName": "Devcon Side Events"
+    },
+    {
+      "id": "recQumcEQTdqNH5WT",
+      "kind": "main",
+      "name": "Insights2040 Annual Meetings",
+      "description": "As the culmination of Insights2040, the Annual Meetings convene global FinTech leaders to turn year-round dialogue into action at the Singapore FinTech Festival.",
+      "startTime": "2027-11-08",
+      "endTime": "2027-11-09",
+      "location": "Singapore, Singapore 🇸🇬",
+      "city": "Singapore",
+      "country": "Singapore 🇸🇬",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://gftn.co/insights2040annualmeetings",
+      "imageUrl": "https://gftn.co/hubfs/GFTN%20-%20Featured%20Image%20(1).webp",
+      "seriesSlug": "SGFintechFest2027",
+      "seriesName": "SG Fintech Fest"
     },
     {
       "id": "recihVUdgxksuJjXc",
@@ -43934,6 +44918,29 @@
       "seriesName": "BTC Amsterdam Events"
     },
     {
+      "id": "recXNyE2uucVlDRZz",
+      "kind": "main",
+      "name": "Dubai Future Week",
+      "description": "Organised by Dubai Future Foundation. 17–21 November 2027 at Emirates Towers and the Museum of the Future, Dubai.",
+      "startTime": "2027-11-17",
+      "endTime": "2027-11-21",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://www.dubaifutureweek.com/en",
+      "imageUrl": null,
+      "seriesSlug": "DubaiFutureWeek2027",
+      "seriesName": "Dubai Future Week"
+    },
+    {
       "id": "recmUQTEsCzdn9j5E",
       "kind": "main",
       "name": "The Los Angeles Family Office & High Net Worth Conference",
@@ -43955,6 +44962,31 @@
       ],
       "website": "https://westcoast-wealth.com/",
       "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/b81f37c7-34b5-44bf-bd10-c19023ff3f3d.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recsFFnKTsg8D6arQ",
+      "kind": "main",
+      "name": "Australia FIX Conference",
+      "description": "Discover the latest in electronic trading at the Australia FIX Conference, a key gathering for trading professionals to discuss market trends, technological innovations, and network with Australia's trading community.",
+      "startTime": "2027-11-18",
+      "endTime": "2027-11-18",
+      "location": "Sydney, Australia 🇦🇺",
+      "city": "Sydney",
+      "country": "Australia 🇦🇺",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Infrastructure",
+        "Markets"
+      ],
+      "website": "https://www.fix-events.com/Australia/index.html",
+      "imageUrl": "https://fix-events.com/australia/assets/images/S12(2).JPG",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -44097,6 +45129,53 @@
       "seriesName": "Art Basel Miami Events"
     },
     {
+      "id": "recOHkWPbTsx4gypg",
+      "kind": "main",
+      "name": "GITEX Global",
+      "description": "No information at this moment",
+      "startTime": "2027-12-06",
+      "endTime": "2027-12-09",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "Other"
+      ],
+      "website": "https://www.gitex.com/about",
+      "imageUrl": null,
+      "seriesSlug": "GITEXSideEvents2027",
+      "seriesName": "GITEX Side Events"
+    },
+    {
+      "id": "recpl1T2tDlV8dTfs",
+      "kind": "main",
+      "name": "TechCrunch Disrupt",
+      "description": "No information at this moment",
+      "startTime": "2027-12-06",
+      "endTime": "2027-12-08",
+      "location": "San Francisco, USA 🇺🇸",
+      "city": "San Francisco",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "VC",
+        "AI"
+      ],
+      "website": "https://techcrunch.com/events/techcrunch-disrupt/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recHOneL33YqFuVU0",
       "kind": "main",
       "name": "RIA Edge Austin",
@@ -44119,6 +45198,29 @@
       "imageUrl": "https://knect365.imgix.net/uploads/rsz-1adobestock-550406684-dc45a8098e35dab7f2d178a3ce56cd8e.jpg?auto=format&fit=max&w=400",
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "recUWBeRZX1Kzm6ZR",
+      "kind": "main",
+      "name": "Abu Dhabi Finance Week",
+      "description": "ADFW is the largest flagship financial and investment convention in MENA, bringing the world's business leaders, policymakers, and experts together in Abu Dhabi.",
+      "startTime": "2027-12-07",
+      "endTime": "2027-12-10",
+      "location": "Abu Dhabi, UAE 🇦🇪",
+      "city": "Abu Dhabi",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Other"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://www.adfw.com",
+      "imageUrl": "https://custom-eur.cvent.com/BF8323BF555148DC90C65146833C7849/pix/60b130a003c04c03859ca9154bf0fd05.png",
+      "seriesSlug": "AbuDhabiFinanceWeek2027",
+      "seriesName": "Abu Dhabi Finance Week"
     },
     {
       "id": "rec5MAN2S8DsRBfAl",
