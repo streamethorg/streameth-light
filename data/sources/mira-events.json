@@ -2,7 +2,7 @@
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-18",
   "seriesCount": 278,
-  "eventCount": 2029,
+  "eventCount": 2031,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -35802,6 +35802,28 @@
       "seriesName": "Web Summit Qatar"
     },
     {
+      "id": "recM9zUZEG218k6IM",
+      "kind": "main",
+      "name": "Women CFO Conference and Awards",
+      "description": "Women CFO Doha Roundtable Conference and Awards 2027, a signature event gathering of Finance leaders, the opportunity to network and learn with best-in-class financial and business leaders. ",
+      "startTime": "2027-01-31",
+      "endTime": "2027-01-31",
+      "location": "Doha, Qatar 🇶🇦",
+      "city": "Doha",
+      "country": "Qatar 🇶🇦",
+      "organizer": "VoiceofGlobalWomen",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://women.berkeleyme.com/event/women-cfo-awards-2027-doha-qatar/",
+      "imageUrl": null,
+      "seriesSlug": "WebSummitQatar2027",
+      "seriesName": "Web Summit Qatar"
+    },
+    {
       "id": "reccJYFTGjUYn1ro6",
       "kind": "main",
       "name": "Digital Assets Forum London",
@@ -36949,29 +36971,6 @@
       "seriesName": ""
     },
     {
-      "id": "recNxMXNW2k6fgzdY",
-      "kind": "main",
-      "name": "ETHGeneva",
-      "description": "Ethereum conference in Geneva.",
-      "startTime": "2027-03-01",
-      "endTime": "2027-03-10",
-      "location": "Geneva, Switzerland 🇨🇭",
-      "city": "Geneva",
-      "country": "Switzerland 🇨🇭",
-      "organizer": null,
-      "tags": [
-        "Conference",
-        "Ethereum/EVM"
-      ],
-      "topics": [
-        "AI"
-      ],
-      "website": "https://ethgeneva.com/",
-      "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
-    },
-    {
       "id": "recJRAWAxnYsec8GU",
       "kind": "main",
       "name": "CDAO & CAIO Financial Services",
@@ -37297,30 +37296,6 @@
       "seriesName": ""
     },
     {
-      "id": "recCxx9dcPwVXbORT",
-      "kind": "main",
-      "name": "W3N",
-      "description": "THE ONLY GLOBAL EMERGING TECH GATHERING FOR IMPACT-DRIVEN BUILDERS, CREATORS & DOERS AT THE EDGE OF EUROPE",
-      "startTime": "2027-03-05",
-      "endTime": "2027-03-06",
-      "location": "Narva, Estonia 🇪🇪",
-      "city": "Narva",
-      "country": "Estonia 🇪🇪",
-      "organizer": null,
-      "tags": [
-        "Conference",
-        "Ethereum/EVM"
-      ],
-      "topics": [
-        "AI",
-        "DeFi"
-      ],
-      "website": "https://w3n.ee",
-      "imageUrl": null,
-      "seriesSlug": "W3N2027",
-      "seriesName": "W3N 2027"
-    },
-    {
       "id": "rec1akZRpSx7v4wwN",
       "kind": "main",
       "name": "FOSSASIA Summit",
@@ -37507,6 +37482,30 @@
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "recCxx9dcPwVXbORT",
+      "kind": "main",
+      "name": "W3N",
+      "description": "THE ONLY GLOBAL EMERGING TECH GATHERING FOR IMPACT-DRIVEN BUILDERS, CREATORS & DOERS AT THE EDGE OF EUROPE",
+      "startTime": "2027-03-11",
+      "endTime": "2027-03-12",
+      "location": "Narva, Estonia 🇪🇪",
+      "city": "Narva",
+      "country": "Estonia 🇪🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Ethereum/EVM"
+      ],
+      "topics": [
+        "AI",
+        "DeFi"
+      ],
+      "website": "https://w3n.ee",
+      "imageUrl": null,
+      "seriesSlug": "W3N2027",
+      "seriesName": "W3N 2027"
     },
     {
       "id": "recLvYZfRlEWl2NO3",
@@ -39256,6 +39255,50 @@
       "imageUrl": null,
       "seriesSlug": "GAIMOpsCayman2027",
       "seriesName": "GAIM Ops Cayman 2027"
+    },
+    {
+      "id": "recCpiQzIkhPqjn3N",
+      "kind": "main",
+      "name": "Luna Polo Cup",
+      "description": "Formerly Crypto Polo Cup, now Luna Polo Cup: same field, same spirit, a wider table. ",
+      "startTime": "2027-04-18",
+      "endTime": "2027-04-18",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Bitcoin",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.lunapolocup.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recNxMXNW2k6fgzdY",
+      "kind": "main",
+      "name": "ETHGeneva",
+      "description": "Ethereum conference in Geneva.",
+      "startTime": "2027-04-19",
+      "endTime": "2027-04-20",
+      "location": "Geneva, Switzerland 🇨🇭",
+      "city": "Geneva",
+      "country": "Switzerland 🇨🇭",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Ethereum/EVM"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://ethgeneva.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec68uIUcggLqm1nt",
