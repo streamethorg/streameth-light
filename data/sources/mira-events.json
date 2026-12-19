@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-12-18",
+  "importedAt": "2026-12-19",
   "seriesCount": 278,
-  "eventCount": 2031,
+  "eventCount": 2033,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -35707,6 +35707,30 @@
       "seriesName": ""
     },
     {
+      "id": "recshxBahiYh2iIYW",
+      "kind": "main",
+      "name": "The Asian Financial Forum",
+      "description": "A unique matchmaking session that connects sources of funds with sources of deals, where investors and projects converge, enabling participants to meet with potential business partners from around the world.",
+      "startTime": "2027-01-26",
+      "endTime": "2027-01-27",
+      "location": "Hong Kong, Hong Kong 🇭🇰",
+      "city": "Hong Kong",
+      "country": "Hong Kong 🇭🇰",
+      "organizer": "Asian Financial Forum",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "VC",
+        "AI"
+      ],
+      "website": "https://www.asianfinancialforum.com/conference/aff/en",
+      "imageUrl": null,
+      "seriesSlug": "ConsensusHKEvents2027",
+      "seriesName": "Consensus HK Events"
+    },
+    {
       "id": "recgPVNFYNJxBsLhG",
       "kind": "main",
       "name": "Global Family Office Investment Summit",
@@ -36127,6 +36151,31 @@
       "seriesName": ""
     },
     {
+      "id": "recyXCXnPlPNxOLJO",
+      "kind": "main",
+      "name": "Digital Assets & Tokenization Summit",
+      "description": "The next chapter of digital assets is being shaped at the intersection of traditional finance, institutional capital and blockchain infrastructure.",
+      "startTime": "2027-02-03",
+      "endTime": "2027-02-03",
+      "location": "Hong Kong, Hong Kong 🇭🇰",
+      "city": "Hong Kong",
+      "country": "Hong Kong 🇭🇰",
+      "organizer": "Luna PR",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "RWA",
+        "Institutional",
+        "TradFi"
+      ],
+      "website": "https://www.datsummit.io/",
+      "imageUrl": null,
+      "seriesSlug": "ConsensusHKEvents2027",
+      "seriesName": "Consensus HK Events"
+    },
+    {
       "id": "rec9HNdjBiF0UZ3dd",
       "kind": "main",
       "name": "Summit Lake Tahoe",
@@ -36526,8 +36575,8 @@
       ],
       "website": "https://summit.ondo.finance/2027",
       "imageUrl": "https://summit.ondo.finance/images/ondo-summit-2027-opengraph.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "NYCFebEvents2027",
+      "seriesName": "NYC Feb Events"
     },
     {
       "id": "rec7E79j5oIKPYyKs",
@@ -38620,8 +38669,8 @@
       ],
       "website": "https://nyc-wealth.com/",
       "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/d60fecfd-4c6c-4a37-82c4-4e373126795d.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "NYFintechWeek2027",
+      "seriesName": "NY Fintech Week"
     },
     {
       "id": "rec5uELwCkioNiykR",
@@ -39204,8 +39253,8 @@
       ],
       "website": "https://uae-wealth.com/",
       "imageUrl": null,
-      "seriesSlug": "AIBCEurasiaEvents2027",
-      "seriesName": "AIBC Eurasia Events"
+      "seriesSlug": "TOKEN2049DubaiEvents2027",
+      "seriesName": "TOKEN2049 Dubai Events"
     },
     {
       "id": "reclW32FWQml4y9tm",
@@ -39274,8 +39323,8 @@
       "topics": [],
       "website": "https://www.lunapolocup.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "TOKEN2049DubaiEvents2027",
+      "seriesName": "TOKEN2049 Dubai Events"
     },
     {
       "id": "recNxMXNW2k6fgzdY",
@@ -39575,8 +39624,8 @@
       ],
       "website": "https://vibemartechfest.com/dubai/",
       "imageUrl": "https://vibemartechfest.com/wp-content/uploads/2026/11/VMF_Dubai.webp",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "TOKEN2049DubaiEvents2027",
+      "seriesName": "TOKEN2049 Dubai Events"
     },
     {
       "id": "rec4kUzLnrnnOITmN",
@@ -39595,8 +39644,8 @@
       "topics": [],
       "website": "https://www.regtechconference.co.uk/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "UKFinTechWeek2027",
+      "seriesName": "UK FinTech Week"
     },
     {
       "id": "recWe7VeFKkfkYaUw",
@@ -40168,8 +40217,8 @@
       ],
       "website": "https://www.agentconference.com/",
       "imageUrl": "https://www.agentconference.com/og-agent-conference-2027.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "NYCMayEvents2027",
+      "seriesName": "NYC May Events"
     },
     {
       "id": "rec4CVmUNhIQWBhRS",
@@ -40577,8 +40626,8 @@
       ],
       "website": "https://europefosummit.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIBCWorld+SiGMAWorld2027",
+      "seriesName": "AIBC World + SiGMA World"
     },
     {
       "id": "rec4GBRN2cljmgyOe",
@@ -41001,8 +41050,8 @@
       ],
       "website": "https://icbc2027.ieee-icbc.org/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "TorontoTechWeek2027",
+      "seriesName": "Toronto Tech Week"
     },
     {
       "id": "recf2gciEOc8VDLi6",
@@ -41142,8 +41191,8 @@
       ],
       "website": "https://www.moderninvestorsummit.com/2027/newyork",
       "imageUrl": "https://cdn.prod.website-files.com/6390259cc2a6074bc61e1b16/6b194ec4c8939b6415142371_MIS-NY-2027.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "TOKEN2049NYCEvents2027",
+      "seriesName": "TOKEN2049 NYC Events"
     },
     {
       "id": "rec2Z2TE3zhHjzgMf",
@@ -41570,8 +41619,8 @@
       "topics": [],
       "website": "https://www.fia.org/fia/events/fia-forums-sydney-2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "LondonTechWeek2027",
+      "seriesName": "London Tech Week"
     },
     {
       "id": "recYK6Tp1MQyVkTJP",
@@ -41972,8 +42021,8 @@
       ],
       "website": "https://www.pointzeroforum.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "SwissFintechWeek2027",
+      "seriesName": "Swiss Fintech Week"
     },
     {
       "id": "reckNvbCzcVjcHWmY",
@@ -42413,8 +42462,8 @@
       ],
       "website": "https://moneyexpoindia.com/",
       "imageUrl": null,
-      "seriesSlug": "MoneyExpoIndia2027",
-      "seriesName": "Money Expo India"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "rec8Hqw9G9LT7j0MW",
@@ -43358,8 +43407,8 @@
       ],
       "website": "https://wealth-singapore.com/",
       "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/ecc78bb4-a2dd-4df7-945d-c000870bc14d.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "SibosSGEvents2027",
+      "seriesName": "Sibos SG Events"
     },
     {
       "id": "recmLgl32OVEYlYJM",
@@ -43524,8 +43573,8 @@
       "topics": [],
       "website": "https://gbaglobal.org/FoMGL/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "StableconUSEvents2027",
+      "seriesName": "Stablecon US Events"
     },
     {
       "id": "recnlPRyEdzEP42Fd",
@@ -43548,8 +43597,8 @@
       ],
       "website": "https://lu.ma/btcnyc27",
       "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/98/8f08305b-5125-4779-8bdb-ba9a3a632d8c.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "SwellSideEvents2027",
+      "seriesName": "Swell Side Events"
     },
     {
       "id": "recZSuxfHe7JwrfT1",
@@ -43691,8 +43740,8 @@
       ],
       "website": "https://coinferencex.com/",
       "imageUrl": "https://coinferencex.com/og/main-og-v2.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "TOKEN2049SGEvents2027",
+      "seriesName": "TOKEN2049 SG Events"
     },
     {
       "id": "recka69kIhZdH9b1H",
@@ -43808,8 +43857,8 @@
       ],
       "website": "https://gammaprime.com/investing-summits",
       "imageUrl": "https://cdn.prod.website-files.com/685e72cb13475f403aa89fa4/68711ee965008a5e1c8c517b_OG.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "TOKEN2049SGEvents2027",
+      "seriesName": "TOKEN2049 SG Events"
     },
     {
       "id": "recJNsSZFbldTJgIV",
@@ -44041,8 +44090,8 @@
       ],
       "website": "https://www.marketsgroup.org/forums/altssg",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "TOKEN2049SGEvents2027",
+      "seriesName": "TOKEN2049 SG Events"
     },
     {
       "id": "recj05hU6IjNzVArr",
@@ -44326,8 +44375,8 @@
       ],
       "website": "https://blockchain-life.com/",
       "imageUrl": "https://blockchain-life.com/images/2026/BL_sharing_logo1.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "DubaiOctEvents2027",
+      "seriesName": "Dubai Oct Events"
     },
     {
       "id": "recpt3MpaVGIQsAD0",
@@ -44909,8 +44958,8 @@
       ],
       "website": "https://www.fintechfestival.sg/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "SGFintechFest2027",
+      "seriesName": "SG Fintech Fest"
     },
     {
       "id": "reckWpWqNAM1wJ1O1",
@@ -45030,8 +45079,8 @@
       ],
       "website": "https://www.fix-events.com/Australia/index.html",
       "imageUrl": "https://fix-events.com/australia/assets/images/S12(2).JPG",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "CryptoConEvents2027",
+      "seriesName": "CryptoCon Events"
     },
     {
       "id": "recZAW9ZledEdEKrV",
@@ -45282,8 +45331,8 @@
       "topics": [],
       "website": "https://www.griinstitute.org/realestate/event/gri-global-summit-2027_5697",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AbuDhabiFinanceWeek2027",
+      "seriesName": "Abu Dhabi Finance Week"
     },
     {
       "id": "recDdW7K9VAiY4idG",
@@ -45307,8 +45356,8 @@
       ],
       "website": "https://www.qubevents.com/privatewealthandfunds",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AbuDhabiFinanceWeek2027",
+      "seriesName": "Abu Dhabi Finance Week"
     },
     {
       "id": "recAVjnWg7UFCodqX",
