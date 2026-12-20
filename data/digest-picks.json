@@ -1,31 +1,27 @@
 {
-  "week": "2026-12-14",
-  "subject": "This week: privacy under legal fire, and is Bitcoin quantum-safe?",
-  "intro": "Ethereum Cypherpunk Congress put its talks online this week, and one theme runs through them: privacy tools are running into the law. Six talks worth your time, plus our newsroom's look back at 2026 and what's coming up.",
+  "week": "2026-12-21",
+  "subject": "Who wins as L2s grow, and what survived the CLARITY Act",
+  "intro": "This week's uploads come mostly from Korea Blockchain Week and Chainlink's Link:NYC and Sibos sessions, where L2 teams, banks and DeFi lawyers compared notes. Five talks worth your time, plus our newsroom's 2026 reviews and what's coming up.",
   "picks": [
     {
-      "videoId": "yt-Bjf9TuWZRTE",
-      "why": "Privacy networks route traffic across many jurisdictions. This maps where state power can reach at each hop, the practical question for anyone building or relying on them."
+      "videoId": "yt-EFCn55SqVhI",
+      "why": "L2 adoption has arrived, but who captures the value? Kyle Jenke of Optimism, Matthew Dawson of Ethereum Institutional and Charles Lu of Espresso on when a company should launch its own L2, and why many L2s still don't feel like one network."
     },
     {
-      "videoId": "yt-TxNgr_R2ASQ",
-      "why": "Is publishing code a crime? The case for not holding developers liable for what others do with their software."
+      "videoId": "yt-KcCNGAmkQ_w",
+      "why": "The CLARITY Act stalled in the Senate, but its principles live on. Ed Felten of Offchain and lawyers from Orca, the Solana Policy Institute and the DeFi Education Fund explain why regulators now look at who holds custody of funds, not the software itself."
     },
     {
-      "videoId": "yt-Y7wJGWQrIrQ",
-      "why": "A panel that puts the projects calling themselves cypherpunk to the test, with Thomas Thiery and Sebastian Bürgel on stage."
+      "videoId": "yt-V5-6IltsEW4",
+      "why": "AI can already move money; keeping it safe is the harder part. Dhawal Shah of HeyElsa AI argues the money side of an agent has to run on fixed code, with every transaction simulated and the user's wallet as the final signer."
     },
     {
-      "videoId": "yt-sKbwvVr4b5E",
-      "why": "The quantum question everyone keeps asking, with what holders should actually do about it, not just the theory."
+      "videoId": "yt--zpO3-SRfto",
+      "why": "Broadridge, DBS Bank, State Street, PwC and Chainlink Labs on tokenization moving into production, and where institutions already see real benefits. Read it with our 2026 review of tokenized Treasuries below."
     },
     {
-      "videoId": "yt-RmQaedGKVKA",
-      "why": "Most decentralized sites are still reached through a gateway someone controls. This browser for Swarm removes that middle step."
-    },
-    {
-      "videoId": "yt-JOtYXT6F6R8",
-      "why": "Dollar coins hold almost all stablecoin supply. This Korea Blockchain Week panel asks what other currencies need to catch up; read it with our 2026 review below."
+      "videoId": "yt-1AUI2EtSPmY",
+      "why": "Bottomline serves more than 600 banks. Natasha Lapierre explains how its partnership with Chainlink connects the payment systems those banks already run to onchain settlement."
     }
   ]
 }
