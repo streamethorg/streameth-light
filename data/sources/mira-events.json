@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-21",
-  "seriesCount": 278,
-  "eventCount": 2033,
+  "seriesCount": 279,
+  "eventCount": 2043,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -1469,6 +1469,11 @@
       "id": "recFjPjcviSzb8z5B",
       "title": "Abu Dhabi Finance Week",
       "slug": "AbuDhabiFinanceWeek2027"
+    },
+    {
+      "id": "recBdYCS1SZK7Kd7G",
+      "title": "Plan ₿ Events",
+      "slug": "Plan₿Events2027"
     }
   ],
   "events": [
@@ -35212,6 +35217,27 @@
       "seriesName": "Switzerland Jan Events"
     },
     {
+      "id": "rec7dLRasY1GEEVO5",
+      "kind": "main",
+      "name": "Bitchill 🏝️ s04",
+      "description": "🌴 Bitchill might return for S04... but please decide quickly!\n🗓️ January 16–27, 2027 · 3pm to 3pm\n📍 Próspera, Roatán, Honduras\nBitchill is a tropical…",
+      "startTime": "2027-01-16",
+      "endTime": "2027-01-27",
+      "location": "Roatan, Honduras 🇭🇳",
+      "city": "Roatan",
+      "country": "Honduras 🇭🇳",
+      "organizer": null,
+      "tags": [
+        "Bitcoin",
+        "Coliving"
+      ],
+      "topics": [],
+      "website": "https://luma.com/s1ivyom4",
+      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/c7/2747c3da-42a4-4979-add1-f7630b77054d.png",
+      "seriesSlug": "PlanBEvents2027",
+      "seriesName": "Plan B Events"
+    },
+    {
       "id": "recB5kmiMMoFS0KMl",
       "kind": "main",
       "name": "House of Collaboration",
@@ -35444,6 +35470,26 @@
       "imageUrl": "https://images.lumacdn.com/uploads/ay/bd03192f-84fe-4545-a0f5-110220f90cb2.png",
       "seriesSlug": "SwitzerlandJanEvents2027",
       "seriesName": "Switzerland Jan Events"
+    },
+    {
+      "id": "reco4A4de73OHWutY",
+      "kind": "main",
+      "name": "Middle East Agentic AI Forum",
+      "description": "The Autonomous Enterprise: Where Business Strategy Meets Engineering at Scale",
+      "startTime": "2027-01-20",
+      "endTime": "2027-01-21",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.agenticaiforum.net/uae2027/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recuRkf4ZzyjOjZRf",
@@ -37668,6 +37714,26 @@
       "seriesName": "NVIDIA GTC Events "
     },
     {
+      "id": "recZjpReTYkXx1NZe",
+      "kind": "main",
+      "name": "Funding the Commons Forum: San Francisco",
+      "description": "Industrial wealth left us the library and the university. What the AI age leaves is being decided now.",
+      "startTime": "2027-03-13",
+      "endTime": "2027-03-14",
+      "location": "San Francisco, USA 🇺🇸",
+      "city": "San Francisco",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://luma.com/ftcforum-sf-2027",
+      "imageUrl": null,
+      "seriesSlug": "NVIDIAGTCEvents2027",
+      "seriesName": "NVIDIA GTC Events "
+    },
+    {
       "id": "rec7SABpczzzOCT10",
       "kind": "main",
       "name": "NVIDIA GTC ",
@@ -38998,7 +39064,7 @@
       "name": "NYC Fintech Week",
       "description": "NY Fintech Week is the largest decentralized gathering of fintech operators, investors, and founders in New York. April 12 – 16, 2027.",
       "startTime": "2027-04-12",
-      "endTime": "2027-04-17",
+      "endTime": "2027-04-16",
       "location": "New York City, USA 🇺🇸",
       "city": "New York City",
       "country": "USA 🇺🇸",
@@ -39092,7 +39158,7 @@
       "name": "The Fintech Summit",
       "description": "600+ fintech leaders from companies like Mastercard, Bank of America, and PayPal are coming to FTW: NYC.\nThe official New York Fintech Week conference. Three…",
       "startTime": "2027-04-13",
-      "endTime": "2027-04-13",
+      "endTime": "2027-04-15",
       "location": "New York City, USA 🇺🇸",
       "city": "New York City",
       "country": "USA 🇺🇸",
@@ -39795,6 +39861,27 @@
       "seriesName": ""
     },
     {
+      "id": "recYAAUr1VETjzbXp",
+      "kind": "main",
+      "name": "Apex Invest Bermuda",
+      "description": "Join leading family offices, institutional investors and private market specialists to explore how capital is being strategically deployed across the next cycle.",
+      "startTime": "2027-04-28",
+      "endTime": "2027-04-29",
+      "location": "Hamilton, Bermuda 🇧🇲",
+      "city": "Hamilton",
+      "country": "Bermuda 🇧🇲",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://events.apexinvest.io/apex-invest-bermuda-2027",
+      "imageUrl": "https://www.apexgroup.com/media/1pfpo4lt/apex-invest-events-homepage.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recvTYhAeNkuj5Ixi",
       "kind": "main",
       "name": "React Miami",
@@ -39841,31 +39928,6 @@
       "seriesName": "FinovateSpring"
     },
     {
-      "id": "recxPgTS11ZiM7r5Q",
-      "kind": "main",
-      "name": "Montreal Family Office & High Net Worth Conference",
-      "description": "DC Finance’s Global Family Office and High Net Worth Individual Community is excited to present the Montreal Family Office & High Net Worth Conference.",
-      "startTime": "2027-05-03",
-      "endTime": "2027-05-03",
-      "location": "Montreal, Canada 🇨🇦",
-      "city": "Montreal",
-      "country": "Canada 🇨🇦",
-      "organizer": "DCfinance",
-      "tags": [
-        "Conference",
-        "Multichain"
-      ],
-      "topics": [
-        "TradFi",
-        "Institutional",
-        "Markets"
-      ],
-      "website": "https://montreal-wealth.com/",
-      "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
-    },
-    {
       "id": "recTzM6dQ0gEEzbn5",
       "kind": "main",
       "name": "Digital Asset Yield Summit Miami",
@@ -39887,6 +39949,30 @@
       "imageUrl": null,
       "seriesSlug": "ConsensusMiamiEvents2027",
       "seriesName": "Consensus Miami Events"
+    },
+    {
+      "id": "recU0ugU95TSfKOkj",
+      "kind": "main",
+      "name": "Toronto Family Office & High Net Worth Conference",
+      "description": "7th Toronto Family Office & High Net Worth Conference together with the Montreal, the Vancouver and the Calgary events, bringing together high net worth individuals and families from all across Canada.",
+      "startTime": "2027-05-03",
+      "endTime": "2027-05-03",
+      "location": "Toronto, Canada 🇨🇦",
+      "city": "Toronto",
+      "country": "Canada 🇨🇦",
+      "organizer": "DCfinance",
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://canada-wealth.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recjxB8ADBcJ8dbv7",
@@ -39962,14 +40048,14 @@
       "seriesName": "Consensus Miami Events"
     },
     {
-      "id": "recU0ugU95TSfKOkj",
+      "id": "recxPgTS11ZiM7r5Q",
       "kind": "main",
-      "name": "Toronto Family Office & High Net Worth Conference",
-      "description": "7th Toronto Family Office & High Net Worth Conference together with the Montreal, the Vancouver and the Calgary events, bringing together high net worth individuals and families from all across Canada.",
+      "name": "Montreal Family Office & High Net Worth Conference",
+      "description": "DC Finance’s Global Family Office and High Net Worth Individual Community is excited to present the Montreal Family Office & High Net Worth Conference.",
       "startTime": "2027-05-05",
       "endTime": "2027-05-05",
-      "location": "Toronto, Canada 🇨🇦",
-      "city": "Toronto",
+      "location": "Montreal, Canada 🇨🇦",
+      "city": "Montreal",
       "country": "Canada 🇨🇦",
       "organizer": "DCfinance",
       "tags": [
@@ -39978,9 +40064,10 @@
       ],
       "topics": [
         "TradFi",
-        "Institutional"
+        "Institutional",
+        "Markets"
       ],
-      "website": "https://canada-wealth.com/",
+      "website": "https://montreal-wealth.com/",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -41101,6 +41188,27 @@
       "imageUrl": null,
       "seriesSlug": "ViennaBlockchainWeek2027",
       "seriesName": "Vienna Blockchain Week"
+    },
+    {
+      "id": "reczU8MVWlcd2MtXY",
+      "kind": "main",
+      "name": "Apex Invest New York",
+      "description": "Join leading family offices, institutional investors and private market specialists to explore how capital is being strategically deployed across the next cycle.",
+      "startTime": "2027-06-02",
+      "endTime": "2027-06-03",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://events.apexinvest.io/apex-invest-new-york-2027",
+      "imageUrl": "https://www.apexgroup.com/media/1pfpo4lt/apex-invest-events-homepage.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recb98hBIvxVZATOG",
@@ -43320,6 +43428,27 @@
       "seriesName": ""
     },
     {
+      "id": "recEBiuxHAdVE4WAH",
+      "kind": "main",
+      "name": "Frontiers of AI Summit",
+      "description": "The Summit will bring together academia, industry, and the public sector to explore the foundational perspectives that are shaping the future of AI. In a context of rapid acceleration, the Frontiers of AI Summit offers an exclusive opportunity to explore the foundations of AI.",
+      "startTime": "2027-09-15",
+      "endTime": "2027-09-15",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://tech.cornell.edu/frontiers-of-ai-summit",
+      "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
       "id": "recJMV0wugfij8b4M",
       "kind": "main",
       "name": "Sibos",
@@ -43430,6 +43559,27 @@
       ],
       "website": "https://sbcevents.com/affiliate-leaders-summit/",
       "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recGjUTDyBZ3kKwa5",
+      "kind": "main",
+      "name": "Apex Invest London",
+      "description": "Join leading family offices, institutional investors and private market specialists to explore how capital is being strategically deployed across the next cycle.",
+      "startTime": "2027-09-21",
+      "endTime": "2027-09-22",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.apexgroup.com/apex-invest/apex-invest-events/",
+      "imageUrl": "https://www.apexgroup.com/media/1pfpo4lt/apex-invest-events-homepage.jpg",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -44356,6 +44506,27 @@
       "seriesName": ""
     },
     {
+      "id": "recQKUp1iNkUOGC1j",
+      "kind": "main",
+      "name": "DCBKK",
+      "description": "The flagship annual conference held in Bangkok, Thailand. Brings together hundreds of DC members for talks, workshops, and networking over multiple days. The largest and longest-running event in the Dynamite Circle calendar.",
+      "startTime": "2027-10-19",
+      "endTime": "2027-10-23",
+      "location": "Bangkok, Thailand 🇹🇭",
+      "city": "Bangkok",
+      "country": "Thailand 🇹🇭",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://dynamitecircle.com/country/th/thailand/index.html",
+      "imageUrl": "https://dynamitecircle.com/event/2027/10/thailand/bangkok/dcbkk-2027/",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recYj8D9MeD2H3mEB",
       "kind": "main",
       "name": "Blockchain Life",
@@ -44400,6 +44571,27 @@
       "imageUrl": "https://www.bitcoin-poland.com/assets/img/og-bitcoin-poland-2027.jpg",
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "recshBEbBM0v2LULK",
+      "kind": "main",
+      "name": "Plan ₿ Forum",
+      "description": "Lugano’s Plan ₿ Forum is the premier Bitcoin conference bringing together world leaders, technologists, and entrepreneurs to discuss nation-state Bitcoin adoption, economics, financial freedom, and freedom of speech.",
+      "startTime": "2027-10-23",
+      "endTime": "2027-10-24",
+      "location": "Lugano, Switzerland 🇨🇭",
+      "city": "Lugano",
+      "country": "Switzerland 🇨🇭",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [],
+      "website": "https://planb.lugano.ch/planb-forum/",
+      "imageUrl": null,
+      "seriesSlug": "Plan₿Events2027",
+      "seriesName": "Plan ₿ Events"
     },
     {
       "id": "recQs4B8ZyVShJLhn",
@@ -44865,6 +45057,27 @@
       "imageUrl": "https://gftn.co/hubfs/GFTN%20-%20Featured%20Image%20(1).webp",
       "seriesSlug": "SGFintechFest2027",
       "seriesName": "SG Fintech Fest"
+    },
+    {
+      "id": "rec2Wojy0IbzQmotP",
+      "kind": "main",
+      "name": "Apex Invest Middle East",
+      "description": "Join leading family offices, institutional investors and private market specialists to explore how capital is being strategically deployed across the next cycle.",
+      "startTime": "2027-11-08",
+      "endTime": "2027-11-08",
+      "location": "Abu Dhabi, UAE 🇦🇪",
+      "city": "Abu Dhabi",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://events.apexinvest.io/apex-invest-abu-dhabi-2027",
+      "imageUrl": "https://www.apexgroup.com/media/1pfpo4lt/apex-invest-events-homepage.jpg",
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recihVUdgxksuJjXc",
