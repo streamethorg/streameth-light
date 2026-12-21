@@ -22,7 +22,7 @@ import {
 } from "@/lib/season";
 import { archiveStats, browseVideos, listChannelOptions, topTopics } from "@/lib/videoDb";
 import { filtersFromParams, isIdleFilters, paramsFromFilters } from "@/lib/browseParams";
-import { listAllEvents, listOrganizations } from "@/lib/data";
+import { listAllEvents, listOrganizations, listSessionsForEvent } from "@/lib/data";
 import { listRecentEvents } from "@/lib/events";
 import { formatDateShort } from "@/lib/format";
 
@@ -176,7 +176,7 @@ export default async function Home({
 
   const topics = topTopics(14);
   const channels = listChannelOptions();
-  const events = listAllEvents();
+  const events = listAllEvents().filter((e) => listSessionsForEvent(e._id).length > 0);
   const orgIdBySlug = Object.fromEntries(listOrganizations().map((o) => [o.slug, o._id]));
   const results = browseVideos(filters);
   const shown = results.slice(0, page * RESULTS_PAGE_SIZE);

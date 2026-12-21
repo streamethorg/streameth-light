@@ -175,7 +175,18 @@ export const getStore = lazy(() => {
       .filter((o) => o.slug && HIDDEN_ORG_SLUGS.has(o.slug))
       .map((o) => o._id)
   );
-  const sessions = load<Session[]>("sessions.json")
+  const allSessions = load<Session[]>("sessions.json");
+  // Public talks that no longer play (Livepeer Studio's retirement took
+  // their files), by event: an event left with none of its own recordings
+  // can still point at their YouTube copies.
+  const lostSessionsByEvent = new Map<string, string[]>();
+  for (const s of allSessions) {
+    if (s.published === "private" || isJunkTitle(s.name) || HAS_VIDEO(s)) continue;
+    const list = lostSessionsByEvent.get(s.eventId) ?? [];
+    list.push(s._id);
+    lostSessionsByEvent.set(s.eventId, list);
+  }
+  const sessions = allSessions
     .filter(HAS_VIDEO)
     .filter((s) => !hiddenOrgIds.has(s.organizationId) && !isJunkSession(s))
     .map(
@@ -258,6 +269,7 @@ export const getStore = lazy(() => {
     sessionById,
     eventsByOrg,
     sessionsByEvent,
+    lostSessionsByEvent,
     stagesByEvent,
     speakersByEvent,
     sessionCountByOrg,
@@ -326,6 +338,11 @@ export function getOrgForSession(
 
 export function listSessionsForEvent(eventId: string): Session[] {
   return getStore().sessionsByEvent.get(eventId) ?? [];
+}
+
+/** Ids of the event's public talks that no longer play. */
+export function listLostSessionIdsForEvent(eventId: string): string[] {
+  return getStore().lostSessionsByEvent.get(eventId) ?? [];
 }
 
 export function listStagesForEvent(eventId: string): Stage[] {
