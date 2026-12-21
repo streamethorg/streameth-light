@@ -44,7 +44,11 @@ function loadTranscripts() {
   return result;
 }
 
-const DEAD_VIDEO_HOSTS = new Set(["lp-playback.com"]);
+// lp-playback.com is the legacy short-link domain; vod-cdn.lp-playback.studio
+// served every Livepeer asset (streams, thumbnails, downloads) until
+// Livepeer Studio was retired in Dec 2026 — its DNS is gone and the
+// playback API answers 410 "Livepeer Studio has been retired".
+const DEAD_VIDEO_HOSTS = new Set(["lp-playback.com", "vod-cdn.lp-playback.studio"]);
 function isDeadVideoHost(url) {
   try {
     return DEAD_VIDEO_HOSTS.has(new URL(url).hostname);
@@ -52,13 +56,14 @@ function isDeadVideoHost(url) {
     return true;
   }
 }
+const liveUrl = (url) => (url && !isDeadVideoHost(url) ? url : null);
 
 // The old StreamETH DigitalOcean Spaces bucket that hosted session cover
 // images is gone for good (see lib/data.ts's cleanImageUrl) — strip it here
 // too so the DB doesn't carry dead image URLs into the UI.
 function cleanImageUrl(url) {
   if (!url || /digitaloceanspaces\.com/i.test(url)) return null;
-  return url;
+  return liveUrl(url);
 }
 
 // Some orgs' YouTube channels re-upload the exact same recording that's
@@ -195,7 +200,7 @@ const youtubeMetadata = loadSource("youtube-metadata.json") ?? {};
 function resolvedCoverImage(s) {
   const clean = cleanImageUrl(s.coverImage);
   if (clean) return clean;
-  if (s.playbackId) return livepeerThumbnails[s.playbackId] ?? null;
+  if (s.playbackId) return liveUrl(livepeerThumbnails[s.playbackId]);
   return null;
 }
 
@@ -205,7 +210,7 @@ function resolvedCoverImage(s) {
 function resolvedContentUrl(s) {
   const videoUrl = s.videoUrl || s.playback?.videoUrl;
   if (videoUrl && !isDeadVideoHost(videoUrl)) return videoUrl;
-  if (s.playbackId) return livepeerResolved[s.playbackId] ?? null;
+  if (s.playbackId) return liveUrl(livepeerResolved[s.playbackId]);
   return null;
 }
 
@@ -214,7 +219,7 @@ function resolvedDownloadUrl(s) {
   if (videoUrl && !isDeadVideoHost(videoUrl) && videoUrl.endsWith(".mp4")) {
     return videoUrl;
   }
-  if (s.playbackId) return livepeerDownloads[s.playbackId] ?? null;
+  if (s.playbackId) return liveUrl(livepeerDownloads[s.playbackId]);
   return null;
 }
 
@@ -266,9 +271,16 @@ function sessionHasVideo(s) {
   // browsable, so they're excluded regardless of whether a video URL resolved.
   if (s.published === "private") return false;
   if (isJunkTitle(s.name)) return false;
-  const url = s.videoUrl || s.playback?.videoUrl;
-  if (url && !isDeadVideoHost(url)) return true;
-  return Boolean(s.playbackId && livepeerResolved[s.playbackId]);
+  return Boolean(resolvedContentUrl(s));
+}
+
+// A public, real talk whose only video was on a dead host (Livepeer Studio,
+// above) — no longer listed, but its /watch page redirects to a YouTube
+// copy of the same talk when there is one (see deadSessionRedirects).
+function isDeadSession(s) {
+  if (s.published === "private" || isJunkTitle(s.name) || sessionHasVideo(s)) return false;
+  if (hiddenOrgIds.has(s.organizationId) || isJunkSession(s)) return false;
+  return Boolean(s.videoUrl || s.playback?.videoUrl || s.playbackId);
 }
 
 if (existsSync(DB_PATH)) unlinkSync(DB_PATH);
@@ -629,6 +641,51 @@ for (const [channelSlug, videos] of Object.entries(youtubeVideosBySlug)) {
   }
 }
 
+// Talks that only lived on Livepeer Studio (isDeadSession) aren't listed,
+// but their old /watch/<id> links redirect to the talk's YouTube upload when
+// one is unambiguous: same channel and title (isReuploadOfSession's rule),
+// or the same exact title on another channel; when both lengths are known
+// they must also match (sameRecording). Stored with the YouTube duplicates,
+// which app/watch/[id]/page.tsx already follows.
+const youtubeByOrg = new Map();
+const youtubeByExactTitle = new Map();
+for (const r of db.prepare("SELECT id, title, org_slug, duration_seconds FROM videos WHERE source = 'youtube'").all()) {
+  const v = { id: r.id, title: normalizeTitle(r.title), duration: r.duration_seconds };
+  if (!youtubeByOrg.has(r.org_slug)) youtubeByOrg.set(r.org_slug, []);
+  youtubeByOrg.get(r.org_slug).push(v);
+  if (!youtubeByExactTitle.has(v.title)) youtubeByExactTitle.set(v.title, []);
+  youtubeByExactTitle.get(v.title).push(v);
+}
+function youtubeCopyOfDeadSession(s, orgSlug) {
+  const title = normalizeTitle(s.name);
+  if (title.length < MIN_TITLE_LEN) return undefined;
+  const duration = s.playback?.duration ?? (s.start && s.end && s.end > s.start ? (s.end - s.start) / 1000 : null);
+  const fits = (v) => !duration || !v.duration || sameRecording(duration, v.duration);
+  const sameOrg = (youtubeByOrg.get(orgSlug) ?? []).filter(
+    (v) => v.title.length >= MIN_TITLE_LEN && (v.title.includes(title) || title.includes(v.title)) && fits(v)
+  );
+  const exact = sameOrg.filter((v) => v.title === title);
+  if (exact.length === 1) return exact[0].id;
+  if (sameOrg.length === 1) return sameOrg[0].id;
+  if (sameOrg.length) return undefined;
+  if (title.length < 20 || !duration) return undefined;
+  const elsewhere = (youtubeByExactTitle.get(title) ?? []).filter((v) => v.duration && sameRecording(duration, v.duration));
+  return elsewhere.length === 1 ? elsewhere[0].id : undefined;
+}
+let deadSessionCount = 0;
+let deadSessionRedirectCount = 0;
+for (const s of sessions) {
+  if (!isDeadSession(s) || seenIds.has(s._id)) continue;
+  seenIds.add(s._id);
+  deadSessionCount++;
+  const event = eventById.get(s.eventId);
+  const org = event ? orgById.get(event.organizationId) : orgById.get(s.organizationId);
+  const copy = youtubeCopyOfDeadSession(s, org?.slug ?? "");
+  if (!copy) continue;
+  insertDuplicate.run(s._id, `/watch/${copy}`);
+  deadSessionRedirectCount++;
+}
+
 db.exec("PRAGMA optimize;");
 db.close();
 
@@ -638,6 +695,9 @@ console.log(
   `  youtube videos:   ${youtubeCount} (skipped ${youtubeDupeCount} cross-channel dupes, ${youtubeReuploadCount} re-uploads of a StreamETH session, ${youtubeCrossOrgCount} copies of another org's session, ${youtubeSameTalkCount} second uploads of the same talk)`
 );
 console.log(`  total:            ${streamethCount + youtubeCount}`);
+console.log(
+  `  dead-host talks:  ${deadSessionCount} unlisted, ${deadSessionRedirectCount} redirect to a YouTube copy`
+);
 console.log(`  in an event feed: ${feedLinkedCount}`);
 console.log(
   `  youtube formats:  ${Object.entries(formatCounts)

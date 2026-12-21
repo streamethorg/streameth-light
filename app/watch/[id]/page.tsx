@@ -137,7 +137,12 @@ export default async function WatchPage({
   }
 
   const session = getSession(id);
-  if (!session) notFound();
+  if (!session) {
+    // A talk that only played from Livepeer Studio: its YouTube copy, if any.
+    const target = duplicateTarget(id);
+    if (target) permanentRedirect(target);
+    notFound();
+  }
 
   const event = getEventById(session.eventId);
   const org = getOrgForSession(session, event);
