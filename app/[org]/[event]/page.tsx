@@ -11,6 +11,7 @@ import {
   eventFormatCounts,
   formatEventDates,
   getSeasonEventByPath,
+  lostEventRedirect,
   relatedEvents,
   requestTime,
   searchName,
@@ -125,6 +126,10 @@ export default async function EventPage({
   const { org: orgSlug, event: eventSlug } = await params;
   const event = getSeasonEventByPath(orgSlug, eventSlug);
   if (!event) {
+    // A StreamETH event whose recordings all went with Livepeer Studio:
+    // its talks' YouTube copies, if they're on an event page.
+    const copies = lostEventRedirect(orgSlug, eventSlug);
+    if (copies) permanentRedirect(copies);
     // A YouTube year group without a coverage page lives at /<org>/y/<slug>;
     // its bare /<org>/<slug> form (e.g. /devconnect/devconnect-2026) gets
     // search impressions, so send it there instead of a 404.

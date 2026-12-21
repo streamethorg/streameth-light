@@ -173,6 +173,9 @@ export default async function OrgPage({
     for (const event of events) {
       const extra = groupFor.get(event.name);
       const extraSessions = sessionGroupFor.get(event.name);
+      const count = listSessionsForEvent(event._id).length;
+      // Nothing left to play (its talks went with Livepeer Studio): no tile.
+      if (count + (extra?.videos.length ?? 0) + (extraSessions?.sessions.length ?? 0) === 0) continue;
       tiles.push({
         kind: "streameth",
         date: Date.parse(event.start) || 0,
@@ -181,7 +184,7 @@ export default async function OrgPage({
           <EventCard
             event={event}
             orgSlug={org.slug}
-            count={listSessionsForEvent(event._id).length}
+            count={count}
             extraVideoCount={(extra?.videos.length ?? 0) + (extraSessions?.sessions.length ?? 0)}
             fallbackCover={extra?.videos[0]?.thumbnail ?? extraSessions?.sessions[0]?.coverImage}
           />

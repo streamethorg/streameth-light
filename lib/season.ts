@@ -8,6 +8,7 @@ import {
   getOrganizationById,
   listAllEvents,
   listEventsForOrg,
+  listLostSessionIdsForEvent,
   listSessionsForEvent,
   usableImage,
 } from "./data";
@@ -20,6 +21,7 @@ import {
 import {
   channelVideosBetween,
   countFormatsBetween,
+  duplicateTarget,
   getVideosByIds,
   liveStreamForChannel,
   type UnifiedVideo,
@@ -234,12 +236,20 @@ function groupDays(group: InferredEventGroup): { start: string; end: string; tim
  * calendar edition's coverage window is that edition. `groupHref` maps
  * "<channel>/<group slug>" to the page that now covers the group. */
 const getArchive = lazy(
-  (): { events: SeasonEvent[]; groupHref: Map<string, string>; editionCover: Map<string, string> } => {
+  (): {
+    events: SeasonEvent[];
+    groupHref: Map<string, string>;
+    editionCover: Map<string, string>;
+    lost: Map<string, string | null>;
+  } => {
   const calendar = getAllSeasonEvents();
   const events: SeasonEvent[] = [];
   const groupHref = new Map<string, string>();
   const editionCover = new Map<string, string>();
   const taken = new Set(calendar.flatMap((e) => (e.href ? [e.href] : [])));
+  // StreamETH events with no playable recording left: their pages are gone,
+  // keyed by path, with the YouTube ids of copies of their talks.
+  const lostCopies = new Map<string, string[]>();
   const groupsByChannel = new Map(
     getDirectory().map((entry) => [
       entry.slug,
@@ -259,6 +269,14 @@ const getArchive = lazy(
       ...listSessionsForEvent(event._id).map((s) => s._id),
       ...(group?.videos.map((v) => `yt-${v.videoId}`) ?? []),
     ];
+    if (videoIds.length === 0) {
+      const copies = listLostSessionIdsForEvent(event._id).flatMap((id) => {
+        const target = duplicateTarget(id);
+        return target ? [target.replace(/^\/watch\//, "")] : [];
+      });
+      lostCopies.set(`${org.slug}/${slug}`, copies);
+      continue;
+    }
     const days = group ? groupDays(group) : null;
     const start = isoDay(event.start) ?? days?.start;
     if (!start) continue;
@@ -330,7 +348,20 @@ const getArchive = lazy(
     }
   }
 
-  return { events, groupHref, editionCover };
+  // A lost event's page sends readers to the event page holding most of
+  // its talks' YouTube copies, when there is one.
+  const lost = new Map<string, string | null>();
+  for (const [path, copies] of lostCopies) {
+    const wanted = new Set(copies);
+    let best: { href: string; hits: number } | null = null;
+    for (const e of events) {
+      const hits = wanted.size === 0 ? 0 : (e.videoIds ?? []).filter((id) => wanted.has(id)).length;
+      if (hits > 0 && (!best || hits > best.hits)) best = { href: e.href!, hits };
+    }
+    lost.set(path, best?.href ?? null);
+  }
+
+  return { events, groupHref, editionCover, lost };
 });
 
 /** Calendar events and archive events: everything with a coverage page. */
@@ -350,6 +381,13 @@ export function listCoverageEvents(): SeasonEvent[] {
  * /<channel>/y/<group> page) now lives at. */
 export function youtubeGroupHref(channelSlug: string, groupSlug: string): string | undefined {
   return getArchive().groupHref.get(`${channelSlug}/${groupSlug}`);
+}
+
+/** For a StreamETH event whose recordings are all gone: the event page
+ * holding their YouTube copies, or null when there's none. Undefined for
+ * any other path. */
+export function lostEventRedirect(channelSlug: string, eventSlug: string): string | null | undefined {
+  return getArchive().lost.get(`${channelSlug}/${eventSlug}`);
 }
 
 export function getSeasonEvent(key: string): SeasonEvent | undefined {
