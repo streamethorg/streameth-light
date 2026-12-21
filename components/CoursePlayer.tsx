@@ -7,7 +7,6 @@ import { usePodcastPlayer, type PodcastTrack } from "@/components/PodcastPlayerP
 import {
   courseSignInPath,
   courseWatchPath,
-  recordCourseStart,
   resetProgress,
   setTalkDone,
   useCourseProgress,
@@ -80,10 +79,10 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
       if (!track) return;
       player.playTrack(track, 0, {
         tracks,
-        onFinished: (finished) => setTalkDone(slug, finished.id, true, talks.length),
+        onFinished: (finished) => setTalkDone(slug, finished.id, true),
       });
     },
-    [player, slug, tracks, talks.length]
+    [player, slug, tracks]
   );
 
   const mainTalk = nextTalk ?? talks.find((t) => t.youtubeId);
@@ -139,10 +138,7 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
               <button
                 type="button"
                 disabled={!signedIn}
-                onClick={() => {
-                  recordCourseStart(slug);
-                  play(allDone ? talks[0] : mainTalk);
-                }}
+                onClick={() => play(allDone ? talks[0] : mainTalk)}
                 className="flex h-10 items-center gap-2 rounded-sm bg-accent px-4 text-sm font-semibold text-accent-ink hover:opacity-90 disabled:opacity-50"
               >
                 <PlayGlyph />
@@ -214,7 +210,7 @@ export default function CoursePlayer({ slug, talks }: { slug: string; talks: Cou
                   {signedIn && (
                     <button
                       type="button"
-                      onClick={() => setTalkDone(slug, talk.id, !isDone, talks.length)}
+                      onClick={() => setTalkDone(slug, talk.id, !isDone)}
                       aria-pressed={isDone}
                       className="flex h-8 items-center rounded-sm px-3 text-sm font-medium text-ink-dim hover:text-ink"
                     >
