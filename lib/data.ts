@@ -17,7 +17,11 @@ function load<T>(file: string): T {
 // Livepeer's public playback-info API (https://livepeer.studio/api/playback)
 // and cached here by playbackId. Only sessions with neither a working direct
 // URL nor a resolved playbackId are genuinely unplayable.
-const DEAD_VIDEO_HOSTS = new Set(["lp-playback.com"]);
+// vod-cdn.lp-playback.studio — where every resolved stream, thumbnail and
+// download lived — went with Livepeer Studio's retirement in Dec 2026, so
+// those sessions are unplayable too (scripts/build-db.mjs redirects their
+// pages to a YouTube copy when one exists).
+const DEAD_VIDEO_HOSTS = new Set(["lp-playback.com", "vod-cdn.lp-playback.studio"]);
 
 function isDeadVideoHost(url: string): boolean {
   try {
@@ -25,6 +29,10 @@ function isDeadVideoHost(url: string): boolean {
   } catch {
     return true;
   }
+}
+
+function liveUrl(url: string | null | undefined): string | undefined {
+  return url && !isDeadVideoHost(url) ? url : undefined;
 }
 
 const getResolvedPlaybackUrls = lazy((): Record<string, string | null> => {
@@ -37,7 +45,7 @@ const getResolvedPlaybackUrls = lazy((): Record<string, string | null> => {
 
 function resolvedUrlForSession(s: Session): string | undefined {
   if (!s.playbackId) return undefined;
-  return getResolvedPlaybackUrls()[s.playbackId] ?? undefined;
+  return liveUrl(getResolvedPlaybackUrls()[s.playbackId]);
 }
 
 // The dead DigitalOcean Spaces bucket (see cleanImageUrl below) took every
@@ -56,7 +64,7 @@ const getResolvedThumbnails = lazy((): Record<string, string | null> => {
 
 function resolvedThumbnailForSession(s: Session): string | undefined {
   if (!s.playbackId) return undefined;
-  return getResolvedThumbnails()[s.playbackId] ?? undefined;
+  return liveUrl(getResolvedThumbnails()[s.playbackId]);
 }
 
 // A direct progressive MP4 URL per playbackId (see
@@ -76,7 +84,7 @@ export function getDownloadUrl(session: Session): string | undefined {
     return videoUrl;
   }
   if (!session.playbackId) return undefined;
-  return getResolvedDownloads()[session.playbackId] ?? undefined;
+  return liveUrl(getResolvedDownloads()[session.playbackId]);
 }
 
 // Literal upload-test recordings ("test", "test clip", "TEsting") — not real
@@ -138,7 +146,7 @@ function cleanImageUrl<T extends string | undefined>(url: T): T {
   if (!url || /digitaloceanspaces\.com/i.test(url)) {
     return undefined as T;
   }
-  return url;
+  return liveUrl(url) as T;
 }
 
 export const getStore = lazy(() => {
