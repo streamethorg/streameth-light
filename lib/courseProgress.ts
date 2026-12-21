@@ -45,7 +45,11 @@ function setUser(id: string | null) {
   loaded = false;
   loading = null;
   emit();
-  if (id) void mergeLocalProgress(id);
+  // Load here rather than only from the hook: the hook's snapshot reads
+  // "loading" both before and after the session is known, so it doesn't
+  // re-render (and its effect doesn't fire) when the viewer turns out to be
+  // signed in.
+  if (id) void mergeLocalProgress(id).then(load);
 }
 
 function store(slug: string, ids: Iterable<string>) {
