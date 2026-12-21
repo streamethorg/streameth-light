@@ -79,7 +79,7 @@ function CoursePlaylist({ course, videoId, scroll = false }: { course: WatchCour
   useEffect(() => {
     return subscribeTalkEnded((id) => {
       if (id !== videoId) return;
-      setTalkDone(course.slug, id, true, course.talks.length);
+      setTalkDone(course.slug, id, true);
       setEndedId(id);
     });
   }, [course.slug, course.talks.length, videoId]);
@@ -105,7 +105,7 @@ function CoursePlaylist({ course, videoId, scroll = false }: { course: WatchCour
           {signedIn && (
             <button
               type="button"
-              onClick={() => setTalkDone(course.slug, videoId, !currentDone, total)}
+              onClick={() => setTalkDone(course.slug, videoId, !currentDone)}
               aria-pressed={currentDone}
               className="shrink-0 font-medium hover:text-ink"
             >

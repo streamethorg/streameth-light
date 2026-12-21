@@ -1,6 +1,6 @@
 /** Which talks of a course a signed-in viewer has finished, stored per
- * account in Supabase (course_progress, see
- * supabase/migrations/00000000000012_course_progress.sql) and read via
+ * account by /api/course-progress (in the account's Supabase Auth
+ * app_metadata, see lib/courseProgressStore.ts) and read via
  * useCourseProgress. A plain module with one in-memory cache, so the audio
  * player can mark a talk done even after the viewer has left the course page.
  * Progress kept in this browser before sign-in was required (localStorage) is
@@ -11,15 +11,19 @@ import { createClient } from "@/lib/supabase/client";
 
 const KEY_PREFIX = "streameth:course:";
 const EMPTY = "[]";
+const API = "/api/course-progress";
 
 type Client = ReturnType<typeof createClient>;
+type ProgressByCourse = Record<string, string[]>;
 
 /** undefined until the session is known; null when signed out. */
 let userId: string | null | undefined;
 let client: Client | null = null;
-/** course slug -> sorted JSON array of finished talk ids, for the signed-in user. */
+/** course slug -> sorted JSON array of finished talk ids, for the signed-in
+ * user; complete once `loaded`. */
 const cache = new Map<string, string>();
-const loading = new Set<string>();
+let loaded = false;
+let loading: Promise<void> | null = null;
 const listeners = new Set<() => void>();
 
 function emit() {
@@ -38,7 +42,8 @@ function setUser(id: string | null) {
   if (id === userId) return;
   userId = id;
   cache.clear();
-  loading.clear();
+  loaded = false;
+  loading = null;
   emit();
   if (id) void mergeLocalProgress(id);
 }
@@ -48,62 +53,84 @@ function store(slug: string, ids: Iterable<string>) {
   emit();
 }
 
-async function load(slug: string) {
-  const id = userId;
-  if (!id || cache.has(slug) || loading.has(slug)) return;
-  loading.add(slug);
-  const { data, error } = await supabase().from("course_progress").select("talk_id").eq("course_slug", slug);
-  loading.delete(slug);
-  if (userId !== id) return;
-  if (error) console.error("[courses] could not load progress:", error.message);
-  store(slug, (data ?? []).map((row) => row.talk_id as string));
+/** Replaces the cache with the account's progress as the server has it. */
+function storeAll(progress: ProgressByCourse) {
+  cache.clear();
+  for (const [slug, ids] of Object.entries(progress)) cache.set(slug, JSON.stringify([...ids].sort()));
+  loaded = true;
+  emit();
 }
 
-/** Records that a viewer started or finished a course, once per viewer. */
-function recordEvent(slug: string, kind: "start" | "complete") {
+async function request(init?: { body: unknown }): Promise<ProgressByCourse> {
+  const res = await fetch(API, {
+    method: init ? "POST" : "GET",
+    headers: init ? { "Content-Type": "application/json" } : undefined,
+    body: init ? JSON.stringify(init.body) : undefined,
+    cache: "no-store",
+  });
+  const json = (await res.json().catch(() => ({}))) as { progress?: ProgressByCourse; error?: string };
+  if (!res.ok || !json.progress) throw new Error(json.error ?? `HTTP ${res.status}`);
+  return json.progress;
+}
+
+function load(): Promise<void> {
   const id = userId;
-  if (!id) return;
-  void supabase()
-    .from("course_events")
-    .upsert({ user_id: id, course_slug: slug, kind }, { onConflict: "user_id,course_slug,kind", ignoreDuplicates: true })
-    .then(({ error }) => error && console.error("[courses] could not record event:", error.message));
+  if (!id || loaded) return Promise.resolve();
+  loading ??= request()
+    .then((progress) => {
+      if (userId === id) storeAll(progress);
+    })
+    .catch((err: Error) => {
+      console.error("[courses] could not load progress:", err.message);
+      if (userId === id) storeAll({});
+    })
+    .finally(() => {
+      loading = null;
+    });
+  return loading;
+}
+
+/** Sends a change; on failure, reloads what the server has. */
+function save(id: string, body: unknown) {
+  void request({ body })
+    .then((progress) => {
+      if (userId === id) storeAll(progress);
+    })
+    .catch((err: Error) => {
+      console.error("[courses] could not save progress:", err.message);
+      if (userId !== id) return;
+      loaded = false;
+      void load();
+    });
 }
 
 /** Moves progress saved in this browser (before courses needed an account)
  * into the account, then clears it from the browser. */
 async function mergeLocalProgress(id: string) {
-  const rows: { user_id: string; course_slug: string; talk_id: string }[] = [];
+  const progress: ProgressByCourse = {};
   const keys: string[] = [];
   try {
     for (let i = 0; i < window.localStorage.length; i++) {
       const key = window.localStorage.key(i);
       if (!key?.startsWith(KEY_PREFIX)) continue;
       keys.push(key);
-      const slug = key.slice(KEY_PREFIX.length);
-      for (const talk of parseProgress(window.localStorage.getItem(key) ?? EMPTY)) {
-        rows.push({ user_id: id, course_slug: slug, talk_id: talk });
-      }
+      const ids = [...parseProgress(window.localStorage.getItem(key) ?? EMPTY)];
+      if (ids.length > 0) progress[key.slice(KEY_PREFIX.length)] = ids;
     }
   } catch {
     return;
   }
   if (keys.length === 0) return;
-  if (rows.length > 0) {
-    const { error } = await supabase()
-      .from("course_progress")
-      .upsert(rows, { onConflict: "user_id,course_slug,talk_id", ignoreDuplicates: true });
-    if (error) {
-      console.error("[courses] could not merge saved progress:", error.message);
+  if (Object.keys(progress).length > 0) {
+    try {
+      const merged = await request({ body: { action: "merge", progress } });
+      if (userId === id) storeAll(merged);
+    } catch (err) {
+      console.error("[courses] could not merge saved progress:", (err as Error).message);
       return;
     }
-    for (const slug of new Set(rows.map((r) => r.course_slug))) recordEvent(slug, "start");
   }
   for (const key of keys) window.localStorage.removeItem(key);
-  if (userId !== id) return;
-  // Reload whatever is on screen with the merged progress.
-  const slugs = [...cache.keys()];
-  cache.clear();
-  for (const slug of slugs) void load(slug);
 }
 
 function subscribe(onChange: () => void) {
@@ -134,12 +161,12 @@ export type CourseProgress =
 export function useCourseProgress(slug: string): CourseProgress {
   const snapshot = useSyncExternalStore(
     subscribe,
-    () => (userId === undefined ? "loading" : userId === null ? "signed-out" : (cache.get(slug) ?? "loading")),
+    () => (userId === undefined ? "loading" : userId === null ? "signed-out" : loaded ? (cache.get(slug) ?? EMPTY) : "loading"),
     () => "loading"
   );
   const signedIn = snapshot !== "signed-out" && userId != null;
   useEffect(() => {
-    if (signedIn) void load(slug);
+    if (signedIn) void load();
   }, [slug, signedIn]);
   return useMemo(() => {
     if (snapshot === "loading" || snapshot === "signed-out") return { status: snapshot, done: new Set<string>() };
@@ -148,57 +175,25 @@ export function useCourseProgress(slug: string): CourseProgress {
 }
 
 /** Marks a talk done or not done for the signed-in viewer; does nothing when
- * signed out. `total` (the course's talk count) records a completion when the
- * last talk is done. */
-export function setTalkDone(slug: string, videoId: string, done: boolean, total?: number) {
+ * signed out. */
+export function setTalkDone(slug: string, videoId: string, done: boolean) {
   const id = userId;
   if (!id) return;
   const ids = parseProgress(cache.get(slug) ?? EMPTY);
-  if (cache.has(slug) && ids.has(videoId) === done) return;
+  if (loaded && ids.has(videoId) === done) return;
   if (done) ids.add(videoId);
   else ids.delete(videoId);
-  // Optimistic when the course's progress is loaded; otherwise (the audio
-  // player finishing a talk elsewhere) just write it.
-  if (cache.has(slug)) store(slug, ids);
-  const table = supabase().from("course_progress");
-  const write = done
-    ? table.upsert(
-        { user_id: id, course_slug: slug, talk_id: videoId },
-        { onConflict: "user_id,course_slug,talk_id", ignoreDuplicates: true }
-      )
-    : table.delete().eq("course_slug", slug).eq("talk_id", videoId);
-  void write.then(({ error }) => {
-    if (!error) return;
-    console.error("[courses] could not save progress:", error.message);
-    cache.delete(slug);
-    emit();
-    void load(slug);
-  });
-  if (done) {
-    recordEvent(slug, "start");
-    if (total && cache.has(slug) && ids.size >= total) recordEvent(slug, "complete");
-  }
-}
-
-/** Records a course start when a signed-in viewer presses Start. */
-export function recordCourseStart(slug: string) {
-  recordEvent(slug, "start");
+  // Optimistic when progress is loaded; otherwise (the audio player
+  // finishing a talk elsewhere) just write it.
+  if (loaded) store(slug, ids);
+  save(id, { action: "set", slug, videoId, done });
 }
 
 export function resetProgress(slug: string) {
-  if (!userId) return;
+  const id = userId;
+  if (!id) return;
   store(slug, []);
-  void supabase()
-    .from("course_progress")
-    .delete()
-    .eq("course_slug", slug)
-    .then(({ error }) => {
-      if (!error) return;
-      console.error("[courses] could not reset progress:", error.message);
-      cache.delete(slug);
-      emit();
-      void load(slug);
-    });
+  save(id, { action: "reset", slug });
 }
 
 /** Where to sign in so the viewer comes back to `path`. */
