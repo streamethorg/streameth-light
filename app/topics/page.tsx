@@ -14,7 +14,7 @@ export default function TopicsPage() {
 
   // Three type sizes by talk count, so the big subjects of the archive
   // stand out and the long tail stays scannable.
-  const counts = topics.map((t) => t.sessionIds.length).sort((a, b) => b - a);
+  const counts = topics.map((t) => t.videoCount).sort((a, b) => b - a);
   const large = counts[Math.floor(counts.length * 0.08)] ?? Infinity;
   const medium = counts[Math.floor(counts.length * 0.3)] ?? Infinity;
 
@@ -27,7 +27,7 @@ export default function TopicsPage() {
       <div className="flex flex-1 flex-col px-4 py-6 sm:px-8">
         <div className="flex flex-wrap items-baseline gap-x-2 gap-y-3">
           {topics.map((t) => {
-            const n = t.sessionIds.length;
+            const n = t.videoCount;
             const size =
               n >= large
                 ? "px-4 py-2 text-xl font-semibold tracking-[-0.02em]"

@@ -1,61 +1,25 @@
 import "server-only";
-import { lazy } from "./lazy";
-import { getStore } from "./data";
-import type { Session } from "./types";
+import { listTopicSummaries, topicVideos, type TopicSummary, type UnifiedVideo } from "./videoDb";
+import { slugifyTopic } from "./topicVocabulary.mjs";
 
-export interface Topic {
-  name: string;
-  slug: string;
-  sessionIds: string[];
-}
+export { slugifyTopic };
 
-export function slugifyTopic(name: string): string {
-  return (
-    name
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/-+/g, "-")
-      .replace(/^-|-$/g, "") || "topic"
-  );
-}
+// Topics are a curated list (lib/topicVocabulary.mjs) matched against every
+// video's title at build time (scripts/build-db.mjs) and stored in the
+// video_topics table.
+export type Topic = TopicSummary;
 
-const getTopicIndex = lazy(() => {
-  const { sessions } = getStore();
-  const bySlug = new Map<string, Topic>();
-
-  for (const session of sessions) {
-    for (const label of session.autoLabels ?? []) {
-      const name = label.trim();
-      if (!name) continue;
-      const slug = slugifyTopic(name);
-      let topic = bySlug.get(slug);
-      if (!topic) {
-        topic = { name, slug, sessionIds: [] };
-        bySlug.set(slug, topic);
-      }
-      topic.sessionIds.push(session._id);
-    }
-  }
-
-  return {
-    all: [...bySlug.values()].sort(
-      (a, b) => b.sessionIds.length - a.sessionIds.length
-    ),
-    bySlug,
-  };
-});
+/** Videos a topic page shows; bigger topics link to search for the rest. */
+export const TOPIC_PAGE_LIMIT = 120;
 
 export function listTopics(): Topic[] {
-  return getTopicIndex().all;
+  return listTopicSummaries();
 }
 
 export function getTopicBySlug(slug: string): Topic | undefined {
-  return getTopicIndex().bySlug.get(slug);
+  return listTopicSummaries().find((t) => t.slug === slug);
 }
 
-export function getTopicSessions(topic: Topic): Session[] {
-  const { sessionById } = getStore();
-  return topic.sessionIds
-    .map((id) => sessionById.get(id))
-    .filter((s): s is Session => Boolean(s));
+export function getTopicVideos(topic: Topic, limit = TOPIC_PAGE_LIMIT): UnifiedVideo[] {
+  return topicVideos(topic.slug, limit);
 }

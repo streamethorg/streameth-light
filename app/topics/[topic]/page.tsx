@@ -1,9 +1,9 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import PageHero, { HeroLink } from "@/components/PageHero";
-import VideoCard from "@/components/VideoCard";
-import { listTopics, getTopicBySlug, getTopicSessions } from "@/lib/topics";
-import { getEventById, getOrgForEvent } from "@/lib/data";
+import UnifiedVideoCard from "@/components/UnifiedVideoCard";
+import { listTopics, getTopicBySlug, getTopicVideos } from "@/lib/topics";
 import { buildMetadata } from "@/lib/social";
 
 export function generateStaticParams() {
@@ -20,7 +20,7 @@ export async function generateMetadata({
   if (!topic) return {};
   return buildMetadata({
     title: `${topic.name} — StreamETH`,
-    description: `${topic.sessionIds.length} ${topic.sessionIds.length === 1 ? "talk" : "talks"} about ${topic.name} from Ethereum conferences and meetups in the StreamETH video archive.`,
+    description: `${topic.videoCount} ${topic.videoCount === 1 ? "talk" : "talks"} about ${topic.name} from Ethereum conferences and meetups in the StreamETH video archive.`,
     path: `/topics/${topic.slug}`,
   });
 }
@@ -34,27 +34,32 @@ export default async function TopicPage({
   const topic = getTopicBySlug(slug);
   if (!topic) notFound();
 
-  const sessions = getTopicSessions(topic);
+  const videos = getTopicVideos(topic);
+  const searchHref = `/?topic=${encodeURIComponent(topic.name)}`;
 
   return (
     <div className="flex flex-1 flex-col">
       <PageHero
         back={{ href: "/topics", label: "All topics" }}
         title={topic.name}
-        meta={`${sessions.length} ${sessions.length === 1 ? "talk" : "talks"}`}
+        meta={`${topic.videoCount} ${topic.videoCount === 1 ? "talk" : "talks"}`}
         actions={
-          <HeroLink href={`/?topic=${encodeURIComponent(topic.name)}`}>
+          <HeroLink href={searchHref}>
             Search within this topic
           </HeroLink>
         }
       />
       <div className="flex flex-1 flex-col px-4 py-6 sm:px-8">
         <div className="grid grid-cols-1 gap-x-4 gap-y-10 min-[560px]:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
-          {sessions.map((s) => {
-            const event = getEventById(s.eventId);
-            return <VideoCard key={s._id} session={s} event={event} org={getOrgForEvent(event)} />;
-          })}
+          {videos.map((v) => (
+            <UnifiedVideoCard key={v.id} video={v} />
+          ))}
         </div>
+        {topic.videoCount > videos.length && (
+          <Link href={searchHref} className="mt-10 self-start font-medium text-accent hover:underline">
+            See all {topic.videoCount} talks about {topic.name}
+          </Link>
+        )}
       </div>
     </div>
   );
