@@ -11,7 +11,7 @@ import { getVideosByIds, type UnifiedVideo } from "@/lib/videoDb";
 import { buildMetadata } from "@/lib/social";
 import { cleanVideoTitle, joinNames, speakerJsonLd, truncate } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
-import { dedupeVenues, speakerOrg } from "@/lib/speakerCore.mjs";
+import { dedupeVenues, dropSessionUploads, speakerOrg } from "@/lib/speakerCore.mjs";
 
 export function generateStaticParams() {
   return listSpeakers().map((sp) => ({ speaker: sp.slug }));
@@ -19,9 +19,12 @@ export function generateStaticParams() {
 
 const TITLE_MAX = 70;
 
-/** Their YouTube uploads, newest first. */
-function speakerVideos(videoIds: string[]): UnifiedVideo[] {
-  return getVideosByIds(videoIds).sort((a, b) => b.publishedAt - a.publishedAt);
+/** Their YouTube uploads, newest first, minus uploads of a listed session. */
+function speakerVideos(videoIds: string[], sessions: { name?: string }[]): UnifiedVideo[] {
+  return dropSessionUploads(
+    sessions.map((s) => s.name ?? ""),
+    getVideosByIds(videoIds)
+  ).sort((a, b) => b.publishedAt - a.publishedAt);
 }
 
 /** One talk: "Name: <talk> — <venue>", since the talk says more than "1 talk"
@@ -67,7 +70,7 @@ export async function generateMetadata({
   // Sessions whose event record is gone still name their organizer (Vlad
   // Zamfir's and Alina Chan's Devcon 7 talks), instead of "Ethereum conferences".
   const sessions = getSpeakerSessions(speaker);
-  const videos = speakerVideos(speaker.videoIds);
+  const videos = speakerVideos(speaker.videoIds, sessions);
   const count = sessions.length + videos.length;
   const talks = count === 1 ? "talk" : "talks";
   const venues = dedupeVenues([
@@ -109,7 +112,7 @@ export default async function SpeakerPage({
   }
 
   const sessions = getSpeakerSessions(speaker);
-  const videos = speakerVideos(speaker.videoIds);
+  const videos = speakerVideos(speaker.videoIds, sessions);
   const count = sessions.length + videos.length;
   const twitterHandle = speaker.twitter?.trim().replace(/^@/, "");
 
