@@ -35221,8 +35221,8 @@
       "kind": "main",
       "name": "Bitchill 🏝️ s04",
       "description": "🌴 Bitchill might return for S04... but please decide quickly!\n🗓️ January 16–27, 2027 · 3pm to 3pm\n📍 Próspera, Roatán, Honduras\nBitchill is a tropical…",
-      "startTime": "2027-01-16",
-      "endTime": "2027-01-27",
+      "startTime": "2027-01-17",
+      "endTime": "2027-01-26",
       "location": "Roatan, Honduras 🇭🇳",
       "city": "Roatan",
       "country": "Honduras 🇭🇳",
@@ -38257,6 +38257,29 @@
       "seriesName": ""
     },
     {
+      "id": "reciGZm5AvSNUtC1H",
+      "kind": "main",
+      "name": "The Banking Scene Brussels",
+      "description": "On May 25, 2027, our flagship event — and Belgium’s largest banking conference — moves to our new venue at SILO, Brussels, for our special 10-year anniversary edition, bringing together more than 450 senior professionals for a full day of strategic dialogue, insight and high-level networking.",
+      "startTime": "2027-03-23",
+      "endTime": "2027-03-23",
+      "location": "Brussels, Belgium 🇧🇪",
+      "city": "Brussels",
+      "country": "Belgium 🇧🇪",
+      "organizer": "The Banking Scene",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "AI"
+      ],
+      "website": "https://thebankingscene.com/events/tbsconfams/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recgPY7qSs86qmE6r",
       "kind": "main",
       "name": "PE4KS",
@@ -40811,29 +40834,6 @@
       "seriesName": ""
     },
     {
-      "id": "reciGZm5AvSNUtC1H",
-      "kind": "main",
-      "name": "The Banking Scene Brussels",
-      "description": "On May 25, 2027, our flagship event — and Belgium’s largest banking conference — moves to our new venue at SILO, Brussels, for our special 10-year anniversary edition, bringing together more than 450 senior professionals for a full day of strategic dialogue, insight and high-level networking.",
-      "startTime": "2027-05-25",
-      "endTime": "2027-05-25",
-      "location": "Brussels, Belgium 🇧🇪",
-      "city": "Brussels",
-      "country": "Belgium 🇧🇪",
-      "organizer": "The Banking Scene",
-      "tags": [
-        "Conference"
-      ],
-      "topics": [
-        "TradFi",
-        "AI"
-      ],
-      "website": "https://thebankingscene.com/events/tbsconfams/",
-      "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
-    },
-    {
       "id": "recSnr76TBcV1iA7I",
       "kind": "main",
       "name": "Nordic Blockchain Conference",
@@ -40951,6 +40951,30 @@
       "seriesName": ""
     },
     {
+      "id": "recpCtWerarCJ5P36",
+      "kind": "main",
+      "name": "Unchained Summit Vietnam",
+      "description": "Web3 Conference in Vietnam for Builders, Investors & Institutions\n\nUnchained Summit isn’t about hype or headlines. It’s where serious voices in Crypto, Blockchain, DeFi, and Web3 meet - face to face.\n\nIn our previous Dubai edition, builders, fund managers, protocol teams joined from around the world. Fewer panels. More conversations, more Networking that mattered.\n\n",
+      "startTime": "2027-05-27",
+      "endTime": "2027-05-28",
+      "location": "Da Nang, Vietnam 🇻🇳",
+      "city": "Da Nang",
+      "country": "Vietnam 🇻🇳",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "DeFi",
+        "Infrastructure"
+      ],
+      "website": "https://unchainedsummit.com/vietnam/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recPNmTM3MGZycbn2",
       "kind": "main",
       "name": "ETHPrague",
@@ -40994,30 +41018,6 @@
       "imageUrl": null,
       "seriesSlug": "DutchBlockchainWeek2027",
       "seriesName": "Dutch Blockchain Week"
-    },
-    {
-      "id": "recpCtWerarCJ5P36",
-      "kind": "main",
-      "name": "Unchained Summit Vietnam",
-      "description": "Web3 Conference in Vietnam for Builders, Investors & Institutions\n\nUnchained Summit isn’t about hype or headlines. It’s where serious voices in Crypto, Blockchain, DeFi, and Web3 meet - face to face.\n\nIn our previous Dubai edition, builders, fund managers, protocol teams joined from around the world. Fewer panels. More conversations, more Networking that mattered.\n\n",
-      "startTime": "2027-05-28",
-      "endTime": "2027-05-29",
-      "location": "Da Nang, Vietnam 🇻🇳",
-      "city": "Da Nang",
-      "country": "Vietnam 🇻🇳",
-      "organizer": null,
-      "tags": [
-        "Conference",
-        "Other"
-      ],
-      "topics": [
-        "DeFi",
-        "Infrastructure"
-      ],
-      "website": "https://unchainedsummit.com/vietnam/",
-      "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
     },
     {
       "id": "recS8sxxU5ijggmUY",
@@ -41591,30 +41591,6 @@
       "seriesName": ""
     },
     {
-      "id": "recJfLqv6v3OZvMeM",
-      "kind": "main",
-      "name": "Chicago Family Office & High Net Worth Conference",
-      "description": "From an overview of the financial markets to investments in real estate, technology, and alternatives; through estate planning, preparing the next generation, woman entrepreneurship, and family business to topics such as dealing with depression and addictions, philanthropy, impact investing and the arts.",
-      "startTime": "2027-06-10",
-      "endTime": "2027-06-10",
-      "location": "Chicago, USA 🇺🇸",
-      "city": "Chicago",
-      "country": "USA 🇺🇸",
-      "organizer": "DCfinance",
-      "tags": [
-        "Conference",
-        "Multichain"
-      ],
-      "topics": [
-        "TradFi",
-        "Institutional"
-      ],
-      "website": "https://chicago-wealth.com/",
-      "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
-    },
-    {
       "id": "recf2L3EBRnw6vFZ4",
       "kind": "main",
       "name": "Neo-cypherpunk Summit",
@@ -41634,6 +41610,30 @@
         "Infrastructure"
       ],
       "website": "https://luma.com/u99lzvan",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recJfLqv6v3OZvMeM",
+      "kind": "main",
+      "name": "Chicago Family Office & High Net Worth Conference",
+      "description": "From an overview of the financial markets to investments in real estate, technology, and alternatives; through estate planning, preparing the next generation, woman entrepreneurship, and family business to topics such as dealing with depression and addictions, philanthropy, impact investing and the arts.",
+      "startTime": "2027-06-14",
+      "endTime": "2027-06-14",
+      "location": "Chicago, USA 🇺🇸",
+      "city": "Chicago",
+      "country": "USA 🇺🇸",
+      "organizer": "DCfinance",
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://chicago-wealth.com/",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
