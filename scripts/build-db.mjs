@@ -12,6 +12,7 @@ import { videoFormat } from "../lib/videoFormat.mjs";
 import { speakersFromDescription } from "../lib/descriptionSpeakers.mjs";
 import { inCoverage } from "../lib/seasonCore.mjs";
 import { bestQuote } from "../lib/transcriptQuote.mjs";
+import { matchTopics, slugifyTopic, MIN_TOPIC_VIDEOS } from "../lib/topicVocabulary.mjs";
 import { loadSeasonEvents } from "./seasonData.mjs";
 
 const DATA_DIR = join(process.cwd(), "data");
@@ -686,6 +687,28 @@ for (const s of sessions) {
   deadSessionRedirectCount++;
 }
 
+// /topics: each listed video's curated topics (lib/topicVocabulary.mjs),
+// matched from its title. Topics with too few videos are left out.
+db.exec(`
+  CREATE TABLE video_topics (topic_slug TEXT NOT NULL, topic_name TEXT NOT NULL, video_id TEXT NOT NULL);
+  CREATE INDEX idx_video_topics_slug ON video_topics(topic_slug);
+  CREATE INDEX idx_video_topics_video ON video_topics(video_id);
+`);
+const videosByTopic = new Map();
+for (const r of db.prepare("SELECT id, title FROM videos").all()) {
+  for (const name of matchTopics(r.title)) {
+    if (!videosByTopic.has(name)) videosByTopic.set(name, []);
+    videosByTopic.get(name).push(r.id);
+  }
+}
+const insertTopic = db.prepare("INSERT INTO video_topics (topic_slug, topic_name, video_id) VALUES (?, ?, ?)");
+let topicCount = 0;
+for (const [name, ids] of videosByTopic) {
+  if (ids.length < MIN_TOPIC_VIDEOS) continue;
+  topicCount++;
+  for (const id of ids) insertTopic.run(slugifyTopic(name), name, id);
+}
+
 db.exec("PRAGMA optimize;");
 db.close();
 
@@ -695,6 +718,7 @@ console.log(
   `  youtube videos:   ${youtubeCount} (skipped ${youtubeDupeCount} cross-channel dupes, ${youtubeReuploadCount} re-uploads of a StreamETH session, ${youtubeCrossOrgCount} copies of another org's session, ${youtubeSameTalkCount} second uploads of the same talk)`
 );
 console.log(`  total:            ${streamethCount + youtubeCount}`);
+console.log(`  topics:           ${topicCount}`);
 console.log(
   `  dead-host talks:  ${deadSessionCount} unlisted, ${deadSessionRedirectCount} redirect to a YouTube copy`
 );

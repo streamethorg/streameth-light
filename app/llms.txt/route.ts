@@ -120,7 +120,7 @@ export async function GET() {
     "## Optional",
     "",
     ...topics.map(
-      (t) => `- ${mdLink(t.name, `/topics/${t.slug}`)}: ${t.sessionIds.length} ${t.sessionIds.length === 1 ? "talk" : "talks"}`
+      (t) => `- ${mdLink(t.name, `/topics/${t.slug}`)}: ${t.videoCount} ${t.videoCount === 1 ? "talk" : "talks"}`
     ),
     "",
   ];

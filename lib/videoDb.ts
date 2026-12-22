@@ -148,8 +148,10 @@ export function browseVideos(filters: BrowseFilters, limit = MAX_RESULTS): Unifi
     params.push(`%${filters.speaker}%`);
   }
   if (filters.topic) {
-    where.push("v.topics LIKE ? COLLATE NOCASE");
-    params.push(`%${filters.topic}%`);
+    where.push(
+      "(v.topics LIKE ? COLLATE NOCASE OR v.id IN (SELECT video_id FROM video_topics WHERE topic_name = ? COLLATE NOCASE))"
+    );
+    params.push(`%${filters.topic}%`, filters.topic);
   }
   if (filters.duration) {
     const [min, max] = DURATION_BOUNDS[filters.duration];
@@ -249,6 +251,35 @@ export function topTopics(limit = 16): string[] {
     .sort((a, b) => b.total - a.total)
     .slice(0, limit)
     .map(({ spellings }) => [...spellings.entries()].sort((a, b) => b[1] - a[1])[0][0]);
+}
+
+export interface TopicSummary {
+  name: string;
+  slug: string;
+  videoCount: number;
+}
+
+/** The curated topics (lib/topicVocabulary.mjs, scripts/build-db.mjs),
+ * biggest first. */
+export const listTopicSummaries = lazy((): TopicSummary[] => {
+  const rows = getDb()
+    .prepare(
+      `SELECT topic_name AS name, topic_slug AS slug, COUNT(*) AS videoCount
+       FROM video_topics GROUP BY topic_slug ORDER BY videoCount DESC, name ASC`
+    )
+    .all() as unknown as TopicSummary[];
+  return rows.map((r) => ({ ...r }));
+});
+
+/** A topic's videos, newest first. */
+export function topicVideos(slug: string, limit: number): UnifiedVideo[] {
+  const rows = getDb()
+    .prepare(
+      `SELECT v.* FROM video_topics t JOIN videos v ON v.id = t.video_id
+       WHERE t.topic_slug = ? ORDER BY v.published_at DESC LIMIT ?`
+    )
+    .all(slug, limit) as unknown as VideoRow[];
+  return rows.map(rowToVideo);
 }
 
 /** The session page a YouTube copy of it redirects to (scripts/build-db.mjs). */
