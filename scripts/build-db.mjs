@@ -389,8 +389,26 @@ for (const event of loadSeasonEvents().events) {
   seasonEventsByChannel.set(event.channelSlug, list);
 }
 for (const list of seasonEventsByChannel.values()) list.sort((a, b) => b.from - a.from);
+// Recordings pinned to an event (data/event-video-pins.json, uploaded
+// outside its coverage window) play in that event's feed.
+const pinnedHref = new Map();
+{
+  const pinsPath = join(process.cwd(), "data", "event-video-pins.json");
+  const pins = existsSync(pinsPath) ? JSON.parse(readFileSync(pinsPath, "utf-8")) : {};
+  const hrefByKey = new Map(loadSeasonEvents().events.filter((e) => e.href).map((e) => [e.key, e.href]));
+  for (const [key, ids] of Object.entries(pins)) {
+    const href = hrefByKey.get(key);
+    if (!href || !Array.isArray(ids)) continue;
+    for (const id of ids) pinnedHref.set(id, href);
+  }
+}
 let feedLinkedCount = 0;
 function feedUrlFor(channelSlug, publishedAt, id) {
+  const pinned = pinnedHref.get(id);
+  if (pinned) {
+    feedLinkedCount++;
+    return `${pinned}?v=${encodeURIComponent(id)}`;
+  }
   if (!channelSlug || !publishedAt) return null;
   const event = seasonEventsByChannel.get(channelSlug)?.find((e) => inCoverage(e, publishedAt));
   if (!event) return null;

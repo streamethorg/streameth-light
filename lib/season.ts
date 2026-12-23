@@ -553,9 +553,43 @@ function coverageSpan(event: SeasonEvent): { from: number; to: number } {
  * the day before it starts until COVERAGE_TAIL_DAYS after it ends. */
 export function eventCoverage(event: SeasonEvent, limit = 500): UnifiedVideo[] {
   if (event.videoIds) return archiveVideos(event).slice(0, limit);
-  if (!event.channelSlug) return [];
+  const extra = pinnedExtras(event);
+  if (!event.channelSlug) return extra.slice(0, limit);
   const { from, to } = coverageSpan(event);
-  return channelVideosBetween([event.channelSlug], from, to, limit);
+  const inWindow = channelVideosBetween([event.channelSlug], from, to, limit);
+  if (extra.length === 0) return inWindow;
+  return [...inWindow, ...extra].sort((a, b) => b.publishedAt - a.publishedAt).slice(0, limit);
+}
+
+/** Recordings pinned to a calendar event in data/event-video-pins.json:
+ * a channel that uploads its talks months after the event (Korea
+ * Blockchain Week 2026's came 2 to 3 months later) would otherwise show
+ * none. Keyed by event key; ids as in the videos table. */
+const getEventPins = lazy((): Record<string, string[]> => {
+  const path = join(process.cwd(), "data", "event-video-pins.json");
+  if (!existsSync(path)) return {};
+  const raw = JSON.parse(readFileSync(path, "utf-8")) as Record<string, unknown>;
+  return Object.fromEntries(
+    Object.entries(raw).filter((e): e is [string, string[]] => !e[0].startsWith("_") && Array.isArray(e[1]))
+  );
+});
+
+const pinnedExtrasCache = new Map<string, UnifiedVideo[]>();
+
+/** An event's pinned recordings that its coverage window doesn't already
+ * hold, newest first. */
+function pinnedExtras(event: SeasonEvent): UnifiedVideo[] {
+  const cached = pinnedExtrasCache.get(event.key);
+  if (cached) return cached;
+  const ids = getEventPins()[event.key] ?? [];
+  const { from, to } = coverageSpan(event);
+  const videos: UnifiedVideo[] = [];
+  for (let i = 0; i < ids.length; i += ID_BATCH) videos.push(...getVideosByIds(ids.slice(i, i + ID_BATCH)));
+  const extra = videos
+    .filter((v) => !(v.orgSlug === event.channelSlug && v.publishedAt >= from && v.publishedAt < to))
+    .sort((a, b) => b.publishedAt - a.publishedAt);
+  pinnedExtrasCache.set(event.key, extra);
+  return extra;
 }
 
 // Ids per query, well under SQLite's bound-parameter limit.
@@ -581,7 +615,9 @@ export function eventFormatCounts(event: SeasonEvent): Record<VideoFormat, numbe
     return counts;
   }
   const { from, to } = coverageSpan(event);
-  return countFormatsBetween(event.channelSlug ? [event.channelSlug] : [], from, to);
+  const counts = countFormatsBetween(event.channelSlug ? [event.channelSlug] : [], from, to);
+  for (const v of pinnedExtras(event)) counts[v.format] += 1;
+  return counts;
 }
 
 function hasCoverage(event: SeasonEvent): boolean {
