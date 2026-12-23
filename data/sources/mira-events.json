@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-12-22",
-  "seriesCount": 279,
-  "eventCount": 2043,
+  "importedAt": "2026-12-23",
+  "seriesCount": 280,
+  "eventCount": 2045,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -1474,6 +1474,11 @@
       "id": "recBdYCS1SZK7Kd7G",
       "title": "Plan ₿ Events",
       "slug": "Plan₿Events2027"
+    },
+    {
+      "id": "recoxhYg8AdQZK2Y4",
+      "title": "Slush Side Events",
+      "slug": "SlushSideEvents2027"
     }
   ],
   "events": [
@@ -35488,8 +35493,8 @@
       "topics": [],
       "website": "https://www.agenticaiforum.net/uae2027/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "BlockDownEvents2027",
+      "seriesName": "BlockDown Events"
     },
     {
       "id": "recuRkf4ZzyjOjZRf",
@@ -36340,6 +36345,27 @@
       "seriesName": ""
     },
     {
+      "id": "recQyCOPRboJh0Qnc",
+      "kind": "main",
+      "name": "ACCESS '27",
+      "description": "A Premier Digital Asset Security Summit",
+      "startTime": "2027-02-05",
+      "endTime": "2027-02-05",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://access.halborn.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rece58EHkVpH7C5St",
       "kind": "main",
       "name": "AI and Automation in Audit for Financial Institutions",
@@ -37106,27 +37132,6 @@
       ],
       "topics": [],
       "website": "https://www.forma.city/residency",
-      "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
-    },
-    {
-      "id": "recnrwJVfK3c7tPEc",
-      "kind": "main",
-      "name": "Ethereum Institutional Forum",
-      "description": "Ethereum’s technical roadmap and its role in institutional finance, including post-quantum Ethereum, the Strawmap, native issuance, tokenisation, settlement, custody and collateral.",
-      "startTime": "2027-03-01",
-      "endTime": "2027-03-03",
-      "location": "Abu Dhabi, UAE 🇦🇪",
-      "city": "Abu Dhabi",
-      "country": "UAE 🇦🇪",
-      "organizer": null,
-      "tags": [
-        "Conference",
-        "Ethereum/EVM"
-      ],
-      "topics": [],
-      "website": "https://ethereuminstitutional.org/forum/request/abu-dhabi-2027",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -37954,6 +37959,27 @@
       "imageUrl": null,
       "seriesSlug": "StockholmFintechWeek2027",
       "seriesName": "Stockholm Fintech Week"
+    },
+    {
+      "id": "recnrwJVfK3c7tPEc",
+      "kind": "main",
+      "name": "Ethereum Institutional Forum: Abu Dhabi",
+      "description": "Ethereum’s technical roadmap and its role in institutional finance, including post-quantum Ethereum, the Strawmap, native issuance, tokenisation, settlement, custody and collateral.",
+      "startTime": "2027-03-18",
+      "endTime": "2027-03-18",
+      "location": "Abu Dhabi, UAE 🇦🇪",
+      "city": "Abu Dhabi",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Ethereum/EVM"
+      ],
+      "topics": [],
+      "website": "https://ethereuminstitutional.org/forum/request/abu-dhabi-2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "reczxGHSTBmSTHvya",
@@ -40834,6 +40860,27 @@
       "seriesName": ""
     },
     {
+      "id": "recLH1CPRCCvbec4a",
+      "kind": "main",
+      "name": "Ethereum Institutional Forum: New York",
+      "description": "Exploring the key themes shaping institutional finance on Ethereum, from tokenization and liquidity to privacy, compliance, technology risk and the Ethereum roadmap.",
+      "startTime": "2027-05-25",
+      "endTime": "2027-05-25",
+      "location": "New York, USA 🇺🇸",
+      "city": "New York",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Ethereum/EVM"
+      ],
+      "topics": [],
+      "website": "https://ethereuminstitutional.org/forum/request/abu-dhabi-2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recSnr76TBcV1iA7I",
       "kind": "main",
       "name": "Nordic Blockchain Conference",
@@ -41207,8 +41254,8 @@
       "topics": [],
       "website": "https://events.apexinvest.io/apex-invest-new-york-2027",
       "imageUrl": "https://www.apexgroup.com/media/1pfpo4lt/apex-invest-events-homepage.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "TOKEN2049NYCEvents2027",
+      "seriesName": "TOKEN2049 NYC Events"
     },
     {
       "id": "recb98hBIvxVZATOG",
@@ -43445,8 +43492,8 @@
       "topics": [],
       "website": "https://tech.cornell.edu/frontiers-of-ai-summit",
       "imageUrl": null,
-      "seriesSlug": "AIEvents",
-      "seriesName": "AI Events"
+      "seriesSlug": "UNBlockchainWeek2027",
+      "seriesName": "UN Blockchain Week"
     },
     {
       "id": "recJMV0wugfij8b4M",
@@ -44911,8 +44958,8 @@
       "topics": [],
       "website": "https://www.switchsg.org/",
       "imageUrl": "https://isomer-user-content.by.gov.sg/306/dab84849-2be0-4a37-9d18-53ffe9701b6b/switch_highlight_1.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "SGFintechFest2027",
+      "seriesName": "SG Fintech Fest"
     },
     {
       "id": "recn58KUZt5EJebFC",
@@ -45408,8 +45455,8 @@
       ],
       "website": "https://slush.org/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "SlushSideEvents2027",
+      "seriesName": "Slush Side Events"
     },
     {
       "id": "recoEiMvFELzxNcb3",
