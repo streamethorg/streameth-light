@@ -50,8 +50,12 @@ function speakerPageTitle(name: string, talkTitles: string[], venues: string[], 
     }
   }
   const talks = talkTitles.length === 1 ? "talk" : "talks";
-  if (venues.length > 0) {
-    const t = `${name}: ${talkTitles.length} ${talks} at ${joinNames(venues, 2)}`;
+  // Two venues, else one: a long first venue ("Ethereum Cypherpunk Congress")
+  // shouldn't drop the title to the generic line (/speakers/nicolas-bacca:
+  // "7 Ethereum conference talks — StreamETH", position 9.4, 0 clicks).
+  for (const max of [2, 1]) {
+    if (venues.length === 0) break;
+    const t = `${name}: ${talkTitles.length} ${talks} at ${joinNames(venues, max)}`;
     if (t.length <= TITLE_MAX) return t;
   }
   return `${name}: ${talkTitles.length} Ethereum conference ${talks} — StreamETH`;
