@@ -113,14 +113,15 @@ async function ownReporter(
   return reporter;
 }
 
-/** Event keys are season event keys ("mira:<id>"), optionally a day of one
- * ("mira:<id>:day-2"). */
+/** Event keys are any event with a page: calendar events ("mira:<id>") and
+ * archive events ("youtube:<channel>/<event>", "streameth:<id>"), optionally
+ * a day of one ("mira:<id>:day-2"). */
 function invalidEventKeys(keys: string[]): string[] {
   return keys.filter((key) => {
-    const m = key.match(/^(mira:[A-Za-z0-9]+)(?::day-(\d+))?$/);
+    const m = key.match(/^((?:mira|streameth|youtube):[^:\s]+)(?::day-(\d+))?$/);
     if (!m) return true;
     const event = getSeasonEvent(m[1]);
-    if (!event) return true;
+    if (!event?.href) return true;
     return m[2] !== undefined && (Number(m[2]) < 1 || Number(m[2]) > eventDayCount(event));
   });
 }
@@ -163,7 +164,9 @@ const STORY_FIELDS = {
     .array(z.string())
     .min(1)
     .max(10)
-    .describe('Events this covers, from list_season_events (e.g. "mira:rec123"); day reports add "mira:rec123:day-2"'),
+    .describe(
+      'Events this covers: keys from list_season_events (e.g. "mira:rec123") or an archive event\'s key (e.g. "youtube:ethereum-cypherpunk-congress/ethereum-cypherpunk-congress-3"); day reports add the day, e.g. "mira:rec123:day-2"'
+    ),
   topic: z.string().max(80).optional().describe("Threads only: the topic"),
 };
 
@@ -380,7 +383,9 @@ const handler = createMcpHandler(
         description:
           "An event's recordings so far (talks, clips, shorts, streams), newest first, with which have transcripts. Use these video ids as story sources.",
         inputSchema: z.object({
-          eventKey: z.string().describe('From list_season_events, e.g. "mira:rec123"'),
+          eventKey: z
+            .string()
+            .describe('From list_season_events (e.g. "mira:rec123"), or an archive event\'s key (e.g. "youtube:<channel>/<event>")'),
           limit: z.number().int().min(1).max(200).optional().describe("Max videos (default 100)"),
         }),
         annotations: READ_ONLY,
@@ -515,7 +520,9 @@ const handler = createMcpHandler(
           "Share a link in an event's feed under one of your reporter bylines: a YouTube video or Short, an X post, a Vimeo or TikTok video, a Spotify or SoundCloud item (these play in the feed), or any other https page (shown as a link card). Nothing is copied; the original is embedded and credited. Live immediately. Get event keys from list_season_events.",
         inputSchema: z.object({
           reporterSlug: z.string().describe("From list_my_reporters"),
-          eventKey: z.string().describe("From list_season_events, e.g. mira:123"),
+          eventKey: z
+            .string()
+            .describe("From list_season_events (e.g. mira:123), or an archive event's key (e.g. youtube:<channel>/<event>)"),
           url: z.string().describe("The link to share"),
           note: z.string().max(280).optional().describe("One line on why it matters, shown with it"),
         }),

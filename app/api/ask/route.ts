@@ -36,10 +36,10 @@ export async function POST(request: Request) {
     // Optional: scope the question to one talk (the watch page's panel)…
     if (typeof body.videoId === "string" && /^[\w-]{1,64}$/.test(body.videoId)) videoId = body.videoId;
     // …or to one event (the event page's panel): calendar events
-    // ("mira:…") and archive events ("streameth:…", "youtube:<channel>:<group>").
+    // ("mira:…") and archive events ("streameth:…", "youtube:<channel>/<group>").
     if (
       typeof body.eventKey === "string" &&
-      /^(mira:[A-Za-z0-9]{1,40}|streameth:[A-Za-z0-9]{1,40}|youtube:[a-z0-9_-]{1,80}:[a-z0-9-]{1,160})$/.test(body.eventKey)
+      /^(mira:[A-Za-z0-9]{1,40}|streameth:[A-Za-z0-9]{1,40}|youtube:[A-Za-z0-9_.-]{1,80}\/[A-Za-z0-9_.-]{1,160})$/.test(body.eventKey)
     ) {
       eventKey = body.eventKey;
     }
