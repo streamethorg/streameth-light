@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-12-23",
+  "importedAt": "2026-12-24",
   "seriesCount": 280,
-  "eventCount": 2045,
+  "eventCount": 2046,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -35175,7 +35175,7 @@
     {
       "id": "recB1XOkWCtblxbSb",
       "kind": "main",
-      "name": "CfC st. Mortiz",
+      "name": "CfC st. Moritz",
       "description": "A highly curated digital assets and blockchain conference for investors and decision-makers, set in the breathtaking scenery of the Swiss Alps.",
       "startTime": "2027-01-13",
       "endTime": "2027-01-15",
@@ -35200,7 +35200,7 @@
     {
       "id": "recylR9e7aUPlnmis",
       "kind": "main",
-      "name": "Industry Days",
+      "name": "CfC Industry Days",
       "description": "From foundation to frontier technology, with the people shaping the industry.",
       "startTime": "2027-01-14",
       "endTime": "2027-01-16",
@@ -41022,6 +41022,28 @@
       "seriesName": ""
     },
     {
+      "id": "recgaSPG5h0wmNGCP",
+      "kind": "main",
+      "name": "Apex Foundation Digital Assets Charity Ball",
+      "description": "Join leaders and changemakers from across the financial services industry for an evening of connection, generosity, and purpose.\n\nOver the past four years we have donated over $2.6 million to charities that are protecting our planet and driving a more equal and inclusive future for all.",
+      "startTime": "2027-05-27",
+      "endTime": "2027-05-27",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "Apex Investments",
+      "tags": [
+        "Other"
+      ],
+      "topics": [
+        "Other"
+      ],
+      "website": "https://www.apexfoundation.org/events/",
+      "imageUrl": null,
+      "seriesSlug": "SuperAIEvents2027",
+      "seriesName": "SuperAI Events"
+    },
+    {
       "id": "recPNmTM3MGZycbn2",
       "kind": "main",
       "name": "ETHPrague",
@@ -43625,7 +43647,7 @@
         "Other"
       ],
       "topics": [],
-      "website": "https://www.apexgroup.com/apex-invest/apex-invest-events/",
+      "website": "https://events.apexinvest.io/apex-invest-london-2027",
       "imageUrl": "https://www.apexgroup.com/media/1pfpo4lt/apex-invest-events-homepage.jpg",
       "seriesSlug": "",
       "seriesName": ""
