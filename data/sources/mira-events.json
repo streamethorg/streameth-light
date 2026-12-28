@@ -1,8 +1,8 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-28",
-  "seriesCount": 280,
-  "eventCount": 2046,
+  "seriesCount": 281,
+  "eventCount": 2067,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -1479,6 +1479,11 @@
       "id": "recoxhYg8AdQZK2Y4",
       "title": "Slush Side Events",
       "slug": "SlushSideEvents2027"
+    },
+    {
+      "id": "recStbaCTVbzPKgIK",
+      "title": "Helsinki Blockchain Week",
+      "slug": "HelsinkiBlockchainWeek2027"
     }
   ],
   "events": [
@@ -36602,9 +36607,29 @@
       "seriesName": ""
     },
     {
+      "id": "recuey7ZBl4uWgco2",
+      "kind": "main",
+      "name": "FSA Knowledge Network",
+      "description": "Join us at the FSA Knowledge Network 2027, the Financial Supervisors Academy’s flagship conference bringing together regulators, policymakers, academics and industry practitioners to exchange knowledge, strengthen collaboration and explore the forces shaping the future of financial supervision.\n",
+      "startTime": "2027-02-17",
+      "endTime": "2027-02-17",
+      "location": "Valetta, Malta 🇲🇹",
+      "city": "Valetta",
+      "country": "Malta 🇲🇹",
+      "organizer": "Malta Financial Services Authority (MFSA)",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.mfsa.mt/course/conference-fsa-knowledge-network-2027/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recKXRHu0QyqwpSCq",
       "kind": "main",
-      "name": "Blockstories Horizon 2027: Madrid Summit 🇪🇸",
+      "name": "Blockstories Horizon: Madrid Summit",
       "description": "Blockstories Horizon: Madrid Summit – 18 February 2027Invitation-only. Venue to be announced.Horizon Summits are unlike most other conferences:You can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.Madrid SummitThe Madrid Summit brings together around 120 senior leaders responsible for digital asset strategies and products at banks, asset managers and market infrastructures. In a series of seven-minute keynotes, the companies closest to the market share the trends financial institutions need to prepare for over the next 12 to 18 months. Keynote partners, co-host and venue will be announced in the coming weeks.Themes we'll coverProgramWho should attendSenior leaders responsible for digital asset strategy, products or infrastructure at a financial institution. If you received a personal invitation, please register as an invited guest. Everyone else ...",
       "startTime": "2027-02-18",
       "endTime": "2027-02-18",
@@ -36929,6 +36954,27 @@
       ],
       "website": "https://lu.ma/9zo8hpqo",
       "imageUrl": "https://images.lumacdn.com/event-covers/w5/25df0cfa-ad47-4983-a541-115e1ce5fa43",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recIKgo3L7Nh7foUF",
+      "kind": "main",
+      "name": "BLINC Live!",
+      "description": "RSVP ",
+      "startTime": "2027-02-25",
+      "endTime": "2027-02-25",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "BCB Group",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://lu.ma/k7disvkm",
+      "imageUrl": "https://images.lumacdn.com/event-covers/wi/493001a7-af31-4592-9e56-82dbabd1a3e2.png",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -37439,31 +37485,6 @@
       "seriesName": ""
     },
     {
-      "id": "recNdnl0rQDnzdrbx",
-      "kind": "main",
-      "name": "Houston Family Office Conference",
-      "description": "we will address the most pressing topics on the minds of our community, from financial market outlooks to investments in real estate, technology, and alternatives. From estate planning and preparing the next generation, to women’s entrepreneurship and family business dynamics. From philanthropy and impact investing to art, legacy, and even the complexities of marrying into, or out of, wealth.",
-      "startTime": "2027-03-08",
-      "endTime": "2027-03-08",
-      "location": "Houston, USA 🇺🇸",
-      "city": "Houston",
-      "country": "USA 🇺🇸",
-      "organizer": "DCfinance",
-      "tags": [
-        "Conference",
-        "Multichain"
-      ],
-      "topics": [
-        "TradFi",
-        "Institutional",
-        "Markets"
-      ],
-      "website": "https://houston-wealth.com/",
-      "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
-    },
-    {
       "id": "recLvGCmLxvjRQUQa",
       "kind": "main",
       "name": "MERGE Buenos Aires",
@@ -37959,6 +37980,26 @@
       "imageUrl": null,
       "seriesSlug": "StockholmFintechWeek2027",
       "seriesName": "Stockholm Fintech Week"
+    },
+    {
+      "id": "recGzvqTwQGP2twp5",
+      "kind": "main",
+      "name": "TechChill",
+      "description": "TechChill, one of the largest Baltic Tech events, is taking place in March 2027 bringing international, local investors, founders and ecosystem players for 2 days in Riga.",
+      "startTime": "2027-03-17",
+      "endTime": "2027-03-18",
+      "location": "Riga, Latvia 🇱🇻",
+      "city": "Riga",
+      "country": "Latvia 🇱🇻",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.techchill.co/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recnrwJVfK3c7tPEc",
@@ -38716,6 +38757,27 @@
       "seriesName": "NY Fintech Week"
     },
     {
+      "id": "reciI5QUsLpPBqCVw",
+      "kind": "main",
+      "name": "CAL2027",
+      "description": "CAL 2027: Living in Hybrid Finance",
+      "startTime": "2027-04-05",
+      "endTime": "2027-04-06",
+      "location": "Milan, Italy 🇮🇹",
+      "city": "Milan",
+      "country": "Italy 🇮🇹",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://cryptoassetlab.unimib.it/cal-2027/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rec5vOh6OOl6DgfXC",
       "kind": "main",
       "name": "DC Blockchain Summit",
@@ -38854,6 +38916,31 @@
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "rec5b1ZfGuVyajkRN",
+      "kind": "main",
+      "name": "Crypto Assets Conference",
+      "description": "The Crypto Assets Conference connects Europe’s financial community — bringing together finance experts and technology enthusiasts to explore how digital assets are reshaping the financial system. With leading voices from academia, business, and regulation, the conference offers valuable insights into blockchain and digital assets, combining academic depth with practical expertise.",
+      "startTime": "2027-04-07",
+      "endTime": "2027-04-07",
+      "location": "Frankfurt, Germany 🇩🇪",
+      "city": "Frankfurt",
+      "country": "Germany 🇩🇪",
+      "organizer": "frankfurtschooloffinancemanagement",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "DeFi",
+        "TradFi",
+        "RWA"
+      ],
+      "website": "https://crypto-assets-conference.de/",
+      "imageUrl": null,
+      "seriesSlug": "FrankfurtBlockchainWeek2027",
+      "seriesName": "Frankfurt Blockchain Week"
     },
     {
       "id": "recBn93rkz2DlGlkm",
@@ -39225,6 +39312,28 @@
       "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/66/729b26d0-989b-407b-b001-be79027b18b6.png",
       "seriesSlug": "NYFintechWeek2027",
       "seriesName": "NY Fintech Week"
+    },
+    {
+      "id": "rectFhSNjVIXxwZal",
+      "kind": "main",
+      "name": "Norway Fintech Week",
+      "description": "Norway Fintech Festival connects fintechs and financial players from Norway, the Nordics, and beyond to a 3-day conference in Bergen - a city known for its bustling financial industry, lively cultural scene and beautiful mountainscapes.",
+      "startTime": "2027-04-13",
+      "endTime": "2027-04-15",
+      "location": "Bergen, Norway 🇳🇴",
+      "city": "Bergen",
+      "country": "Norway 🇳🇴",
+      "organizer": "NCEFinanceInnovation",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://www.norwayfintechfestival.no/2027",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recHg38HueN9FxGg0",
@@ -39763,6 +39872,28 @@
       "seriesName": "UK FinTech Week"
     },
     {
+      "id": "recIeEJ3dDySYJkT9",
+      "kind": "main",
+      "name": "Nordic Institutional Investor Forum",
+      "description": "The programme will include conversations on the key trends and developments shaping the investment landscape, including the evolving role of alternative strategies in institutional portfolios and the changing economic and geopolitical outlook.",
+      "startTime": "2027-04-21",
+      "endTime": "2027-04-21",
+      "location": "Helsinki, Finland 🇫🇮 ",
+      "city": "Helsinki",
+      "country": "Finland 🇫🇮 ",
+      "organizer": "sbai",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "Institutional"
+      ],
+      "website": "https://www.sbai.org/events/2027-nordic-institutional-investor-forum.html",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recWe7VeFKkfkYaUw",
       "kind": "main",
       "name": "RWA SUMMIT DUBAI",
@@ -39858,6 +39989,26 @@
       "imageUrl": null,
       "seriesSlug": "Money2020Asia2027",
       "seriesName": "Money20/20 Asia"
+    },
+    {
+      "id": "recsSR3x0nWcP39oo",
+      "kind": "main",
+      "name": "Global Alts Europe",
+      "description": "Three days of exclusive LP-GP meetings, world-class speakers, and unparalleled networking at the intersection of capital and opportunity.",
+      "startTime": "2027-04-27",
+      "endTime": "2027-04-29",
+      "location": "Paris, France 🇫🇷",
+      "city": "Paris",
+      "country": "France 🇫🇷",
+      "organizer": null,
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://iconnections.io/global-alts-europe/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recmaOJWz6fdL8Blq",
@@ -40238,6 +40389,28 @@
       "seriesName": ""
     },
     {
+      "id": "recPWeoshVvwnttoO",
+      "kind": "main",
+      "name": "Baltic Fintech Days",
+      "description": "The Baltics lead the world in unicorns per capita, and in 2027 the whole region meets in Tallinn. Baltic Fintech Days puts you in the room with the founders, banks, regulators and investors from Estonia, Latvia and Lithuania who are building what comes next.",
+      "startTime": "2027-05-11",
+      "endTime": "2027-05-12",
+      "location": "Tallinn, Estonia 🇪🇪",
+      "city": "Tallinn",
+      "country": "Estonia 🇪🇪",
+      "organizer": "BalticFintechDays",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://balticfintechdays.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recWoufgEYYvYukja",
       "kind": "main",
       "name": "Digital Assets Summit",
@@ -40332,6 +40505,48 @@
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
+    },
+    {
+      "id": "reca3MC0PviaO2C4O",
+      "kind": "main",
+      "name": "Nordic Fintech Summit",
+      "description": "WHERE THE LEADERS of FINANCE AND TECHNOLOGY MEET",
+      "startTime": "2027-05-13",
+      "endTime": "2027-05-13",
+      "location": "Helsinki, Finland 🇫🇮 ",
+      "city": "Helsinki",
+      "country": "Finland 🇫🇮 ",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://nordicfintechsummit.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recCbWof8qBCeRZCe",
+      "kind": "main",
+      "name": "Edge City NY",
+      "description": "Suggested by Signal: First East Coast Edge City popup village (month-long gathering of founders, scientists and builders); early-bird from $2,100. Not yet in calendar. · Companies: Zee Prime",
+      "startTime": "2027-05-14",
+      "endTime": "2027-06-13",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Coliving",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://www.edgecity.live",
+      "imageUrl": null,
+      "seriesSlug": "NYCMayEvents2027",
+      "seriesName": "NYC May Events"
     },
     {
       "id": "reclm8y4hYowAohbO",
@@ -40877,8 +41092,8 @@
       "topics": [],
       "website": "https://ethereuminstitutional.org/forum/request/abu-dhabi-2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "NYCMayEvents2027",
+      "seriesName": "NYC May Events"
     },
     {
       "id": "recSnr76TBcV1iA7I",
@@ -41087,6 +41302,26 @@
       "imageUrl": null,
       "seriesSlug": "DutchBlockchainWeek2027",
       "seriesName": "Dutch Blockchain Week"
+    },
+    {
+      "id": "recKkzDMtRRdDM6TF",
+      "kind": "main",
+      "name": "Latitude59",
+      "description": "Where the boldest minds in tech connect to build a better world.",
+      "startTime": "2027-05-29",
+      "endTime": "2027-05-31",
+      "location": "Tallinn, Estonia 🇪🇪",
+      "city": "Tallinn",
+      "country": "Estonia 🇪🇪",
+      "organizer": "Latitude59",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://latitude59.ee/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recS8sxxU5ijggmUY",
@@ -41585,6 +41820,26 @@
         "AI"
       ],
       "website": "https://informaconnect.com/edge/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recCQfpYZFyNvojjG",
+      "kind": "main",
+      "name": "Nordics Investors Forum",
+      "description": "The Nordics Investors Forum is the leading conference for family offices, high net worth wealth managers, private banks, pension funds, insurance companies and foundations and family offices from Norway, Finland, Sweden, Denmark and Iceland. The forum’s content was developed to facilitate the dissemination of actionable investor content, coupled with supporting the continued development of the private wealth and institutional investment industry in the Nordic Region.",
+      "startTime": "2027-06-08",
+      "endTime": "2027-06-08",
+      "location": "Oslo, Norway 🇳🇴",
+      "city": "Oslo",
+      "country": "Norway 🇳🇴",
+      "organizer": "MarketsGrp",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.marketsgroup.org/forums/nordics-investors-forum",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -42099,6 +42354,26 @@
         "TradFi"
       ],
       "website": "https://fintechsummit.co.za/event/fintech-summit-africa-2027/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recr6Po1t8EZOZqvJ",
+      "kind": "main",
+      "name": "Digital Innovation Summit",
+      "description": "The Digital Innovation Summit returns on 24 June 2027, bringing together senior leaders, policymakers, and innovators shaping the future of financial services.\n\nThe 2027 agenda is currently in development and will be announced soon.",
+      "startTime": "2027-06-24",
+      "endTime": "2027-06-24",
+      "location": "London, UK 🇬🇧",
+      "city": "London",
+      "country": "UK 🇬🇧",
+      "organizer": "Money",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.ukfinance.org.uk/events-training/digital-innovation-summit-2027",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -43157,6 +43432,52 @@
       "seriesName": "AIBC Americas 2027"
     },
     {
+      "id": "receEP0uy3wQBdHgV",
+      "kind": "main",
+      "name": "Helsinki Blockchain Week",
+      "description": "The Nordics' meeting point for Web3, builders and capital.",
+      "startTime": "2027-09-08",
+      "endTime": "2027-09-09",
+      "location": "Helsinki, Finland 🇫🇮 ",
+      "city": "Helsinki",
+      "country": "Finland 🇫🇮 ",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://helsinkiblockchainweek.io/",
+      "imageUrl": null,
+      "seriesSlug": "HelsinkiBlockchainWeek2027",
+      "seriesName": "Helsinki Blockchain Week"
+    },
+    {
+      "id": "recup6tPb3xHp6Ml0",
+      "kind": "main",
+      "name": "Digital Assets & Tokenisation Forum",
+      "description": "The future of finance is moving from concept to reality. Digital assets are entering institutional conversations, tokenisation is challenging established market processes, and new forms of money are creating opportunities to rethink how value moves, settles and is safeguarded.",
+      "startTime": "2027-09-09",
+      "endTime": "2027-09-09",
+      "location": "San Giljan, Malta 🇲🇹",
+      "city": "San Giljan",
+      "country": "Malta 🇲🇹",
+      "organizer": "QUBE Events",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "RWA",
+        "TradFi",
+        "Institutional"
+      ],
+      "website": "https://www.qubevents.com/digital-assets-tokenisation-malta",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recaNCU5Fx2A20ibU",
       "kind": "main",
       "name": "BTCHEL",
@@ -43178,8 +43499,8 @@
       ],
       "website": "https://btchel.com/event/btchel-2027/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "HelsinkiBlockchainWeek2027",
+      "seriesName": "Helsinki Blockchain Week"
     },
     {
       "id": "recPCgHaz4h9O3Cf2",
@@ -43585,6 +43906,31 @@
       "seriesName": ""
     },
     {
+      "id": "recNdnl0rQDnzdrbx",
+      "kind": "main",
+      "name": "Houston Family Office Conference",
+      "description": "we will address the most pressing topics on the minds of our community, from financial market outlooks to investments in real estate, technology, and alternatives. From estate planning and preparing the next generation, to women’s entrepreneurship and family business dynamics. From philanthropy and impact investing to art, legacy, and even the complexities of marrying into, or out of, wealth.",
+      "startTime": "2027-09-21",
+      "endTime": "2027-09-21",
+      "location": "Houston, USA 🇺🇸",
+      "city": "Houston",
+      "country": "USA 🇺🇸",
+      "organizer": "DCfinance",
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "Markets"
+      ],
+      "website": "https://houston-wealth.com/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "reckhO9tfIrgnOqyZ",
       "kind": "main",
       "name": "The Singapore Private Wealth & Investment Forum",
@@ -43886,6 +44232,31 @@
       ],
       "website": "https://register.institutionalinvestor.com/european-family-office-symposium",
       "imageUrl": "https://register.institutionalinvestor.com/sites/iie/files/styles/social_share/public/2026-10/II%20SFO%20GVA%202025-0476.jpg?itok=0BiY909N",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
+      "id": "recKaEIT6W1CYmZ5u",
+      "kind": "main",
+      "name": "Blockstories Horizon: Frankfurt Summit",
+      "description": "Blockstories Horizon: Frankfurt Summit – 30 September 2027Invitation-only. Venue to be announced.Horizon Summits are unlike most other conferences:You can think of Horizon as a strategy offsite for the industry. Our mission is to help digital asset teams see what is coming, make better strategic decisions and build the network to execute.Frankfurt SummitThe Frankfurt Summit brings together around 120 senior leaders responsible for digital asset strategies and products at banks, asset managers and market infrastructures. In a series of seven-minute keynotes, the companies closest to the market share the trends financial institutions need to prepare for over the next 12 to 18 months. Keynote partners, co-host and venue will be announced in the coming weeks.Themes we'll coverProgramWho should attendSenior leaders responsible for digital asset strategy, products or infrastructure at a financial institution. If you received a personal invitation, please register as an invited guest. Ever...",
+      "startTime": "2027-09-30",
+      "endTime": "2027-09-30",
+      "location": "Frankfurt am Main, Germany 🇩🇪",
+      "city": "Frankfurt am Main",
+      "country": "Germany 🇩🇪",
+      "organizer": "Blockstories, Maximilian Vargas",
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [
+        "Institutional",
+        "Markets",
+        "RWA"
+      ],
+      "website": "https://lu.ma/blocks-2d8d",
+      "imageUrl": "https://images.lumacdn.com/api-uploads/uq/3171962a-ded8-45c9-8f87-6543685b26af.png",
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -44311,6 +44682,26 @@
       "imageUrl": null,
       "seriesSlug": "TOKEN2049SGEvents2027",
       "seriesName": "TOKEN2049 SG Events"
+    },
+    {
+      "id": "recctV3c1O9rM1CFt",
+      "kind": "main",
+      "name": "Malta Finance Week",
+      "description": "The inaugural Malta Finance Week will take place from 13 - 15 October 2027. It will bring together regulators, industry leaders, policymakers, investors, academics and international stakeholders for a week of high-level panels, networking and thought leadership focused on the future of finance.",
+      "startTime": "2027-10-13",
+      "endTime": "2027-10-15",
+      "location": "Ir-Rabat, Malta 🇲🇹",
+      "city": "Ir-Rabat",
+      "country": "Malta 🇲🇹",
+      "organizer": "Malta Financial Services Authority (MFSA)",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.mfsa.mt/news-item/mfsa-and-financemalta-launch-malta-finance-week-2027/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recj05hU6IjNzVArr",
@@ -44848,6 +45239,30 @@
       "seriesName": ""
     },
     {
+      "id": "rec5ZKhxQ9OmpecYK",
+      "kind": "main",
+      "name": "MoneyLIVE Nordic Banking",
+      "description": "The leading Nordic and Baltic banking and payments event",
+      "startTime": "2027-10-26",
+      "endTime": "2027-10-27",
+      "location": "København, Denmark 🇩🇰",
+      "city": "København",
+      "country": "Denmark 🇩🇰",
+      "organizer": "MoneyLIVE Event",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "Infrastructure",
+        "Other"
+      ],
+      "website": "https://moneylive-insights.com/events/nordic-banking/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recRDxlxQFBGFY3GG",
       "kind": "main",
       "name": "Tel Aviv Family Office & High Net Worth Conference",
@@ -45008,6 +45423,27 @@
       "seriesName": "FTT Fintech Events"
     },
     {
+      "id": "recV561JY6jSGNsWQ",
+      "kind": "main",
+      "name": "Bluechip27",
+      "description": "The Crypto Safety Conference",
+      "startTime": "2027-11-03",
+      "endTime": "2027-11-04",
+      "location": "Vienna, Austria 🇦🇹",
+      "city": "Vienna",
+      "country": "Austria 🇦🇹",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://conference.bluechip.org/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recawvoJLUfbSr33a",
       "kind": "main",
       "name": "Private Wealth Middle East Forum",
@@ -45055,6 +45491,29 @@
       "imageUrl": null,
       "seriesSlug": "DevconSideEvents2027",
       "seriesName": "Devcon Side Events"
+    },
+    {
+      "id": "recBX5XLjZTSLaqM5",
+      "kind": "main",
+      "name": "Bitcoin Amsterdam",
+      "description": "Bitcoin Amsterdam x treasury\nA new, ambitious chapter for Bitcoin in Europe has begun. Treasury has acquired Bitcoin Amsterdam with the mission to further build out the most important platform for Bitcoin education and adoption on the continent. This strategic move marks a significant milestone in the professionalization of the European Bitcoin industry.\n\nBelow you will find the official press release with all the details about this development.",
+      "startTime": "2027-11-05",
+      "endTime": "2027-11-06",
+      "location": "Amsterdam, Netherlands 🇳🇱",
+      "city": "Amsterdam",
+      "country": "Netherlands 🇳🇱",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Bitcoin"
+      ],
+      "topics": [
+        "DeFi"
+      ],
+      "website": "https://www.bitcoin.amsterdam/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recUTamVKvex1M09s",
