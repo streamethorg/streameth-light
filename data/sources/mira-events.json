@@ -2,7 +2,7 @@
   "source": "miragather.com (formerly cryptonomads.org)",
   "importedAt": "2026-12-29",
   "seriesCount": 281,
-  "eventCount": 2067,
+  "eventCount": 2086,
   "series": [
     {
       "id": "recrKcQhdyNUjYxTJ",
@@ -35112,6 +35112,27 @@
       "seriesName": "CES Side Events"
     },
     {
+      "id": "recFTCDUFzTJLXqx0",
+      "kind": "main",
+      "name": "Columbia CryptoEconomics Workshop",
+      "description": "Eventbrite - AI in Business Initiative at CBS presents Columbia CryptoEconomics (CCE) Workshop - Wednesday, January 6, 2027 at Columbia Business School, David Geffen Hall, New York, NY. Find event and ticket information.",
+      "startTime": "2027-01-06",
+      "endTime": "2027-01-07",
+      "location": "New York, USA 🇺🇸",
+      "city": "New York",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://www.eventbrite.com/e/columbia-cryptoeconomics-cce-workshop-tickets-2004587022747",
+      "imageUrl": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199511881%252F1364734694713%252F1%252Foriginal.20261209-214757%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Df906e678a64d9eed9b14da71b5075a45&w=940&q=75",
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "rectoD2AkQrsXrfte",
       "kind": "main",
       "name": "PEER Summit",
@@ -35133,8 +35154,8 @@
       ],
       "website": "https://www.peersummit.co/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recnsB3QXWRfEt5TX",
@@ -35153,6 +35174,27 @@
       "topics": [],
       "website": "https://defy.daocommunity.in/",
       "imageUrl": "https://defy27.vercel.app/og.png",
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
+      "id": "rec3uMvqkFeBuJ3dR",
+      "kind": "main",
+      "name": "BLOCKCHAIN 360",
+      "description": "A multichain blockchain conference held in Dubai.",
+      "startTime": "2027-01-09",
+      "endTime": "2027-01-09",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://blockchain360.ae",
+      "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -35174,8 +35216,31 @@
       "topics": [],
       "website": "https://ic3research.org/ic3-winter-retreat-2027/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
+      "id": "recufZVvhjkp0KGtn",
+      "kind": "main",
+      "name": "Digital Assets & Finance Executive Dinner",
+      "description": "Suggested by Signal: Invite-only exec dinner in Midtown by KPMG U.S. Digital Assets practice and NYU Blockchain Society; 21 approved of 50 spots; relevant to PAP (PE4KS NYC) prospects · Companies: KPMG, NYU Blockchain Society",
+      "startTime": "2027-01-12",
+      "endTime": "2027-01-12",
+      "location": "New York, USA 🇺🇸",
+      "city": "New York",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Multichain"
+      ],
+      "topics": [
+        "Institutional"
+      ],
+      "website": "https://luma.com/fbvffflb",
+      "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recB1XOkWCtblxbSb",
@@ -35429,8 +35494,8 @@
       ],
       "website": "https://www.uncorrelatedalts.com/miami27-home",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recwJAPmRK5Y32KEY",
@@ -35502,6 +35567,28 @@
       "seriesName": "BlockDown Events"
     },
     {
+      "id": "rec6vjW6UtIsa8H7n",
+      "kind": "main",
+      "name": "Middle East Banking AI & Analytics Summit",
+      "description": "Artificial Intelligence (AI) conference in Riyadh, Saudi Arabia",
+      "startTime": "2027-01-20",
+      "endTime": "2027-01-20",
+      "location": "Riyadh, Saudi Arabia 🇸🇦",
+      "city": "Riyadh",
+      "country": "Saudi Arabia 🇸🇦",
+      "organizer": null,
+      "tags": [
+        "Other"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://mebankingai.com/sa/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recuRkf4ZzyjOjZRf",
       "kind": "main",
       "name": "Monterrey Private Markets Meeting",
@@ -35523,8 +35610,8 @@
       ],
       "website": "https://www.carmocompanies.com/monterrey-private-markets-meeting",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec8yWvojqRwfDJWp",
@@ -35567,6 +35654,30 @@
         "Institutional"
       ],
       "website": "https://davoscatalyst.com/davos-january-2027",
+      "imageUrl": null,
+      "seriesSlug": "SwitzerlandJanEvents2027",
+      "seriesName": "Switzerland Jan Events"
+    },
+    {
+      "id": "recd8DbGzRg1HXCuA",
+      "kind": "main",
+      "name": "Brasil Economic Forum",
+      "description": "On Friday, 22 January 2027, the last day of WEF Davos week, LIDE Switzerland brings together CEOs, investors, founders and senior public figures from Brasil, Switzerland and Europe for one day in Zurich. The theme is what the EFTA–Mercosur agreement means in practice, and where the opportunities lie.",
+      "startTime": "2027-01-22",
+      "endTime": "2027-01-22",
+      "location": "Zurich, Switzerland 🇨🇭",
+      "city": "Zurich",
+      "country": "Switzerland 🇨🇭",
+      "organizer": "lidesuica",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "Institutional",
+        "Markets"
+      ],
+      "website": "https://events.lideswitzerland.ch/en/e/brazil-economic-forum-efta-mercosur-fta",
       "imageUrl": null,
       "seriesSlug": "SwitzerlandJanEvents2027",
       "seriesName": "Switzerland Jan Events"
@@ -35638,8 +35749,8 @@
       ],
       "website": "https://www.processexcellencenetwork.com/events-business-transformation-world-summit",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recFF6a7AhPklLMnI",
@@ -35759,8 +35870,8 @@
       ],
       "website": "https://thebankingscene.com/events/tbsconflux/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recshxBahiYh2iIYW",
@@ -35808,6 +35919,28 @@
       "imageUrl": "https://static.wixstatic.com/media/ec1f5b_fce30c8336084908addd72cdd18871e6%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/ec1f5b_fce30c8336084908addd72cdd18871e6%7Emv2.jpg",
       "seriesSlug": "BlockDownEvents2027",
       "seriesName": "BlockDown Events"
+    },
+    {
+      "id": "recfaFwd1q4IbBe8r",
+      "kind": "main",
+      "name": "Leadership Experience Finance Summit",
+      "description": "Suggested by Signal: Leadership Experience Finance Summit at the NYSE. PAP NYC (finance audience) · Companies: Leadership Experience",
+      "startTime": "2027-01-27",
+      "endTime": "2027-01-27",
+      "location": "New York, USA 🇺🇸",
+      "city": "New York",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other"
+      ],
+      "topics": [
+        "Markets"
+      ],
+      "website": "https://luma.com/j0h33hu2",
+      "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recDDtJanqwE11NaW",
@@ -35995,8 +36128,8 @@
       ],
       "website": "https://fundfinanceassociation.com/events/americas/02-01-27-global-symposium/#about",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recsET3lYqEs4UIt0",
@@ -36062,8 +36195,8 @@
       ],
       "website": "https://www.ipem-market.com/ipem-wealth/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec92YMqgloR1rUwN",
@@ -36083,8 +36216,31 @@
       "topics": [],
       "website": "https://www.fia.org/fia/events/fia-forums-brussels-2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
+      "id": "recYACeBtrKB21zwm",
+      "kind": "main",
+      "name": "Solana Accelerate APAC",
+      "description": "Solana Accelerate APAC brings together institutional leaders, financial innovators, policymakers, founders, and technologists shaping the next chapter.",
+      "startTime": "2027-02-02",
+      "endTime": "2027-02-03",
+      "location": "Hong Kong, Hong Kong 🇭🇰",
+      "city": "Hong Kong",
+      "country": "Hong Kong 🇭🇰",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Solana"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://solana.com/accelerate",
+      "imageUrl": null,
+      "seriesSlug": "ConsensusHKEvents2027",
+      "seriesName": "Consensus HK Events"
     },
     {
       "id": "reczxybEltnwpeRPM",
@@ -36232,6 +36388,27 @@
       "seriesName": "Consensus HK Events"
     },
     {
+      "id": "recx9BqEDS8ArScr3",
+      "kind": "main",
+      "name": "Grindr Ski Hacker House",
+      "description": "Grindr is bringing 10 senior engineers to Deer Valley for five days to reimagine Grindr for 2030 and what connection looks like in the AI era.",
+      "startTime": "2027-02-03",
+      "endTime": "2027-02-07",
+      "location": "Salt Lake City, USA 🇺🇸",
+      "city": "Salt Lake City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Coliving",
+        "Other"
+      ],
+      "topics": [],
+      "website": "https://hackerhouse.grindr.com/?utm_source=bondcommunityai-sf",
+      "imageUrl": "https://grindr-ski-hacker.vercel.app/assets/og-image.jpg",
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
       "id": "rec9HNdjBiF0UZ3dd",
       "kind": "main",
       "name": "Summit Lake Tahoe",
@@ -36251,8 +36428,8 @@
       ],
       "website": "https://summit.co/event/laketahoe27",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rectVVw4icv5G990S",
@@ -36303,6 +36480,32 @@
       "seriesName": "BlockDown Events"
     },
     {
+      "id": "recXR2qP0zddR7vHh",
+      "kind": "main",
+      "name": "DAW: On-Chain Capital Markets",
+      "description": "Brings together investors, asset managers, banks, issuers, infrastructure providers and regulators to explore how tokenisation and digital assets are transforming global capital markets.",
+      "startTime": "2027-02-04",
+      "endTime": "2027-02-04",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Multichain"
+      ],
+      "topics": [
+        "Infrastructure",
+        "Institutional",
+        "Markets",
+        "RWA"
+      ],
+      "website": "https://daweek.org",
+      "imageUrl": null,
+      "seriesSlug": "BlockDownEvents2027",
+      "seriesName": "BlockDown Events"
+    },
+    {
       "id": "recWLmfLiWo3b9xSH",
       "kind": "main",
       "name": "The Financial Club Retreat",
@@ -36346,8 +36549,8 @@
       ],
       "website": "https://financialclub.com/retreats",
       "imageUrl": "https://financialclub.com/images/logo_text.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recQyCOPRboJh0Qnc",
@@ -36367,8 +36570,31 @@
       "topics": [],
       "website": "https://access.halborn.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
+      "id": "recKuUw9zj8Dr8JmR",
+      "kind": "main",
+      "name": "ACCESS 2027: A Premier Digital Asset Security Summit",
+      "description": "Suggested by Signal: ACCESS 2027 digital-asset security summit by Halborn (Signal tracks it as a conference). PAP NYC · Companies: Halborn",
+      "startTime": "2027-02-05",
+      "endTime": "2027-02-05",
+      "location": "New York, USA 🇺🇸",
+      "city": "New York",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Multichain"
+      ],
+      "topics": [
+        "Security"
+      ],
+      "website": "https://luma.com/access27",
+      "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rece58EHkVpH7C5St",
@@ -36416,8 +36642,8 @@
       ],
       "website": "https://www.developerweek.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recVRA0V1P6B2Gn4N",
@@ -36439,8 +36665,8 @@
       ],
       "website": "https://www.generativeaiexpo.com/east/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rect59fazn6OpiYWb",
@@ -36483,8 +36709,8 @@
       "topics": [],
       "website": "https://aidevworld.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recsPuGGEJKpsNtlQ",
@@ -36507,8 +36733,8 @@
       ],
       "website": "https://gopeaks.xyz",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "reczDKwkcFlkEYHxR",
@@ -36531,8 +36757,8 @@
       ],
       "website": "https://www.africatechsummit.com/nairobi/",
       "imageUrl": "https://www.africatechsummit.com/wp-content/uploads/2026/10/9th-Editon-LinkedIn.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recYEh1yNw8F6AtYf",
@@ -36556,8 +36782,8 @@
       ],
       "website": "https://frankfurt-digital-finance.de/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recEfRqjdor44UUuU",
@@ -36579,8 +36805,8 @@
       ],
       "website": "https://sigma.world/summits/africa/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recD6ckFEUDEDpYKk",
@@ -36603,8 +36829,8 @@
       ],
       "website": "https://www.marcusevans.com/conferences/airisk",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recuey7ZBl4uWgco2",
@@ -36623,8 +36849,8 @@
       "topics": [],
       "website": "https://www.mfsa.mt/course/conference-fsa-knowledge-network-2027/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recKXRHu0QyqwpSCq",
@@ -36648,8 +36874,8 @@
       ],
       "website": "https://lu.ma/blocks-9a6h",
       "imageUrl": "https://images.lumacdn.com/api-uploads/96/8ee61486-282d-4397-bfac-8f32cb52d277.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec4rshQeoSLI42yk",
@@ -36718,8 +36944,8 @@
       ],
       "website": "https://fintechmeetup.com/home",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec5thdoyolHyBxWN",
@@ -36766,8 +36992,8 @@
       ],
       "website": "https://www.marcusevans.com/conferences/ai-internal-audit",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec9RTLUOsLX3l43b",
@@ -36788,8 +37014,8 @@
       ],
       "website": "https://aiautomationconference.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recj69wGaO8zxlVug",
@@ -36808,8 +37034,8 @@
       "topics": [],
       "website": "https://stg-3.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recMObt5KxgWB16wb",
@@ -36904,8 +37130,8 @@
       ],
       "website": "https://aprescyber.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recAVQZvTuci7I1XF",
@@ -36929,8 +37155,8 @@
       ],
       "website": "https://lu.ma/blocks-jjan",
       "imageUrl": "https://images.lumacdn.com/api-uploads/8n/ecbeea3e-959a-4b11-bf66-a0c9bd8bd4ec.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "reclX6pb8fVU2jfUQ",
@@ -36954,8 +37180,8 @@
       ],
       "website": "https://lu.ma/9zo8hpqo",
       "imageUrl": "https://images.lumacdn.com/event-covers/w5/25df0cfa-ad47-4983-a541-115e1ce5fa43",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recIKgo3L7Nh7foUF",
@@ -36975,8 +37201,8 @@
       "topics": [],
       "website": "https://lu.ma/k7disvkm",
       "imageUrl": "https://images.lumacdn.com/event-covers/wi/493001a7-af31-4592-9e56-82dbabd1a3e2.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rechxsYq9EoSJ1qZE",
@@ -36999,8 +37225,8 @@
       ],
       "website": "https://za27.adoptingbitcoin.org/",
       "imageUrl": "https://cdn.prod.website-files.com/6a048dadc189bf2603d2ee72/6a0d00186853e55e2edd77c3_web-opengraph.webp",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recVYtch3Onv77XY9",
@@ -37043,8 +37269,8 @@
       ],
       "website": "https://enclave.thetie.io/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec5oB91lILLV1NlI",
@@ -37066,8 +37292,8 @@
       ],
       "website": "https://finai.events/banking/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rechJs36ktlKRqegY",
@@ -37158,8 +37384,8 @@
       ],
       "website": "https://fs-dais.coriniumintelligence.com/cdao-fs-track",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec7XUFaM4R1Y6Jjo",
@@ -37179,8 +37405,8 @@
       "topics": [],
       "website": "https://www.forma.city/residency",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rectQYYvsdNHfY0UQ",
@@ -37201,8 +37427,8 @@
       ],
       "website": "https://pkc.iacr.org/2027/",
       "imageUrl": "https://iacr.org/img/logo/iacrlogo_small_og.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recSc550OeYVQ0AtD",
@@ -37249,8 +37475,8 @@
       ],
       "website": "https://informaconnect.com/ria-edge-nashville/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recqtVZiJBrhB6jSp",
@@ -37317,8 +37543,8 @@
       ],
       "website": "https://daweek.org/hong-kong/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recPZ2TzVc2lTSjJb",
@@ -37342,8 +37568,8 @@
       ],
       "website": "https://lu.ma/blocks-amnl",
       "imageUrl": "https://images.lumacdn.com/api-uploads/e3/030d49e5-4723-4dfb-9123-2757016fd01b.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recoKEujpplShy1OP",
@@ -37365,8 +37591,8 @@
       ],
       "website": "https://www.monolithic.tech/summit2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recTQNDeSR9vv2wpw",
@@ -37390,8 +37616,8 @@
       ],
       "website": "https://familyoffices.com/",
       "imageUrl": "https://familyoffices.com/wp-content/uploads/2026/12/image-11.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec2S776O0W17dWLw",
@@ -37438,8 +37664,8 @@
       ],
       "website": "https://www.qubevents.com/nextgen-payments-regtech-zurich",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec1akZRpSx7v4wwN",
@@ -37460,8 +37686,8 @@
       ],
       "website": "https://eventyay.com/fossasia/summit2027/",
       "imageUrl": "https://eventyay.com/media/pub/fossasia/summit2027/seeyou2027-1.jpg.gGyQWblR.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recbRxVYJ0VIOQzSS",
@@ -37481,8 +37707,8 @@
       "topics": [],
       "website": "https://www.fia.org/fia/events/fia-global-cleared-markets-conference",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recLvGCmLxvjRQUQa",
@@ -37529,8 +37755,8 @@
       ],
       "website": "https://www.merchantpaymentsecosystem.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec2QyAlWC1k3BNvX",
@@ -37601,6 +37827,28 @@
       ],
       "website": "https://dallas-wealth.com/",
       "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
+      "id": "recCqE0SOTknOr8sm",
+      "kind": "main",
+      "name": "Money Motion",
+      "description": "Fast-track your business at the largest CEE FinTech event.",
+      "startTime": "2027-03-10",
+      "endTime": "2027-03-11",
+      "location": "Zagreb, Croatia 🇭🇷",
+      "city": "Zagreb",
+      "country": "Croatia 🇭🇷",
+      "organizer": "MoneyMotion",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://www.money-motion.eu/",
+      "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -37670,8 +37918,8 @@
       "topics": [],
       "website": "https://kinfos.events/aiusa/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recXQV4mKo9RxflMN",
@@ -37892,8 +38140,8 @@
       "topics": [],
       "website": "https://www.gitexlatam.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recqm9WVPezclA36E",
@@ -37912,8 +38160,8 @@
       "topics": [],
       "website": "https://www.gitexlatam.com/gisec-latam",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recEFDytcBQajEkRF",
@@ -37998,8 +38246,8 @@
       "topics": [],
       "website": "https://www.techchill.co/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recnrwJVfK3c7tPEc",
@@ -38019,8 +38267,8 @@
       "topics": [],
       "website": "https://ethereuminstitutional.org/forum/request/abu-dhabi-2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "reczxGHSTBmSTHvya",
@@ -38088,8 +38336,8 @@
       "topics": [],
       "website": "https://www.britishblockchainassociation.org/isc2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recXBPqAdzZG1mr9p",
@@ -38112,8 +38360,8 @@
       ],
       "website": "https://miningdisrupt.com/",
       "imageUrl": "https://miningdisrupt.com/og-md.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recjVBn1yOXcBbSWJ",
@@ -38206,8 +38454,8 @@
       ],
       "website": "https://www.globalaishow.com/abu-dhabi/",
       "imageUrl": "https://www.globalaishow.com/wp-content/uploads/2026/07/global-ai-show-abu-dhabi-og.webp",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recEwOuKbr8otCw3k",
@@ -38274,8 +38522,8 @@
       ],
       "website": "https://canada-dais.coriniumintelligence.com/cdao-track",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recWdvrV8lWxP6lsk",
@@ -38320,8 +38568,8 @@
       ],
       "website": "https://thebankingscene.com/events/tbsconfams/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "reciGZm5AvSNUtC1H",
@@ -38343,8 +38591,8 @@
       ],
       "website": "https://thebankingscene.com/events/tbsconfams/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recgPY7qSs86qmE6r",
@@ -38478,6 +38726,29 @@
       ],
       "website": "https://www.strategy.com/world27",
       "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
+      "id": "recVvVzJzpejpzukh",
+      "kind": "main",
+      "name": "Tokenize! Global",
+      "description": "Tokenize! Global in Las Vegas is the world's longest running blockchain and crypto investor conference, held just after Bitcoin 2026. The event connects investors, traders, family offices, and funds with top entrepreneurs in blockchain, cryptocurrency, and AI through thought leadership talks and networking opportunities.",
+      "startTime": "2027-03-29",
+      "endTime": "2027-03-31",
+      "location": "San Juan, Puerto Rico 🇵🇷",
+      "city": "San Juan",
+      "country": "Puerto Rico 🇵🇷",
+      "organizer": null,
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "AI"
+      ],
+      "website": "https://bitangels.network/calendar/tokenize-global-in-san-juan-2027",
+      "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
     },
@@ -38592,8 +38863,8 @@
       "topics": [],
       "website": "https://francefintech.org/fft27/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "reckQxyTcHIm5Fx99",
@@ -38615,8 +38886,8 @@
       ],
       "website": "https://www.bitblockboom.com/ticket",
       "imageUrl": "https://static.wixstatic.com/media/f1b84b_39a26f344655495a8846a0607d0bb4dc~mv2.jpg/v1/fill/w_2123,h_1140,al_c/f1b84b_39a26f344655495a8846a0607d0bb4dc~mv2.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec94B8Xt0av5qrqv",
@@ -38660,8 +38931,8 @@
       "topics": [],
       "website": "https://lu.ma/yevjsdgd",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recXZnhD9xQ3ZiHLe",
@@ -38681,8 +38952,8 @@
       "topics": [],
       "website": "https://sovereigntysummit.nz",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recc87VCogb0OMMWJ",
@@ -38774,8 +39045,8 @@
       "topics": [],
       "website": "https://cryptoassetlab.unimib.it/cal-2027/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec5vOh6OOl6DgfXC",
@@ -38867,8 +39138,8 @@
       "topics": [],
       "website": "https://unblockeurope.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recME0qe3Pjl1iBRn",
@@ -38914,8 +39185,8 @@
       ],
       "website": "https://www.fibe-berlin.com/en",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec5b1ZfGuVyajkRN",
@@ -38984,8 +39255,8 @@
       ],
       "website": "https://datascience.averconferences.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recDyeWpSiSoLLAbN",
@@ -39005,8 +39276,8 @@
       "topics": [],
       "website": "https://bitcoinevents.co.za/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec4A67BEIM0YC1ya",
@@ -39026,8 +39297,8 @@
       "topics": [],
       "website": "https://btcpp.dev/euro27",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recx8OQcV3fQmUHBZ",
@@ -39050,8 +39321,28 @@
       ],
       "website": "https://eurocrypt.iacr.org/2027/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
+      "id": "recdYZr0xp3fH9MLH",
+      "kind": "main",
+      "name": "Smarter Faster Payments",
+      "description": "Absorb the knowledge and walk away with tangible takeaways. Well-known as the leader in payments education, Smarter Faster Payments appeals to a variety of industry professionals and strategists working in operations, risk and compliance, systems technology, legal, treasury and accounting.",
+      "startTime": "2027-04-11",
+      "endTime": "2027-04-14",
+      "location": "Oxon Hill, USA 🇺🇸",
+      "city": "Oxon Hill",
+      "country": "USA 🇺🇸",
+      "organizer": "NACHA",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://payments.nacha.org/",
+      "imageUrl": null,
+      "seriesSlug": "DCBlockchainWeek2027",
+      "seriesName": "DC Blockchain Week"
     },
     {
       "id": "recdDM5KiU0OfKKwA",
@@ -39121,8 +39412,8 @@
       ],
       "website": "https://onegiantleap.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recCOx3ba9kb3V3Q3",
@@ -39285,8 +39576,8 @@
       ],
       "website": "https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recAWdT41YGnrYohj",
@@ -39332,8 +39623,8 @@
       ],
       "website": "https://www.norwayfintechfestival.no/2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recHg38HueN9FxGg0",
@@ -39357,8 +39648,8 @@
       ],
       "website": "https://crosstechpayments.com/fintech-fest-2027/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec6JBu9M0uSuBFQv",
@@ -39570,8 +39861,8 @@
       ],
       "website": "https://ethgeneva.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec68uIUcggLqm1nt",
@@ -39732,8 +40023,8 @@
       ],
       "website": "https://register.institutionalinvestor.com/saudi-arabia-institutional-investor-forum-2027",
       "imageUrl": "https://register.institutionalinvestor.com/sites/iie/files/styles/social_share/public/2026-06/Institutional%20Investor%20Web%20Quality%20Still-8.jpg?itok=-3rmTmZA",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recwcYSDCBH1Am2dU",
@@ -39823,8 +40114,8 @@
       ],
       "website": "https://moneyexpoglobal.com/abudhabi/en",
       "imageUrl": "https://moneyexpoglobal.com/abudhabi_assets/assets/image/Logo/abudhabi-fav.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec740FFOJrjbP1XI",
@@ -39890,8 +40181,8 @@
       ],
       "website": "https://www.sbai.org/events/2027-nordic-institutional-investor-forum.html",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recWe7VeFKkfkYaUw",
@@ -39962,8 +40253,8 @@
       ],
       "website": "https://gitexafrica.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recu5oXepIh9ZSl94",
@@ -40007,8 +40298,8 @@
       "topics": [],
       "website": "https://iconnections.io/global-alts-europe/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recmaOJWz6fdL8Blq",
@@ -40033,8 +40324,8 @@
       ],
       "website": "https://www.luganosummit.org/",
       "imageUrl": "https://sbcbnzaajijsbkrjsmec.supabase.co/storage/v1/object/public/event_submission_banners/LuganoSummit2027_2026-10-21T07-28.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recGH7VAPUiwZQfcb",
@@ -40078,8 +40369,8 @@
       "topics": [],
       "website": "https://events.apexinvest.io/apex-invest-bermuda-2027",
       "imageUrl": "https://www.apexgroup.com/media/1pfpo4lt/apex-invest-events-homepage.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recvTYhAeNkuj5Ixi",
@@ -40171,8 +40462,8 @@
       ],
       "website": "https://canada-wealth.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recjxB8ADBcJ8dbv7",
@@ -40248,6 +40539,30 @@
       "seriesName": "Consensus Miami Events"
     },
     {
+      "id": "recMbitJWqTcvkXmg",
+      "kind": "main",
+      "name": "The Payments Canada SUMMIT",
+      "description": "The SUMMIT is where the best minds in payments join to connect and collaborate. Following our biggest event yet in 2026, we invite you to join us and unlock the future of payments alongside fellow innovators, leaders and experts. ",
+      "startTime": "2027-05-04",
+      "endTime": "2027-05-06",
+      "location": "Toronto, Canada 🇨🇦",
+      "city": "Toronto",
+      "country": "Canada 🇨🇦",
+      "organizer": "PaymentsCanada",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "Stablecoins",
+        "TradFi",
+        "Other"
+      ],
+      "website": "https://www.thesummit.ca/",
+      "imageUrl": null,
+      "seriesSlug": "TorontoTechWeek2027",
+      "seriesName": "Toronto Tech Week"
+    },
+    {
       "id": "recxPgTS11ZiM7r5Q",
       "kind": "main",
       "name": "Montreal Family Office & High Net Worth Conference",
@@ -40269,8 +40584,8 @@
       ],
       "website": "https://montreal-wealth.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recFfBhnzIFp3d7M0",
@@ -40337,8 +40652,8 @@
       "topics": [],
       "website": "https://www.gartner.com/en/conferences/emea/cfo-finance-uk",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rechp2OOwG1jH29R1",
@@ -40407,8 +40722,8 @@
       ],
       "website": "https://balticfintechdays.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recWoufgEYYvYukja",
@@ -40431,8 +40746,8 @@
       ],
       "website": "https://live.ft.com/digital-assets/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recbvQXtbhUWT89Xx",
@@ -40524,8 +40839,8 @@
       "topics": [],
       "website": "https://nordicfintechsummit.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recCbWof8qBCeRZCe",
@@ -40615,8 +40930,8 @@
       ],
       "website": "https://vancouver-wealth.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recjKTgN6P6ltx1fd",
@@ -40790,6 +41105,26 @@
       "seriesName": "Milano Blockchain Week"
     },
     {
+      "id": "recKkzDMtRRdDM6TF",
+      "kind": "main",
+      "name": "Latitude59",
+      "description": "Where the boldest minds in tech connect to build a better world.",
+      "startTime": "2027-05-19",
+      "endTime": "2027-05-21",
+      "location": "Tallinn, Estonia 🇪🇪",
+      "city": "Tallinn",
+      "country": "Estonia 🇪🇪",
+      "organizer": "Latitude59",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [],
+      "website": "https://latitude59.ee/",
+      "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
       "id": "recQjy9yJcBjrODf0",
       "kind": "main",
       "name": "Alberta Family Office and High Net Worth Conference",
@@ -40810,8 +41145,8 @@
       ],
       "website": "https://alberta-wealth.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recegTpuCf8Ge8Pll",
@@ -40882,8 +41217,8 @@
       ],
       "website": "https://allinliquidity.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recgQbI9f5Mbn4V3L",
@@ -41096,6 +41431,30 @@
       "seriesName": "NYC May Events"
     },
     {
+      "id": "recLMvPW2lkyiR9bi",
+      "kind": "main",
+      "name": "seamless fintech",
+      "description": "The Middle East's biggest fintech event for 26 years, Seamless Fintech brings together big tech, government, banks, financial institutions, fintechs, investors, and media. Perfect for anyone passionate about the Middle East’s fintech and payments landscape, this event allows you to explore the fast-evolving ecosystem, engage with top industry players and innovators and visit our Identity Showcase to discover cutting-edge solutions.",
+      "startTime": "2027-05-25",
+      "endTime": "2027-05-26",
+      "location": "Dubai, UAE 🇦🇪",
+      "city": "Dubai",
+      "country": "UAE 🇦🇪",
+      "organizer": "seamlessmena",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "Stablecoins",
+        "Markets"
+      ],
+      "website": "https://www.terrapinn.com/exhibition/seamless-middle-east-fintech/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recSnr76TBcV1iA7I",
       "kind": "main",
       "name": "Nordic Blockchain Conference",
@@ -41209,8 +41568,8 @@
       ],
       "website": "https://www.sohnconference.org/montreal",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recpCtWerarCJ5P36",
@@ -41233,8 +41592,8 @@
       ],
       "website": "https://unchainedsummit.com/vietnam/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recgaSPG5h0wmNGCP",
@@ -41304,26 +41663,6 @@
       "seriesName": "Dutch Blockchain Week"
     },
     {
-      "id": "recKkzDMtRRdDM6TF",
-      "kind": "main",
-      "name": "Latitude59",
-      "description": "Where the boldest minds in tech connect to build a better world.",
-      "startTime": "2027-05-29",
-      "endTime": "2027-05-31",
-      "location": "Tallinn, Estonia 🇪🇪",
-      "city": "Tallinn",
-      "country": "Estonia 🇪🇪",
-      "organizer": "Latitude59",
-      "tags": [
-        "Conference"
-      ],
-      "topics": [],
-      "website": "https://latitude59.ee/",
-      "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
-    },
-    {
       "id": "recS8sxxU5ijggmUY",
       "kind": "main",
       "name": "Black Hat MEA",
@@ -41343,8 +41682,8 @@
       ],
       "website": "https://blackhatmea.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recMdJVreS1oMoxfa",
@@ -41392,8 +41731,8 @@
       ],
       "website": "https://lu.ma/2gla0afw",
       "imageUrl": "https://images.lumacdn.com/uploads/i7/fed19ffe-0f37-4182-ade9-4b7c17b24ca1.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec97jPwPqtQP0V7O",
@@ -41580,8 +41919,8 @@
       "topics": [],
       "website": "https://www.fia.org/fia/events/fia-forums-sydney-2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rectYrUMlmXGhyOsT",
@@ -41702,8 +42041,8 @@
       ],
       "website": "https://europe.worldfamilyofficeforum.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recGEDFI9XsawI7Ds",
@@ -41841,8 +42180,8 @@
       "topics": [],
       "website": "https://www.marketsgroup.org/forums/nordics-investors-forum",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec59bkY8JcFklo9X",
@@ -41888,8 +42227,8 @@
       ],
       "website": "https://www.generations.global/",
       "imageUrl": "https://static.wixstatic.com/media/776fbd_a2f5fb87b72a48b883a5bfdeb4d4e48a%7Emv2.png/v1/fit/w_2500,h_1330,al_c/776fbd_a2f5fb87b72a48b883a5bfdeb4d4e48a%7Emv2.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec0128wHbcDv05Wm",
@@ -41911,8 +42250,8 @@
       ],
       "website": "https://summit.afristablecoin.org/",
       "imageUrl": "https://summit.afristablecoin.org/summit-og.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recf2L3EBRnw6vFZ4",
@@ -41935,8 +42274,8 @@
       ],
       "website": "https://luma.com/u99lzvan",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recJfLqv6v3OZvMeM",
@@ -41959,8 +42298,8 @@
       ],
       "website": "https://chicago-wealth.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec2m6DD2Wlzdy4K2",
@@ -42097,8 +42436,8 @@
       ],
       "website": "https://www.acceleratetomorrow.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recV5hWlP5dvc5tAx",
@@ -42144,8 +42483,8 @@
       ],
       "website": "https://vivatech.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recCqZ0QEKMfYZEhO",
@@ -42237,8 +42576,8 @@
       ],
       "website": "https://www.databricks.com/dataaisummit",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recgspE9TfKCxagRG",
@@ -42261,8 +42600,8 @@
       ],
       "website": "https://informaconnect.com/impower-fundforum/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recGRq0UE4iWXy6cA",
@@ -42284,8 +42623,8 @@
       ],
       "website": "https://www.stablecoinsunblocked.com",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rechhBS0E5Q0S7FYW",
@@ -42307,8 +42646,8 @@
       ],
       "website": "https://aiconference.london/",
       "imageUrl": "https://aiconference.london/__l5e/assets-v1/e15a32fb-39c1-4ef2-b086-d95eaa9811d5/social-preview-2027.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recusrvvi05YXsv7G",
@@ -42332,8 +42671,8 @@
       ],
       "website": "https://lu.ma/j836n8s6",
       "imageUrl": "https://images.lumacdn.com/event-covers/70/cb5cdac9-d77f-471a-aba1-762084117e1e.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recPsdq7v8YPuke2X",
@@ -42375,8 +42714,8 @@
       "topics": [],
       "website": "https://www.ukfinance.org.uk/events-training/digital-innovation-summit-2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recQ6BC3ebB8AHUTF",
@@ -42449,8 +42788,8 @@
       ],
       "website": "https://tokenizethis.redstone.finance/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recUpovV7MYmUReeF",
@@ -42496,8 +42835,8 @@
       ],
       "website": "https://ai.engineer/worldsfair/2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recjtnRQ7xEgPUiMJ",
@@ -42520,8 +42859,8 @@
       ],
       "website": "https://prestelandpartner.com/familyofficeforumlondon.html",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recAYtK4VvlIUfX3s",
@@ -42541,8 +42880,8 @@
       "topics": [],
       "website": "https://valley.commons-hub.at/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recTC7eN7GDFNcBhQ",
@@ -42683,8 +43022,8 @@
       ],
       "website": "https://www.outeastsummit.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recpeE1xZ5nWuEUyh",
@@ -42708,8 +43047,8 @@
       ],
       "website": "https://www.carmocompanies.com/dc-private-markets-meeting",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recHBpI2HrHFSfjaV",
@@ -42866,8 +43205,8 @@
       "topics": [],
       "website": "https://rareevo.io/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recYXOYWV8eEngiKL",
@@ -42889,8 +43228,8 @@
       ],
       "website": "https://blockchain.rio/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec0TyHHaZTw8XQUV",
@@ -42914,8 +43253,8 @@
       ],
       "website": "https://moneyexpoindia.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec8Hqw9G9LT7j0MW",
@@ -42938,8 +43277,8 @@
       ],
       "website": "https://crypto.iacr.org/2027/",
       "imageUrl": "https://iacr.org/img/logo/iacrlogo_small_og.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recGuoLT6ej2cffer",
@@ -43009,8 +43348,8 @@
       ],
       "website": "https://www.salt.org/events/wyoming-frontier-forum-2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recxR8JydIh2f5yAx",
@@ -43079,8 +43418,8 @@
       "topics": [],
       "website": "http://stablecoinconferencelatam.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recAPAaXfvgAgwI8Z",
@@ -43123,8 +43462,8 @@
       "topics": [],
       "website": "https://www.fia.org/fia/events/fia-forums-taipei-2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recQg2H8dpl9Hf7oF",
@@ -43146,8 +43485,8 @@
       ],
       "website": "https://www.ai-infra-summit.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recSp4nbqCDzZJn9X",
@@ -43169,8 +43508,8 @@
       ],
       "website": "https://events.reutersevents.com/momentum",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recbaRjaJnQTRLJ08",
@@ -43194,8 +43533,8 @@
       ],
       "website": "https://www.datacloud-usa.com",
       "imageUrl": "https://cdn.asp.events/CLIENT_Delinian_88510B86_A1E4_E5AE_E5572932A0001A1B/sites/datacloud-usa-2026/media/logos/Datacloud-ICON.png/fit-in/1200x630/filters:no_upscale()",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recUHXIFIyRz3sfOZ",
@@ -43217,8 +43556,8 @@
       ],
       "website": "https://www.globalfintechfest.com/",
       "imageUrl": "https://www.globalfintechfest.com/images/gff-og.webp",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec3HfrphJNtLrzjT",
@@ -43262,8 +43601,8 @@
       "topics": [],
       "website": "https://originseoulbtc.com",
       "imageUrl": "https://framerusercontent.com/assets/WohF41A9b4ETG2WE6fu5gY8.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recBeYLlRugpDqiKy",
@@ -43307,8 +43646,8 @@
       ],
       "website": "https://ches.iacr.org/2027/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recknqFdw8TTOcYFo",
@@ -43380,8 +43719,8 @@
       ],
       "website": "https://www.pbcconference.com/",
       "imageUrl": "http://static1.squarespace.com/static/5fb42282c4da381e4133b081/t/65d7631deb99e74387d18761/1706286164284/PBC+Conference+Logo+BASE+ORIGINAL+HORIZONAL+white+font+black+background+social+image.jpg?format=1500w",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recr81FZTnerNDstL",
@@ -43404,8 +43743,8 @@
       ],
       "website": "https://astanafindays.org/en",
       "imageUrl": "https://astanafindays.org/img/afd-2027-hero-en.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recKwDZE3glZrtEpg",
@@ -43474,8 +43813,8 @@
       ],
       "website": "https://www.qubevents.com/digital-assets-tokenisation-malta",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recaNCU5Fx2A20ibU",
@@ -43643,8 +43982,8 @@
       ],
       "website": "https://www.aicpa-cima.com/cpe-learning/conference/aicpa-national-conference-on-banks-savings-institutions",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recRShvYmLVGTNv3Y",
@@ -43716,8 +44055,8 @@
       ],
       "website": "https://informaconnect.com/superreturn-real-assets-north-america/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recHBzl9Vqt15DxVQ",
@@ -43764,8 +44103,8 @@
       ],
       "website": "https://tradetechfx.wbresearch.com/",
       "imageUrl": "https://eco-cdn.iqpc.com/eco/images/logos/kFNh5FwwcNNR8YGZ1rSnakCQT9Qh8Jg0RKAU1TVZ_9BAy39Nyanl7HOQYJl7LFYAcdG0lGJ4wd6NFGCnM.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rectDRy3E0my2a612",
@@ -43789,8 +44128,8 @@
       ],
       "website": "https://www.cbcsummit.io/usa",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recdDquk27h07NZiG",
@@ -43814,8 +44153,8 @@
       ],
       "website": "https://www.bankinnovation-me.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recEBiuxHAdVE4WAH",
@@ -43902,8 +44241,8 @@
       ],
       "website": "https://www.humanx.co/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recNdnl0rQDnzdrbx",
@@ -43927,8 +44266,8 @@
       ],
       "website": "https://houston-wealth.com/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "reckhO9tfIrgnOqyZ",
@@ -43995,8 +44334,8 @@
       "topics": [],
       "website": "https://events.apexinvest.io/apex-invest-london-2027",
       "imageUrl": "https://www.apexgroup.com/media/1pfpo4lt/apex-invest-events-homepage.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recBoEnscWZ1SZ2f9",
@@ -44019,8 +44358,8 @@
       ],
       "website": "https://allinevent.ai/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec14fvgMJsashPw8",
@@ -44094,8 +44433,8 @@
       ],
       "website": "https://wealth-hongkong.com/",
       "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/89522df0-d613-4cd6-be44-f3c68058f577.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec3acrgsNApnpcYi",
@@ -44140,6 +44479,29 @@
       "imageUrl": null,
       "seriesSlug": "StableconUSEvents2027",
       "seriesName": "Stablecon US Events"
+    },
+    {
+      "id": "recUHcCj7hiTSrtzW",
+      "kind": "main",
+      "name": "Nordic Fintech Week",
+      "description": "The biggest finance and fintech \nconference in the Nordics.",
+      "startTime": "2027-09-27",
+      "endTime": "2027-09-30",
+      "location": "Copenhagen, Denmark 🇩🇰",
+      "city": "Copenhagen",
+      "country": "Denmark 🇩🇰",
+      "organizer": "Nordea, CphFinTech",
+      "tags": [
+        "Conference",
+        "Multichain"
+      ],
+      "topics": [
+        "TradFi"
+      ],
+      "website": "https://nfweek.com",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recnlPRyEdzEP42Fd",
@@ -44232,8 +44594,8 @@
       ],
       "website": "https://register.institutionalinvestor.com/european-family-office-symposium",
       "imageUrl": "https://register.institutionalinvestor.com/sites/iie/files/styles/social_share/public/2026-10/II%20SFO%20GVA%202025-0476.jpg?itok=0BiY909N",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recKaEIT6W1CYmZ5u",
@@ -44257,8 +44619,8 @@
       ],
       "website": "https://lu.ma/blocks-2d8d",
       "imageUrl": "https://images.lumacdn.com/api-uploads/uq/3171962a-ded8-45c9-8f87-6543685b26af.png",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recasAUxWmivTQFzu",
@@ -44306,8 +44668,8 @@
       ],
       "website": "https://www.marketingaiinstitute.com/events/marketing-artificial-intelligence-conference",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "reclKNryxwMa6sPVU",
@@ -44422,8 +44784,8 @@
       ],
       "website": "https://site.citywire.com/paw-2026",
       "imageUrl": "https://site.citywire.com/hubfs/paw26-share-stage-2x.jpeg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recybkTkBOQf1iGR8",
@@ -44493,8 +44855,8 @@
       ],
       "website": "https://worldsummit.ai/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recHir0oAGHn5FU3K",
@@ -44520,6 +44882,30 @@
       "seriesName": ""
     },
     {
+      "id": "recjiD8eNrMxPuW0d",
+      "kind": "main",
+      "name": "EuroFinance Treasury Management ",
+      "description": "After a record-breaking year in Barcelona, the 36th annual EuroFinance International Treasury Management is heading to Amsterdam. With digital assets, AI and new financial risks reshaping the treasury agenda, join 3,000+ treasury professionals on October 6th–8th, 2027 to define what’s next.",
+      "startTime": "2027-10-06",
+      "endTime": "2027-10-08",
+      "location": "Amsterdam, Netherlands 🇳🇱",
+      "city": "Amsterdam",
+      "country": "Netherlands 🇳🇱",
+      "organizer": "Economist Events",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "AI",
+        "Markets"
+      ],
+      "website": "https://www.eurofinance.com/international-treasury-event/",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
+    },
+    {
       "id": "recyfg8nXV7u38ezP",
       "kind": "main",
       "name": "Hong Kong Investors Forum",
@@ -44537,8 +44923,8 @@
       "topics": [],
       "website": "https://www.marketsgroup.org/forums/hong-kong-investors-forum",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recLE008gupGbXbzO",
@@ -44700,8 +45086,8 @@
       "topics": [],
       "website": "https://www.mfsa.mt/news-item/mfsa-and-financemalta-launch-malta-finance-week-2027/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recj05hU6IjNzVArr",
@@ -44725,8 +45111,8 @@
       ],
       "website": "https://www.aima.org/article/key-takeaways-from-aima-global-investor-forum-2026.html",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recvUV3l6UzifkvKo",
@@ -44773,8 +45159,8 @@
       ],
       "website": "https://latest.icaew.com/p/47WY-17BF/icaew-annual-conference-2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rechwxZHaS1lXb4J6",
@@ -44962,8 +45348,8 @@
       "topics": [],
       "website": "https://sohnsf.org/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recQKUp1iNkUOGC1j",
@@ -44983,8 +45369,8 @@
       "topics": [],
       "website": "https://dynamitecircle.com/country/th/thailand/index.html",
       "imageUrl": "https://dynamitecircle.com/event/2027/10/thailand/bangkok/dcbkk-2027/",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recYj8D9MeD2H3mEB",
@@ -45074,8 +45460,8 @@
       ],
       "website": "https://fii-institute.org/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recEwt6SBa2zlZUVR",
@@ -45142,8 +45528,8 @@
       ],
       "website": "https://informaconnect.com/ria-edge-orange-county/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "reclyBNzV23Bs9eLL",
@@ -45190,8 +45576,8 @@
       ],
       "website": "https://boston-wealth.com",
       "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/6b27082c-a6c7-41b4-a679-d74f15235d1a.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec2obcXwc9qcqhzs",
@@ -45211,8 +45597,8 @@
       "topics": [],
       "website": "https://www.marketsgroup.org/forums/private-wealth-latin-america-caribbean-retreat",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recYT4vBa9JAoqTKr",
@@ -45259,8 +45645,8 @@
       ],
       "website": "https://moneylive-insights.com/events/nordic-banking/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recRDxlxQFBGFY3GG",
@@ -45280,8 +45666,8 @@
       "topics": [],
       "website": "https://dc-finance.com/dc-conferences",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rechSamP3gX60yFlA",
@@ -45375,8 +45761,8 @@
       ],
       "website": "https://bridge.thetie.io/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "rec6x6S80uPIAn1LQ",
@@ -45440,8 +45826,8 @@
       "topics": [],
       "website": "https://conference.bluechip.org/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recawvoJLUfbSr33a",
@@ -45465,8 +45851,8 @@
       ],
       "website": "https://www.marketsgroup.org/forums/private-wealth-middle-east-forum",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recO60fdNOe4dv2Qe",
@@ -45511,6 +45897,29 @@
         "DeFi"
       ],
       "website": "https://www.bitcoin.amsterdam/",
+      "imageUrl": null,
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
+    },
+    {
+      "id": "recMSNryYOebY68Am",
+      "kind": "main",
+      "name": "AFP 2027",
+      "description": "The biggest event in treasury & finance",
+      "startTime": "2027-11-07",
+      "endTime": "2027-11-10",
+      "location": "Washington, USA 🇺🇸",
+      "city": "Washington",
+      "country": "USA 🇺🇸",
+      "organizer": "AFP",
+      "tags": [
+        "Conference"
+      ],
+      "topics": [
+        "TradFi",
+        "Markets"
+      ],
+      "website": "https://conference.financialprofessionals.org/",
       "imageUrl": null,
       "seriesSlug": "",
       "seriesName": ""
@@ -45604,8 +46013,8 @@
       "topics": [],
       "website": "https://events.apexinvest.io/apex-invest-abu-dhabi-2027",
       "imageUrl": "https://www.apexgroup.com/media/1pfpo4lt/apex-invest-events-homepage.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recihVUdgxksuJjXc",
@@ -45625,8 +46034,8 @@
       "topics": [],
       "website": "https://caasa.ca/archives/events/caasa-annual-conference-2027",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recd7vmXTgzdTEvIP",
@@ -45795,8 +46204,8 @@
       ],
       "website": "https://westcoast-wealth.com/",
       "imageUrl": "https://pub-2d17085d87254f31817801a23e8133e2.r2.dev/backgrounds/b81f37c7-34b5-44bf-bd10-c19023ff3f3d.jpg",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recsFFnKTsg8D6arQ",
@@ -45822,6 +46231,29 @@
       "imageUrl": "https://fix-events.com/australia/assets/images/S12(2).JPG",
       "seriesSlug": "CryptoConEvents2027",
       "seriesName": "CryptoCon Events"
+    },
+    {
+      "id": "recbHZryZWzdZ5g5s",
+      "kind": "main",
+      "name": "Digital Asset Forum",
+      "description": "A digital asset forum held in New York City with approximately 700 attendees; date TBD in 2027.",
+      "startTime": "2027-11-18",
+      "endTime": "2027-11-18",
+      "location": "New York City, USA 🇺🇸",
+      "city": "New York City",
+      "country": "USA 🇺🇸",
+      "organizer": null,
+      "tags": [
+        "Other",
+        "Conference"
+      ],
+      "topics": [
+        "Markets"
+      ],
+      "website": "https://digitalassets-forum.com/new-york",
+      "imageUrl": null,
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "recZAW9ZledEdEKrV",
@@ -45866,8 +46298,8 @@
       ],
       "website": "https://aws.amazon.com/events/",
       "imageUrl": null,
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recHuzRMQOvvuM8G2",
@@ -46029,8 +46461,8 @@
       ],
       "website": "https://informaconnect.com/ria-edge-austin/",
       "imageUrl": "https://knect365.imgix.net/uploads/rsz-1adobestock-550406684-dc45a8098e35dab7f2d178a3ce56cd8e.jpg?auto=format&fit=max&w=400",
-      "seriesSlug": "",
-      "seriesName": ""
+      "seriesSlug": "AIEvents",
+      "seriesName": "AI Events"
     },
     {
       "id": "recUWBeRZX1Kzm6ZR",
