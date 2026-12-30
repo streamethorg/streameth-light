@@ -1,6 +1,6 @@
 {
   "source": "miragather.com (formerly cryptonomads.org)",
-  "importedAt": "2026-12-29",
+  "importedAt": "2026-12-30",
   "seriesCount": 281,
   "eventCount": 2086,
   "series": [
@@ -36078,7 +36078,7 @@
       "topics": [
         "AI"
       ],
-      "website": "https://consensus-hongkong.coindesk.com/",
+      "website": "https://consensus-hongkong.coindesk.com/register/?promo=MIRA20",
       "imageUrl": null,
       "seriesSlug": "ConsensusHKEvents2027",
       "seriesName": "Consensus HK Events"
@@ -40849,8 +40849,8 @@
       "description": "Suggested by Signal: First East Coast Edge City popup village (month-long gathering of founders, scientists and builders); early-bird from $2,100. Not yet in calendar. · Companies: Zee Prime",
       "startTime": "2027-05-14",
       "endTime": "2027-06-13",
-      "location": "New York City, USA 🇺🇸",
-      "city": "New York City",
+      "location": "Hudson, USA 🇺🇸",
+      "city": "Hudson",
       "country": "USA 🇺🇸",
       "organizer": null,
       "tags": [
@@ -40860,8 +40860,8 @@
       "topics": [],
       "website": "https://www.edgecity.live",
       "imageUrl": null,
-      "seriesSlug": "NYCMayEvents2027",
-      "seriesName": "NYC May Events"
+      "seriesSlug": "",
+      "seriesName": ""
     },
     {
       "id": "reclm8y4hYowAohbO",
@@ -40904,7 +40904,7 @@
       "topics": [
         "TradFi"
       ],
-      "website": "https://www.sohnconference.org/sohn2026",
+      "website": "https://www.sohnconference.org/conferences",
       "imageUrl": null,
       "seriesSlug": "NYCMayEvents2027",
       "seriesName": "NYC May Events"
